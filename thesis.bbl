@@ -7,17 +7,43 @@ Bhattacharya, S. and Raj, R.~A. (2004).
 \newblock {\em Sadhana - Academy Proceedings in Engineering Sciences},
   29:237--247.
 
-\bibitem[\protect\astroncite{Butcher and Stewart}{2014}]{Butcher2014}
-Butcher, N. and Stewart, A. (2014).
-\newblock Securing the mavlink communication protocol for unmanned aircraft
-  systems.
-\newblock pages 1--9.
-
 \bibitem[\protect\astroncite{Fuller et~al.}{2014}]{Fuller2014}
 Fuller, B., Kok, J., Kelson, N., and Gonzalez, F. (2014).
 \newblock Hardware design and implementation of a mavlink interface for an
   fpga-based autonomous uav flight control system.
 \newblock {\em Australasian Conference on Robotics and Automation, ACRA},
   02-04-Dece.
+
+\bibitem[\protect\astroncite{Girija et~al.}{2000}]{Girija2000}
+Girija, G., Raol, J.~R., Raj, R.~A., and Kashyap, S. (2000).
+\newblock Tracking filter and multi-sensor data fusion.
+\newblock {\em Sadhana - Academy Proceedings in Engineering Sciences},
+  25:159--167.
+
+\bibitem[\protect\astroncite{Monica+~Ani}{2019}]{Castillio2019}
+Monica+~Ani, P. A.~C. (2019).
+\newblock The philippine coconut industry: Status, policies and strategic
+  directions for development. fftc agricultural policy articles.
+
+\bibitem[\protect\astroncite{of~hygienic practice for coconut~sap
+  sugar}{2020}]{PNSBAFS1672015Codeofhygienicpracticeforcoconutsapsugar2020}
+of~hygienic practice for coconut~sap sugar, P. .~C. (2020).
+\newblock Pns bafs 167 2015 - cohp coconut sap sugar.
+\newblock {\em Bureau of Agriculture and Fisheries Standards.}
+
+\bibitem[\protect\astroncite{Pandiselvam et~al.}{2021}]{Pandiselvam2021}
+Pandiselvam, R., Manikantan, M.~R., Binu, S.~M., Ramesh, S.~V., Beegum, S.,
+  Gopal, M., Hebbar, K.~B., Mathew, A.~C., Kothakota, A., Kaavya, R., and Shil,
+  S. (2021).
+\newblock Reaction kinetics of physico-chemical attributes in coconut
+  inflorescence sap during fermentation.
+\newblock {\em Journal of Food Science and Technology}, 58:3589--3597.
+
+\bibitem[\protect\astroncite{Samsudeen et~al.}{2013}]{Samsudeen2013}
+Samsudeen, K., Niral, V., Jerard, B.~A., Kumar, M., Sugatha, P., and Hebbar,
+  K.~B. (2013).
+\newblock Influence of variety and season in the inflorescence sap production
+  in cocos nucifera l.
+\newblock {\em Journal of Plantation Crops}, 41:57--61.
 
 \end{thebibliography}

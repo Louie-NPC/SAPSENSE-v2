@@ -1,71 +1,110 @@
 \chapter{INTRODUCTION}
 
 {\baselineskip=2\baselineskip
-Dual – mode telemetry presents new ability to the UAV communication creating a new way of handling disconnection and fail safe protocol. This research may solve the occlusion problems with the radio frequency communication and the handshaking problems in the mobile network connection. 
+Multi–sensor monitoring presents a new capability for SapSense, creating an innovative way of addressing fermentation and data reliability in coconut sap collection. This research aims to solve the limitations of traditional manual monitoring, such as imprecise quality checks and delayed detection of rapid sap fermentation.
 
-This paper is dedicated to present the concept of the integrated communication system for UAV (Unmanned Aerial Vehicle) data and telemetry transmission. The aim of this paper is to present a working prototype UAV with working dual mode communication that involves the telemetry, FPV (First – Person View), and the RC (Remote Control). In the paper, both the concept of the system and elements of its realization are presented.  \citep{Bhattacharya2004}
-
-According to \citep{Fuller2014} ... 
+This paper is dedicated to presenting the concept of an integrated sensing and monitoring system for coconut sap data collection and quality assessment. The aim of this paper is to demonstrate a working prototype of SapSense with multi–sensor operation that includes sap flow measurement, pH monitoring, and temperature sensing. In the paper, both the concept of the system and elements of its realization are presented \citep{Castillio2019}.  
 
 
 \section{Background of the Study}
 
-Telemetry, derived from the Greek roots "tele" (remote) and "metron" (measure), is the process of recording and transmitting the readings of instruments and devices from remote or inaccessible points to an IT system in a different location for monitoring and analysis. This technology has become a cornerstone in various fields such as aerospace, healthcare, environmental science, and industrial applications due to its ability to provide real-time data monitoring, diagnostics, and predictive maintenance \citep{Butcher2014}.
+The Philippines, as the second-largest coconut producer in the world, relies heavily on coconuts, the “tree of life” for economic growth and livelihood. Millions of Filipinos depend on coconut farming, with coconut products contributing $3.6 Percent$ of the country’s gross value-added (GVA) in agriculture \citep{Castillio2019}. In 2019, the Philippine Statistics Authority reported coconut production of 3.31 million metric tons, with major contributions from Davao Region, Zamboanga Peninsula, and Northern Mindanao.
 
-The primary function of telemetry systems is to collect data from sensors and transmit it to a centralized system for analysis. This process involves several key components: sensors to capture data, transmitters to send the data, receivers to collect the data, and a central processing unit to analyze and store the data. With the advent of the Internet of Things (IoT) and advancements in wireless communication technologies, telemetry has evolved significantly, enabling more efficient and comprehensive data acquisition and monitoring systems. 
+The production of coconut sugar begins with harvesting fresh coconut sap from coconut trees, a process that is labor-intensive as farmers must climb trees every few hours to collect the sap. A major challenge in coconut sugar production is the rapid fermentation of the sap, which can affect the quality, sweetness, and consistency of the final sugar product. Studies, such as \citep{Pandiselvam2021}, show that coconut sap ferments more slowly at night due to lower temperatures and more rapidly during the day when temperatures are higher. Controlling the fermentation process is therefore essential to produce high-quality coconut sugar with optimal flavor and shelf life. By managing sap collection times and applying preservation techniques, farmers can ensure that the sap retains its quality for efficient coconut sugar production.
 
-In aerospace, telemetry is crucial for monitoring the status and health of spacecraft and satellites, providing data on parameters such as temperature, pressure, and velocity. In healthcare, telemetry systems are used to monitor patients' vital signs remotely, allowing for timely medical interventions and reducing the need for prolonged hospital stays. Environmental telemetry systems play a pivotal role in tracking weather conditions, pollution levels, and natural disaster warnings, contributing to better disaster management and environmental protection.
 
-The integration of telemetry in industrial applications has revolutionized how industries operate. Through real-time monitoring of machinery and processes, industries can minimize downtime, optimize performance, and enhance safety. Predictive maintenance, powered by telemetry data, allows for the identification of potential issues before they lead to failures, thereby reducing maintenance costs and improving operational efficiency.
+Coconut sap, tapped from the unopened inflorescence of the coconut palm, can be processed into products like sap syrup, vinegar, lambanog, and most notably, coconut sap sugar. This sugar has gained global recognition as a healthier alternative sweetener due to its low Glycemic Index (35) and rich nutrient profile \citep{PNSBAFS1672015Codeofhygienicpracticeforcoconutsapsugar2020}. Its growing demand in the U.S. and Europe has boosted market opportunities for Filipino farmers.
 
-This paper aims to explore the advancements in telemetry technology, its applications across various fields, and the future trends that could shape its development. By understanding the current state and potential of telemetry, we can better appreciate its critical role in modern technology and its impact on improving operational efficiencies and safety across different sectors.
+Europe has created more chances for Filipino farmers to sell their products. However, making coconut sugar is hard because the coconut sap ferments very quickly. Farmers have to climb coconut trees every five hours because it is warmer, and it ferments slower at night when it is cooler \citep{Pandiselvam2021}. The study of Philippine National Standards Philippine (2015) The Code of hygienic practice for coconut sap sugar emphasized that coconut sap naturally ferments quickly and can turn into alcohol in just one day. If fermentation goes on for more that 24 hours, the sap becomes dry and unusable. Traditionally, small-scale coconut sugar producers and farmer groups rely on manual methods to assess sap quality, which involve sensory checks like looking, smelling, and tasting, as well as simple pH testing and marking. To ensure the production of high-quality coconut sugar, only harvested sap with a pH level ranging from 5.3 to 7.5 will be accepted, while sap outside this range will be rejected. This specified pH range is crucial for guaranteeing that the sap meets the necessary quality standards for coco sugar production.
+
+This study uses new smart farming ideas to improve how coconut sap is collected. It suggests using many sensors to watch the sap flow, temperature, and pH level. The goal is to see if these sensors can help farmers get more sap and better quality sugar. The study plans to build a sensor system, create an easy-to-use app for phones and computers to track and analyze data, and test if this system helps farmers collect sap better.
+
+The inefficiency and imprecision of traditional sap collection stem from its dependence on manual observation and subjective judgment by farmers.  With more people wanting coconut sugar, especially in health-focused markets in the U.S. and Europe, Filipino farmers need to produce more sugar without losing quality. Old ways of collecting sap are not enough because sap ferments too fast and it takes a lot of work. This shows the need for new tools like multi-sensor systems to make collecting sap easier, reduce waste, and help farmers compete in the market. Using many sensors can give farmers exact, real-time information to help them decide the best time to collect sap. This will reduce waste and help farmers produce more and earn more money.
+
+
 
 %-----------------------------------------------------------------------------------------------
 
 %-----------------------------------------------------------------------------------------------------------------------------------
 \section{Statement of the Problem}
 
-This study seeks to investigate some properties of decomposable hyper KS-semigroups in the context of strong, weak, quasi- and bi-hyper KS-ideals.
+The current manual methods for harvesting coconut sap are critical bottleneck in the industry, causing significant economic losses for farmers. This antiquated system lacks the essential efficiency, accuracy, and consistency needed to produce high-value products. The core issue is the complete absence of real-time pH level monitoring. Coconut sap's quality is directly tied to its acidity, and without a precise, data-driven system, farmers are forced to rely on guesswork. This makes it virtually impossible to harvest the sap at its optimal state for conversion into high-quality coconut sugar, a product with a much higher market value than its fermented counterpart, tuba.
+
+The consequences of this technological gap are severe. To produce high-quality coconut sugar, only sap with a pH level between 5.3 and 7.5 can be accepted. Sap harvested outside this narrow range must be rejected, leading to widespread spoilage and economic waste. The gravity of this inefficiency is further compounded by the fact that it takes 8.5 liters of sap to produce just 1 kg of coconut sugar. The current manual process makes it incredibly difficult to consistently acquire the high-quality sap required for this conversion, resulting in immense wastage and a drastic reduction in a farmer's income.
+
+This study aims to address this critical problem by developing Sapsense, an IoT-based monitoring system. While other smart farming solutions exist for crops and soil, there is a distinct lack of innovation in coconut sap collection. Sapsense will provide farmers with the essential tools to track pH levels, prevent contamination, and ensure a systematic harvesting process. By shifting from a wasteful, unreliable practice to a precise, data-driven one, this project seeks to ensure the consistent production of high-quality, profitable coconut sugar, thereby improving the livelihoods of coconut farmers.
+
 
 \section{Objectives of the Study}
 
-In view of the above stated problem, we have the following objectives:
+The main objective of this study is to design and implement a Multi-Sensor Network Monitoring System for Coconut Sap Harvesting to provide real-time insights into sap conditions, reduce human error, improve efficiency in the harvesting process, and ensure the production of high-quality coconut sap for value-added products, especially coconut sugar, which is gaining global recognition as a healthier alternative sweetener. Specifically, the following objectives are pursued:
+
 \begin{enumerate}
-	\item To introduce the concept of strong, weak, quasi- and bi-hyper KS-ideals;
-	\item To provide characterizations of strong, weak, quasi- and bi-hyper KS-ideals and investigate their relationships;
-	\item To introduce the idea of decomposable hyper KS-semigroups and give some characterizations.
+	\item To design and develop a device for monitoring and harvesting coconut sap.
+	\item To develop a web monitoring system to monitor the pH level, volume, and temperature of coconut sap in real time.
+	\item To develop a mobile application that receives harvest alerts, quality notifications, and reports.
+	\item To evaluate the system’s accuracy, reliability, and performance in actual sap harvesting.
 \end{enumerate}
 
 \section{Significance of the Study}
 
-The concept of hyperstructures is itself, a powerful mathematical tool since algebraic hyperstructures seem to occur very naturally in many areas of mathematics and even in other disciplines. 
+The significance of this study lies in modernizing coconut sugar production by introducing innovative approaches in sap monitoring and collection. Through the development of \textit{SapSense}, a real-time monitoring and alert system, the research addresses common challenges such as intensive labor, delays in harvesting, and spoilage caused by untimely collection.  
+
+The study is significant to the following stakeholders:
+
+
+	\textbf{Coconut Farmers and Tappers.} The study is significant to coconut farmers and tappers as they are the primary users of the \textit{SapSense} device. By providing real-time monitoring during sap collection, the system helps reduce wastage, preserve sap freshness, and improve productivity. This enables them to increase their income opportunities while practicing more sustainable harvesting methods.
+	
+	 \textbf{Local Processors or Quality Assurance Personnel.} For local processors and quality checkers, the study ensures a more objective and consistent evaluation of coconut sap. The system minimizes errors in assessing freshness and suitability for production.
+	
+	 \textbf{Small Farm Owners or Management Personnel.} The study benefits small coconut farm owners and cooperative members who rely on accurate data for planning and decision-making. The monitoring dashboard provides insights into sap yield and quality trends.
+
 
 \section{Scope and Limitations}
 
-The primary motivation of this study lies within the structural properties of hyper 
+The scope of the study focuses on the design, development, and evaluation of SapSense, a multi-sensor monitoring system intended to improve coconut sap harvesting. The system integrates pH, temperature, and ultrasonic sensor connected to an ESP32 microcontroller, powered by a solar-charging mechanism, and supported by a Raspberry Pi server for data storage and analysis. A web-based dashboard for admins and a mobile application will be developed to provide farmers with real-time monitoring, harvest alerts, and quality notifications. The study will be conducted in El Salvador City, Misamis Oriental, and will involve local coconut farmers, tappers, and small-scale processors as respondents. 
+The limitations of the study outline the boundaries within which the research is conducted.
+
+These constraints provide context for interpreting the results and highlight aspects that may affect the generalizability and applicability of the findings. (1) The research is limited to smallholder farmers and community-level sap harvesting practices in El Salvador City, and may not fully represent large-scale plantation operations. (2) The system monitors only three primary parameters: pH level, temperature, and volume. Other factors affecting sap quality (e.g., microbial load, sugar concentration) are not included in this study. (3) Environmental conditions such as extreme weather, power interruptions, or unstable internet connectivity may affect system performance. (4) The evaluation of the system is based on a limited number of respondents (10 participants), which may restrict the generalizability of the findings. (5) The study is primarily a proof-of-concept and may require further refinement before large-scale commercialization.
+
+
+\section{Conceptual Framework}
+
+This section explains the research paradigm of the proposed study. The study adopts the Input–Process–Output (IPO) model to illustrate how the SapSense system will function in monitoring the pH, temperature, and volume of coconut sap in El Salvador City.
+
+\begin{figure}[h!]
+	\centering
+	\includegraphics[width=0.8\linewidth]{figures/SapSense_IPO.pdf} % make sure this file exists
+	\caption{IPO of SapSense coconut sap monitoring system.}
+	\label{fig:ipo_sapsense}
+\end{figure}
+
+Figure~\ref{fig:ipo_sapsense} shows the Input–Process–Output (IPO) model of the SapSense coconut sap monitoring system. The Input includes sensor data (pH, temperature, and volume), the ESP32 microcontroller, solar power and battery, calibration values, and actual coconut sap samples. The Process explains how the system collects sensor readings, converts and filters the data, stores it in a database, checks if values are within safe levels, and sends the results to the web and mobile applications with security controls. The Output gives real-time monitoring on a dashboard, mobile alerts for harvest and sap quality, automatic reports, and better efficiency in coconut sap harvesting.
+
+
 
 \section{Definition of Terms}
 
 \begin{description}
-
-	\item[Data Logger] 
-	An electronic device that records data over time or in relation to location either with a built-in instrument or sensor or via external instruments and sensors.
+	\item[Coconut Sap:] A nutrient-rich liquid tapped from the unopened inflorescence of the coconut tree, used to produce sugar, vinegar, and other products.
 	
-	\item[GPS Tracking] 
-	Using the Global Positioning System to determine and track the precise location of a person, vehicle, or other asset.
+	\item[Fermentation:] A natural process in which microorganisms (bacteria and yeast) convert sugars into alcohol and acids, which can spoil coconut sap if not controlled.
 	
-	\item[Real-time Monitoring] 
-	The process of continuously observing a system or process and immediately reporting any changes or anomalies.
+	\item[pH Level:] A numerical scale (0–14) indicating the acidity or alkalinity of a solution. Coconut sap becomes unsuitable for sugar production if its pH drops below 6.
 	
-	\item[Sensor] 
-	A device that detects or measures a physical property and records, indicates, or otherwise responds to it.
+	\item[ESP32:] A low-cost microcontroller with Wi-Fi capability, used in this study to process sensor readings and transmit data.
 	
-	\item[Telemetry] 
-	The process of recording and transmitting the readings of an instrument.
+	\item[IoT (Internet of Things):] A system of interconnected devices that collect and exchange data over the internet. In this study, IoT enables real-time monitoring of sap conditions.
 	
-	\item[Wireless Communication] 
-	The transfer of information between two or more points that are not connected by an electrical conductor.
-
+	\item[Ultrasonic Sensor:] A sensor that measures liquid volume by emitting ultrasonic waves and calculating distance based on their reflection.
+	
+	\item[DHT11 Sensor:] A temperature and humidity sensor used to monitor environmental conditions inside the sap container.
+	
+	\item[Raspberry Pi:] A small, single-board computer used as a server to store and process sensor data.
+	
+	\item[Toddy / Tuba:] Locally used term for coconut sap, often fermented into vinegar or alcoholic beverages if not processed quickly.
+	
+	\item[Coconut Sugar (Coco Sugar):] A natural sweetener derived from evaporated coconut sap, valued for its low glycemic index and nutrient content.
 \end{description}
 
 }
