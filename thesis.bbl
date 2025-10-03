@@ -1,15 +1,10 @@
 \begin{thebibliography}{}
 
-\bibitem[\protect\astroncite{Monica+~Ani}{2019}]{Castillio2019}
-Monica+~Ani, P. A.~C. (2019).
+\bibitem[\protect\astroncite{Castillo}{2019}]{Castillo2019}
+Castillo, M.~A. (2019).
 \newblock The philippine coconut industry: Status, policies and strategic
-  directions for development. fftc agricultural policy articles.
-
-\bibitem[\protect\astroncite{of~hygienic practice for coconut~sap
-  sugar}{2020}]{PNSBAFS1672015Codeofhygienicpracticeforcoconutsapsugar2020}
-of~hygienic practice for coconut~sap sugar, P. .~C. (2020).
-\newblock Pns bafs 167 2015 - cohp coconut sap sugar.
-\newblock {\em Bureau of Agriculture and Fisheries Standards.}
+  directions for development.
+\newblock FFTC Agricultural Policy Articles.
 
 \bibitem[\protect\astroncite{Pandiselvam et~al.}{2021}]{Pandiselvam2021}
 Pandiselvam, R., Manikantan, M.~R., Binu, S.~M., Ramesh, S.~V., Beegum, S.,
@@ -17,6 +12,11 @@ Pandiselvam, R., Manikantan, M.~R., Binu, S.~M., Ramesh, S.~V., Beegum, S.,
   S. (2021).
 \newblock Reaction kinetics of physico-chemical attributes in coconut
   inflorescence sap during fermentation.
-\newblock {\em Journal of Food Science and Technology}, 58:3589--3597.
+\newblock {\em Journal of Food Science and Technology}, 58(9):3589--3597.
+
+\bibitem[\protect\astroncite{(PNS)}{2015}]{PNS2015}
+(PNS), P. N.~S. (2015).
+\newblock Pns/bafs 167:2015 code of hygienic practice for coconut sap sugar.
+\newblock Bureau of Agriculture and Fisheries Standards.
 
 \end{thebibliography}

@@ -23,46 +23,44 @@ A level-1 auxiliary file: cv.aux
 Reallocating 'name_of_file' (item size: 1) to 8 items.
 A level-1 auxiliary file: caa.aux
 Database file #1: telemetry.bib
-Warning--empty journal in Castillio2019
 You've used 3 entries,
             1940 wiz_defined-function locations,
-            501 strings with 4622 characters,
-and the built_in function-call counts, 1244 in all, are:
-= -- 108
+            503 strings with 4503 characters,
+and the built_in function-call counts, 1215 in all, are:
+= -- 113
 > -- 72
 < -- 2
 + -- 28
 - -- 26
-* -- 112
-:= -- 232
-add.period$ -- 8
+* -- 111
+:= -- 229
+add.period$ -- 9
 call.type$ -- 3
 change.case$ -- 28
 chr.to.int$ -- 3
-cite$ -- 4
-duplicate$ -- 40
-empty$ -- 72
+cite$ -- 3
+duplicate$ -- 34
+empty$ -- 63
 format.name$ -- 29
-if$ -- 226
+if$ -- 217
 int.to.chr$ -- 1
 int.to.str$ -- 0
-missing$ -- 3
-newline$ -- 17
+missing$ -- 1
+newline$ -- 18
 num.names$ -- 9
-pop$ -- 26
+pop$ -- 20
 preamble$ -- 1
 purify$ -- 28
 quote$ -- 0
-skip$ -- 33
+skip$ -- 29
 stack$ -- 0
-substring$ -- 65
-swap$ -- 5
+substring$ -- 69
+swap$ -- 4
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 18
-warning$ -- 1
-while$ -- 7
+warning$ -- 0
+while$ -- 8
 width$ -- 0
-write$ -- 37
-(There was 1 warning)
+write$ -- 39

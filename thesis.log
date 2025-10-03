@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.4) (preloaded format=xelatex 2025.9.29)  3 OCT 2025 22:13
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.4) (preloaded format=xelatex 2025.9.29)  3 OCT 2025 22:39
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -976,8 +976,8 @@ Package rerunfilecheck Info: File `thesis.out' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  14624 strings out of 403245
- 229227 string characters out of 5460760
- 658186 words of memory out of 5000000
+ 229071 string characters out of 5460760
+ 658146 words of memory out of 5000000
  42763 multiletter control sequences out of 15000+600000
  635457 words of font info for 92 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
