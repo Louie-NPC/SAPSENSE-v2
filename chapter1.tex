@@ -72,12 +72,17 @@ These constraints provide context for interpreting the results and highlight asp
 
 This section explains the research paradigm of the proposed study. The study adopts the Input–Process–Output (IPO) model to illustrate how the SapSense system will function in monitoring the pH, temperature, and volume of coconut sap in El Salvador City.
 
+\captionsetup[figure]{justification=raggedright, singlelinecheck=false, labelsep=none, name=Figure}
+
 \begin{figure}[h!]
+	% Manual formatting of caption
+	\caption*{\textbf{Figure 3.1}\\
+		\textit{IPO of SapSense coconut sap monitoring system.}}
 	\centering
-	\includegraphics[width=0.8\linewidth]{figures/SapSense_IPO.pdf} % make sure this file exists
-	\caption{IPO of SapSense coconut sap monitoring system.}
+	\includegraphics[width=0.8\linewidth]{figures/SapSense_IPO.pdf}
 	\label{fig:ipo_sapsense}
 \end{figure}
+
 
 Figure~\ref{fig:ipo_sapsense} shows the Input–Process–Output (IPO) model of the SapSense coconut sap monitoring system. The Input includes sensor data (pH, temperature, and volume), the ESP32 microcontroller, solar power and battery, calibration values, and actual coconut sap samples. The Process explains how the system collects sensor readings, converts and filters the data, stores it in a database, checks if values are within safe levels, and sends the results to the web and mobile applications with security controls. The Output gives real-time monitoring on a dashboard, mobile alerts for harvest and sap quality, automatic reports, and better efficiency in coconut sap harvesting.
 

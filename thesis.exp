@@ -1,6 +1,2 @@
 {\bfseries No.\hfill \hfill Equation\hspace {3in} Page No.\vspace \bigskipamount \par }
-<<<<<<< HEAD
-\contentsline {myequations}{\numberline {0}Some text}{37}{section.3.5}%
-=======
-\contentsline {myequations}{\numberline {0}Some text}{25}{section.3.2}%
->>>>>>> a52369679281d6291fa1c50b5d7d16e309212ff5
+\contentsline {myequations}{\numberline {0}Some text}{50}{section.3.5}%

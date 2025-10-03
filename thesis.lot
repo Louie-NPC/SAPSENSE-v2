@@ -2,12 +2,7 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-<<<<<<< HEAD
-\contentsline {table}{\numberline {1}{\ignorespaces Sample Data Table}}{37}{table.caption.21}%
-=======
-\contentsline {table}{\numberline {1}{\ignorespaces A sample long table.}}{25}{table.3.1}%
-\contentsline {table}{\numberline {2}{\ignorespaces Sample Data Table}}{28}{table.caption.8}%
->>>>>>> a52369679281d6291fa1c50b5d7d16e309212ff5
+\contentsline {table}{\numberline {1}{\ignorespaces Sample Data Table}}{50}{table.caption.22}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \contentsfinish 
