@@ -348,6 +348,146 @@ Figure~\ref{fig:diagram_farmers} presents the interaction between Coconut Farmer
 	Figure~\ref{fig:web_activity} demonstrates the administrator’s interaction with the SapSense web application. The diagram shows how the administrator navigates and manages the system through the web dashboard.
 	 The process begins with the administrator logging into the system and accessing the dashboard, which presents reports on yield, sap quality, and environmental conditions. A decision point evaluates whether the collected sap meets the required quality standards. If the standards are met, the batch is approved, recorded, and updated in the system. If the sap does not meet the standards, the system rejects the batch and notifies the farmer. This structured process ensures that only high-quality sap proceeds to production while providing administrators with oversight and control of farm operations.
 
+\subsection{User Interface Design}
+
+\begin{figure}[h!]
+	% Custom caption before the graphic
+	\caption[User Interface Design for Administrator.]{
+		\textbf{Figure \thefigure}\\
+		\textit{User Interface Design for Admin.}
+	}
+	
+	\centering
+	\includegraphics[width=0.6\linewidth]{figures/SapSense_UIAdmin.pdf}
+	\label{fig:ui_design_admin}
+\end{figure}
+
+\pagebreak
+The following figure illustrates the admin interface of the SapSense system, which is designed to support management, monitoring, and decision-making tasks. It provides a clean and structured layout that allows the administrator to oversee farm operations with ease.
+
+In Figure~\ref{fig:ui_design_admin}, the dashboard highlights critical information through summary panels that showcase the number of trees, active farmers, monthly harvest totals, overall salaries, and the average quality rating. These indicators help the admin keep track of productivity and system performance at a glance.
+
+The lower portion of the interface separates into two panels: Recent Performance, which lists individual farmer contributions with corresponding weekly harvests and ratings, and Quick Stats, which summarizes essential figures such as tree assignments, best performer, and weekly averages. This combination ensures both detailed and summarized perspectives are available in one screen.
+
+Additionally, the navigation bar provides quick access to Overview and Tree Assignments, while action buttons for Monitoring, Export Report, and Logout are positioned for convenience. This design emphasizes accessibility and efficiency, enabling the administrator to manage operations effectively.
+\pagebreak
+
+\begin{figure}[h!]
+	% Custom caption before the graphic
+	\caption[User Interface Design for Farmers using application.]{
+		\textbf{Figure \thefigure}\\
+		\textit{User Interface Design for Farmers.}
+	}
+	
+	\centering
+	\includegraphics[width=0.4\linewidth]{figures/SapSense_UIFarmer.pdf}
+	\label{fig:ui_design_farmer}
+\end{figure}
+
+Figure~\ref{fig:ui_design_farmer} shows the Farmer interface of the SapSense system. Unlike the admin view, it is simpler and only displays information that farmers need. At the top, there are panels showing the total trees, active farmers, monthly harvest, and total payroll. Each panel also includes small notes, like growth from last month or current payroll.
+
+The Performance Overview section shows the average quality rating, which helps farmers check if their harvest meets good standards.
+
+At the bottom, the Quick Actions section has buttons for View Monitoring and Generate Report. These give farmers fast access to important tasks without going through many menus. The design is simple, clear, and easy for farmers to use.
+
+\subsection{Hardware Design}
+The hardware design of the system serves as the foundation for its overall functionality, reliability, and efficiency. It integrates a set of electronic components that work together to gather environmental data, process information, and ensure proper operation of the prototype. Each component was carefully selected based on performance, compatibility, and affordability, considering both technical requirements and cost efficiency. 
+
+
+\subsection{Hardware Design Layout}
+The hardware design layout outlines the arrangement of components that make the system work as a whole. It shows how sensors, the microcontroller, the power source, and the server connect to support data collection, processing, and transmission
+\pagebreak
+
+\begin{figure}[h!]
+	% Custom caption before the graphic
+	\caption[Hardware Design Layout of the SapSense System.]{
+		\textbf{Figure \thefigure}\\
+		\textit{User Interface Design for Farmers.}
+	}
+	
+	\centering
+	\includegraphics[width=0.8\linewidth]{figures/SapSense_HardwareDesignLayout.pdf}
+	\label{fig:hardware_design_layout}
+\end{figure}
+
+In Figure~\ref{fig:hardware_design_layout}, the layout shows how the system components connect to enable data collection. The pH sensor, ultrasonic sensor, and DHT11 sensor are linked to the ESP32 microcontroller, which processes the readings. A lithium-ion battery supplies power and is maintained by a solar panel through a charge controller, ensuring continuous operation in the field. The ESP32 transmits sensor data wirelessly to the Raspberry Pi, which acts as a local server before forwarding the information to the cloud. This arrangement supports real-time monitoring while maintaining reliable power and communication flow.
+\pagebreak
+
+
+\subsection{Data Analysis and Reporting}
+
+Visualization: Shows collection status on the User Interface, specifically pH level, Temperature, Humidity percentage, battery level, and current harvest volume
+Reporting: Insights and collected data are uploaded to the server and are compiled into reports and displayed in the User interface for ease of understanding and visualization for administrators
+
+\subsection{System Components and Assumptions}
+
+Table~\ref{tab:system_components_assumptions} lists the components of the system with their corresponding current requirements and operating states. The ESP32 has two modes, active and sleep, with currents of 120 mA and 150 $\mu$A respectively. The pH sensor consumes 3 mA, the ultrasonic sensor consumes 15 mA, and the DHT11 sensor consumes 2.5 mA. These values were used as the basis for building the power consumption model.
+
+
+\begin{table}[h!]
+	% Custom caption
+	\caption[System Components and Assumption Table.]{
+		\textbf{Table \thetable}\\
+		\textit{System Components and Assumption}
+	}
+	
+	\centering
+	\begin{tabular}{m{4cm}|m{5cm}}
+		\hline
+		Component & Current and Assumptions \\ \hline
+		
+		ESP32 (active) & 120mA \vspace{.1cm} \\
+		
+		pH sensor & 3mA \vspace{.1cm} \\ 
+		
+		
+		Ultrasonic Sensor & 15mA \vspace{.1cm} \\ 
+	
+		DHT11 Sensor & 2.5mA \vspace{.1cm} \\ 
+		
+		ESP32 (sleep) & 150$\mu$A \vspace{.1cm} \\ 
+
+ \vspace{.1cm} \\ \hline
+	\end{tabular}
+	\label{tab:system_components_assumptions}
+\end{table}
+
+
+\subsection{Sap Detection}
+
+The implementation of the sap detection phase in the study is that the system focuses on verifying the freshness and quality of coconut sap immediately after it is harvested. A pH sensor is used as the primary tool to check whether the sap is still suitable for coconut sugar production. 
+
+The table on sap detection lists the sensors, their measured parameters, acceptable ranges, and system actions. The pH sensor measures sap acidity with a safe range of 5.3 to 5.7. Values outside this range trigger an alert and mark the sap as spoiled. The temperature sensor measures sap and ambient temperature, with values below 30°C preferred. Higher readings trigger an alert for fermentation risk. This table provides farmers with simple thresholds and clear actions that protect sap quality.
+
+\begin{table}[h!]
+	% Custom caption
+	\caption[Sap Detection Parameters Table.]{
+		\textbf{Table \thetable}\\
+		\textit{Sap Detection Parameters Table}
+	}
+	
+	\centering
+	\begin{tabular}{m{2.5cm}|m{3cm}|m{3cm}|m{4.5cm}}
+		\hline
+\textbf{Sensor} & \textbf{Parameter Measured} & \textbf{Acceptable Range} & \textbf{Action if Outside Range} \\ \hline
+		
+		pH Sensor & Acidity of coconut sap & 5.3 - 5.7 & Send alert, mark sap as spoiled \vspace{.1cm} \\
+		
+		Temperature Sensor & Sap and ambient temperature & Below 30°C preferred & Alert if higher, fermentation risk \vspace{.1cm} \\  \hline
+		
+	\end{tabular}
+	\label{tab:sap_detection}
+\end{table}
+\pagebreak
+
+The acceptable range is 5.3 to 7.5 pH; anything below or above this indicates that fermentation has started, and the sap may no longer be usable. In addition to pH, the system can also measure temperature, since higher temperatures speed up fermentation. By using automated detection, farmers no longer need to depend on manual sensory checks like tasting, smelling, or simple paper-strip tests, which are prone to errors. This ensures only safe and high-quality sap is considered for processing.
+
+
+\subsection{Functional Testing of the Mobile Application}
+
+The evaluation of the mobile application verified essential features that assist farmers during sap collection. The login module was tested with multiple user accounts to confirm proper authentication and account security. 
+
+The dashboard was tested for accuracy by comparing displayed values of pH, temperature, and volume against sensor data from the field. Notifications were checked by simulating different conditions, such as pH falling below 5.3 or volume reaching capacity, to ensure alerts arrived promptly on the device. The report generation feature was tested by exporting harvest summaries and cross-checking them with raw data stored in the server. Usability was assessed by observing farmers as they navigated through the application to confirm that they could access monitoring, notifications, and reports without confusion. Testing also included different phones and network conditions to confirm reliability across devices and variable internet connectivity. These steps ensured the mobile application worked as intended and provided timely, accurate, and accessible information to farmers.
 
 
 

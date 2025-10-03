@@ -42,13 +42,20 @@
 \contentsline {subsection}{\numberline {3.4.4}Data Flow Diagram}{41}{subsection.3.4.4}%
 \contentsline {subsection}{\numberline {3.4.5}Use Case Diagram}{43}{subsection.3.4.5}%
 \contentsline {subsection}{\numberline {3.4.6}Activity Diagram}{45}{subsection.3.4.6}%
-\contentsline {chapter}{\numberline {4}RESULTS AND DISCUSSION}{49}{chapter.4}%
-\contentsline {chapter}{\numberline {5}CONCLUSIONS AND RECOMMENDATIONS}{50}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Summary of Findings}{50}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Conclusion}{52}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Recommendations}{54}{section.5.3}%
-\contentsline {chapter}{APPENDICES}{55}{chapter*.22}%
-\contentsline {chapter}{REFERENCES}{56}{chapter*.22}%
-\contentsline {chapter}{CURRICULUM VITAE}{58}{chapter*.23}%
-\contentsline {chapter}{CERTIFICATE OF AUTHENTIC AUTHORSHIP}{60}{chapter*.23}%
+\contentsline {subsection}{\numberline {3.4.7}User Interface Design}{48}{subsection.3.4.7}%
+\contentsline {subsection}{\numberline {3.4.8}Hardware Design}{51}{subsection.3.4.8}%
+\contentsline {subsection}{\numberline {3.4.9}Hardware Design Layout}{51}{subsection.3.4.9}%
+\contentsline {subsection}{\numberline {3.4.10}Data Analysis and Reporting}{53}{subsection.3.4.10}%
+\contentsline {subsection}{\numberline {3.4.11}System Components and Assumptions}{53}{subsection.3.4.11}%
+\contentsline {subsection}{\numberline {3.4.12}Sap Detection}{54}{subsection.3.4.12}%
+\contentsline {subsection}{\numberline {3.4.13}Functional Testing of the Mobile Application}{55}{subsection.3.4.13}%
+\contentsline {chapter}{\numberline {4}RESULTS AND DISCUSSION}{57}{chapter.4}%
+\contentsline {chapter}{\numberline {5}CONCLUSIONS AND RECOMMENDATIONS}{58}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Summary of Findings}{58}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Conclusion}{60}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Recommendations}{62}{section.5.3}%
+\contentsline {chapter}{APPENDICES}{63}{chapter*.27}%
+\contentsline {chapter}{REFERENCES}{64}{chapter*.27}%
+\contentsline {chapter}{CURRICULUM VITAE}{66}{chapter*.28}%
+\contentsline {chapter}{CERTIFICATE OF AUTHENTIC AUTHORSHIP}{68}{chapter*.28}%
 \contentsfinish 
