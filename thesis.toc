@@ -18,17 +18,31 @@
 \contentsline {chapter}{\numberline {2}REVIEW OF RELATED LITERATURE}{12}{chapter.2}%
 \contentsline {section}{\numberline {2.1}Preliminary Concepts and Results}{12}{section.2.1}%
 \contentsline {chapter}{\numberline {3}METHODOLOGY}{13}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Research Design}{13}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Formula}{13}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Tables}{13}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Images}{15}{section.3.4}%
-\contentsline {chapter}{\numberline {4}RESULTS AND DISCUSSION}{17}{chapter.4}%
-\contentsline {chapter}{\numberline {5}CONCLUSIONS AND RECOMMENDATIONS}{18}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Summary of Findings}{18}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Conclusion}{19}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Recommendations}{20}{section.5.3}%
-\contentsline {chapter}{APPENDICES}{21}{chapter*.11}%
-\contentsline {chapter}{REFERENCES}{22}{chapter*.11}%
-\contentsline {chapter}{CURRICULUM VITAE}{23}{chapter*.12}%
-\contentsline {chapter}{CERTIFICATE OF AUTHENTIC AUTHORSHIP}{24}{chapter*.12}%
+\contentsline {section}{\numberline {3.1}Research Design and Procedure}{13}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Requirement Analysis}{14}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Requirements Gathering}{16}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}User Definition}{16}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}System Requirements}{17}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}Research Setting and Setup}{19}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Research Setting}{19}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Research Setup}{20}{subsection.3.3.2}%
+\contentsline {section}{\numberline {3.4}System Design}{22}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}System Architecture}{22}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Flowchart}{25}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Context-Level Diagram}{27}{subsection.3.4.3}%
+\contentsline {subsection}{\numberline {3.4.4}Data Flow Diagram}{29}{subsection.3.4.4}%
+\contentsline {subsection}{\numberline {3.4.5}Use Case Diagram}{31}{subsection.3.4.5}%
+\contentsline {subsection}{\numberline {3.4.6}Activity Diagram}{34}{subsection.3.4.6}%
+\contentsline {section}{\numberline {3.5}Formula}{37}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Tables}{37}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Images}{37}{section.3.7}%
+\contentsline {chapter}{\numberline {4}RESULTS AND DISCUSSION}{39}{chapter.4}%
+\contentsline {chapter}{\numberline {5}CONCLUSIONS AND RECOMMENDATIONS}{40}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Summary of Findings}{40}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Conclusion}{41}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Recommendations}{42}{section.5.3}%
+\contentsline {chapter}{APPENDICES}{43}{chapter*.24}%
+\contentsline {chapter}{REFERENCES}{44}{chapter*.24}%
+\contentsline {chapter}{CURRICULUM VITAE}{45}{chapter*.25}%
+\contentsline {chapter}{CERTIFICATE OF AUTHENTIC AUTHORSHIP}{46}{chapter*.25}%
 \contentsfinish 
