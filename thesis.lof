@@ -3,13 +3,21 @@
 \contentsline {figure}{\numberline {1}{\ignorespaces IPO of SapSense coconut sap monitoring system.}}{9}{figure.caption.7}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-<<<<<<< HEAD
-\contentsline {figure}{\numberline {2}{\ignorespaces \relax }}{38}{figure.caption.22}%
-\contentsline {figure}{\numberline {3}{\ignorespaces Cosine Graph}}{38}{figure.caption.23}%
-=======
-\contentsline {figure}{\numberline {2}{\ignorespaces \relax }}{28}{figure.caption.9}%
-\contentsline {figure}{\numberline {3}{\ignorespaces Cosine Graph}}{28}{figure.caption.10}%
->>>>>>> a52369679281d6291fa1c50b5d7d16e309212ff5
+\contentsline {figure}{\numberline {2}{\ignorespaces Modified Waterfall Model}}{26}{figure.caption.8}%
+\contentsline {figure}{\numberline {3}{\ignorespaces SapSense Research Setting.}}{32}{figure.caption.10}%
+\contentsline {figure}{\numberline {4}{\ignorespaces SapSense setup process.}}{33}{figure.caption.11}%
+\contentsline {figure}{\numberline {5}{\ignorespaces SapSense system architecture.}}{35}{figure.caption.12}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Process flow of the SapSense system.}}{38}{figure.caption.13}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Context-Level Diagram for Coconut Farmers.}}{39}{figure.caption.14}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Context-Level Diagram for Admin.}}{40}{figure.caption.15}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Coconut Farmer/Tapper Data Flow Diagram.}}{41}{figure.caption.16}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Administrator Data Flow Diagram.}}{42}{figure.caption.17}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Client-side Use Case Diagram.}}{43}{figure.caption.18}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Administrator-side Use Case Diagram.}}{44}{figure.caption.19}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Activity Diagram of Mobile App Notifier.}}{46}{figure.caption.20}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Activity Diagram of Web-App Dashboard.}}{47}{figure.caption.21}%
+\contentsline {figure}{\numberline {15}{\ignorespaces \relax }}{49}{figure.caption.23}%
+\contentsline {figure}{\numberline {16}{\ignorespaces Cosine Graph}}{49}{figure.caption.24}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \contentsfinish 

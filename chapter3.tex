@@ -7,17 +7,28 @@
 \section{Research Design and Procedure}
 
 	This section presents the methodology of the study. The System Development Life Cycle (SDLC), specifically the Modified Waterfall Model, is utilized to ensure that all requirements are met in developing the SapSense Container. It shows the process, procedure, techniques, and tools that are used in developing the system. \\
-	\textbf{Figure 3.1} \\
-	\textit{Modified Waterfall Model of SDLC}
 
-\begin{figure}[h]
+
+\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+
+\begin{figure}[h!]
+	% Caption first
+	\caption[Modified Waterfall Model]{
+		\textbf{Figure \thefigure}\\
+		\textit{Modified Waterfall Model.}
+	}
+	
 	\centering
-	\includegraphics[width=0.8\textwidth]{figures/SapSense_Waterfall.pdf}
+	\includegraphics[width=0.8\linewidth]{figures/SapSense_Waterfall.pdf}
+	\label{fig:waterfall_sdlc}
 \end{figure}
+
+
 
 \pagebreak
 
-	The diagram shown in Figure 3 are the stages taken and to be taken by the proponents of this study. Each stage is designed to systematically address potential risks and challenges, ensuring that errors are minimized early in development. Furthermore, this structured approach allows the proponents to continuously refine the system while maintaining alignment with the project’s objectives.
+	The diagram shown in Figure~\ref{fig:waterfall_sdlc}
+	 are the stages taken and to be taken by the proponents of this study. Each stage is designed to systematically address potential risks and challenges, ensuring that errors are minimized early in development. Furthermore, this structured approach allows the proponents to continuously refine the system while maintaining alignment with the project’s objectives.
 
 \section{Requirement Analysis}
 
@@ -51,25 +62,41 @@
 
 \subsection{System Requirements}		
 
-	The requirements of the system are shown in Table 4. The table shows the list of system requirements and its corresponding category.
+	The requirements of the system are shown in Table~\ref{tab:user_requirements}. The table shows the list of system requirements and its corresponding category.
 	\pagebreak
-	\\ \textbf{Table 4.}\\
-	\textit{User Requirements Table}
+\captionsetup[table]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+
+\begin{table}[h!]
+	% Custom caption
+	\caption[User Requirements Table.]{
+		\textbf{Table \thetable}\\
+		\textit{User Requirements Table}
+	}
 	
-\begin{tabular}{m{4cm}|m{8cm}}
-	\hline
-	Category & System Requirement \\ \hline
-	
-	Input Requirement & The system shall collect the pH level, volume and temperature of coconut sap inside the harvesting container through sensor values. \vspace{.1cm} \\
-	
-	Process Requirement & The system shall calculate the volume of coconut sap extracted by the coconut tree. \vspace{.1cm} \\ & The system shall record the pH level, volume and temperature of coconut sap inside the harvesting container. \vspace{.1cm} \\
-	
-	Output Requirement & The system shall provide a monitoring interface on the pH level, volume and temperature of coconut sap inside the harvesting container. \vspace{.1cm} \\ & The system shall provide users with notifications for harvest and acceptability of coconut sap. \vspace{.1cm} \\ & The system shall generate report on the coconut sap collection. \vspace{.1cm} \\
-	
-	Control Requirement & The system shall provide logon security at the server level as well as at the application level. \vspace{.1cm} \\ & The system shall maintain separate user privilege. \vspace{.1cm} \\
-	
-	Performance Requirement & The system shall provide effective and accurate gathering of pH level, volume and temperature of coconut sap inside the harvesting container. \vspace{.1cm} \\ & The system shall provide real-time data to the users. \vspace{.1cm} \\ & The system shall be operational 24 hours, seven days a week, 365 days a year. \vspace{.1cm} \\ \hline
-\end{tabular}
+	\centering
+	\begin{tabular}{m{4cm}|m{8cm}}
+		\hline
+		Category & System Requirement \\ \hline
+		
+		Input Requirement & The system shall collect the pH level, volume and temperature of coconut sap inside the harvesting container through sensor values. \vspace{.1cm} \\
+		
+		Process Requirement & The system shall calculate the volume of coconut sap extracted by the coconut tree. \vspace{.1cm} \\ 
+		& The system shall record the pH level, volume and temperature of coconut sap inside the harvesting container. \vspace{.1cm} \\
+		
+		Output Requirement & The system shall provide a monitoring interface on the pH level, volume and temperature of coconut sap inside the harvesting container. \vspace{.1cm} \\ 
+		& The system shall provide users with notifications for harvest and acceptability of coconut sap. \vspace{.1cm} \\ 
+		& The system shall generate report on the coconut sap collection. \vspace{.1cm} \\
+		
+		Control Requirement & The system shall provide logon security at the server level as well as at the application level. \vspace{.1cm} \\ 
+		& The system shall maintain separate user privilege. \vspace{.1cm} \\
+		
+		Performance Requirement & The system shall provide effective and accurate gathering of pH level, volume and temperature of coconut sap inside the harvesting container. \vspace{.1cm} \\ 
+		& The system shall provide real-time data to the users. \vspace{.1cm} \\ 
+		& The system shall be operational 24 hours, seven days a week, 365 days a year. \vspace{.1cm} \\ \hline
+	\end{tabular}
+	\label{tab:user_requirements}
+\end{table}
+
 
 \section{Research Setting and Setup}
 
@@ -77,29 +104,46 @@
 
 \subsection{Research Setting}
 
-	The research takes place in Amoros, El Salvador City, Misamis Oriental. This barangay has many coconut trees managed by smallholder farmers. Sap harvesting is part of daily livelihood. The site provides real conditions to test the SapSense system for accuracy, reliability, and usability.\\
-	\textbf{Figure 3.2}\\
-	\textit{The Coconut Farming Area in Amoros, El Salvador City, Misamis Oriental}
+	The research takes place in Amoros, El Salvador City, Misamis Oriental. This barangay has many coconut trees managed by smallholder farmers. Sap harvesting is part of daily livelihood. The site provides real conditions to test the SapSense system for accuracy, reliability, and usability.
 
-\begin{figure}[h]
+\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+
+\begin{figure}[h!]
+	% Custom caption before the graphic
+	\caption[SapSense Research Setting.]{
+		\textbf{Figure \thefigure}\\
+		\textit{The Coconut Farming Area in Amoros, El Salvador City, Misamis Oriental.}
+	}
+	
 	\centering
 	\includegraphics[width=0.8\textwidth]{figures/SapSense_Setting.pdf}
+	\label{fig:sapsense_setting}
 \end{figure}
 
-	The figure shows the coconut farming area in Barangay Amoros, El Salvador City. Smallholder families manage most of the trees and use manual methods of sap collection. The site has varied conditions such as changing temperature and humidity that influence sap quality. These conditions make it suitable for testing the SapSense system in real harvesting practices.
+\pagebreak
+
+	The figure~\ref{fig:sapsense_setting} shows the coconut farming area in Barangay Amoros, El Salvador City. Smallholder families manage most of the trees and use manual methods of sap collection. The site has varied conditions such as changing temperature and humidity that influence sap quality. These conditions make it suitable for testing the SapSense system in real harvesting practices.
 
 \subsection{Research Setup}
 
-	The research will be conducted using a prototype of the SapSense system, which consists of a custom-designed SapSense Container integrated with a suite of sensors. The container itself is a critical component, designed to hold the collected sap while providing a secure and protected housing for the electronic components. Made from food-grade, opaque material to minimize light exposure and contamination, the container will be mounted directly on the coconut tree, replacing the traditional collection vessel.\\
-	\textbf{Figure 3.3}\\
-	\textit{Research Setup}
+	The research will be conducted using a prototype of the SapSense system, which consists of a custom-designed SapSense Container integrated with a suite of sensors. The container itself is a critical component, designed to hold the collected sap while providing a secure and protected housing for the electronic components. Made from food-grade, opaque material to minimize light exposure and contamination, the container will be mounted directly on the coconut tree, replacing the traditional collection vessel.
 
-\begin{figure}[h]
+\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+
+\begin{figure}[h!]
+	% Custom caption before the graphic
+	\caption[SapSense setup process.]{
+		\textbf{Figure \thefigure}\\
+		\textit{SapSense setup process.}
+	}
+	
 	\centering
 	\includegraphics[width=0.8\textwidth]{figures/SapSense_Setup.pdf}
+	\label{fig:sapsense_setup}
 \end{figure}
 
-	The SapSense Container is instrumented with three key sensors, each serving a specific purpose in monitoring the sap and its environment: a pH sensor submerged directly in the sap to provide continuous, real-time data on its acidity; an ultrasonic sensor mounted on the inside of the container's lid to measure the volume of collected sap; and a DHT11 sensor on the exterior to measure ambient temperature and humidity. These sensors are connected to a central microcontroller, such as an ESP32, which processes the data and transmits it wirelessly to a central server or mobile application. The entire assembly is powered by a self-contained source like a solar panel, ensuring autonomous operation in the field. This setup will be used to collect and analyze data from multiple trees over an extended period, allowing for a comprehensive evaluation of the system's effectiveness in improving sap harvesting efficiency and quality.
+
+The process illustrated in Figure~\ref{fig:sapsense_setup} shows the setup workflow of the SapSense system. The SapSense Container is instrumented with three key sensors, each serving a specific purpose in monitoring the sap and its environment: a pH sensor submerged directly in the sap to provide continuous, real-time data on its acidity; an ultrasonic sensor mounted on the inside of the container's lid to measure the volume of collected sap; and a DHT11 sensor on the exterior to measure ambient temperature and humidity. These sensors are connected to a central microcontroller, such as an ESP32, which processes the data and transmits it wirelessly to a central server or mobile application. The entire assembly is powered by a self-contained source like a solar panel, ensuring autonomous operation in the field. This setup will be used to collect and analyze data from multiple trees over an extended period, allowing for a comprehensive evaluation of the system's effectiveness in improving sap harvesting efficiency and quality.
 
 	The SapSense system follows the Input-Process-Output (IPO) Model, addressing sap spoilage and inefficiencies in manual checking by integrating IoT sensors and microcontrollers. Inputs undergo stages such as cost analysis, design, development, and testing, producing outputs displayed on the Main Dashboard for monitoring.
 
@@ -109,16 +153,24 @@
 	
 \subsection{System Architecture}
 
-	This section presents the system architecture. It illustrates the services, layers, components, architecture, and interactions and serves as the physical blueprint of the system.\\
-	\textbf{Figure 3.4}\\
-	\textit{System Architecture}
+	This section presents the system architecture. It illustrates the services, layers, components, architecture, and interactions and serves as the physical blueprint of the system.
 
-\begin{figure}[h]
+\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+
+\begin{figure}[h!]
+	% Custom caption before the graphic
+	\caption[SapSense system architecture.]{
+		\textbf{Figure \thefigure}\\
+		\textit{SapSense system architecture.}
+	}
+	
 	\centering
 	\includegraphics[width=0.8\textwidth]{figures/SapSense_Architecture.pdf}
+	\label{fig:sapsense_architecture}
 \end{figure}
-\pagebreak
-	Figure 3.4 illustrates the detailed interactions between the various components of the SapSense system. At the sensing layer, the container is equipped with a pH sensor, ultrasonic sensor, and DHT11 sensor, all connected to the ESP32 microcontroller. These sensors continuously measure the acidity, volume, temperature, and humidity of the coconut sap, providing the necessary raw data for monitoring. A timer module (DS3231 RTC) ensures precise synchronization of readings, while the system’s power requirements are sustained through a solar panel, solar charger, and rechargeable lithium-ion battery.
+
+Figure~\ref{fig:sapsense_architecture} illustrates the detailed interactions between the various components of the SapSense system.
+ At the sensing layer, the container is equipped with a pH sensor, ultrasonic sensor, and DHT11 sensor, all connected to the ESP32 microcontroller. These sensors continuously measure the acidity, volume, temperature, and humidity of the coconut sap, providing the necessary raw data for monitoring. A timer module (DS3231 RTC) ensures precise synchronization of readings, while the system’s power requirements are sustained through a solar panel, solar charger, and rechargeable lithium-ion battery.
 
 	The ESP32 serves as the central controller of the container, processing and transmitting sensor readings wirelessly to the Raspberry Pi server. To accommodate for the distance between the local server and each container, we extend its range through the TL-WA855RE WiFi extender. Acting as a local gateway, the Raspberry Pi manages incoming data, performs initial processing, and forwards it to the Firebase cloud database for secure storage and real-time accessibility. This approach ensures redundancy even in areas with low internet connectivity.
 	
@@ -128,16 +180,24 @@
 	
 \subsection{Flowchart}
 
-	The SapSense system will be evaluated using both quantitative and qualitative metrics. These include the accuracy of sap volume measurement, the reliability of environmental monitoring, and the precision in detecting harvesting activities. In addition, the system’s performance will be tested for its ability to operate under varying environmental conditions, maintain sensor synchronization, and provide real-time monitoring. The results of the evaluation will serve as the basis for refining the system and validating effectiveness of the SapSense system.\\
-	\textbf{Figure 3.5}\\
-	\textit{Flowchart of SapSense System}
+	The SapSense system will be evaluated using both quantitative and qualitative metrics. These include the accuracy of sap volume measurement, the reliability of environmental monitoring, and the precision in detecting harvesting activities. In addition, the system’s performance will be tested for its ability to operate under varying environmental conditions, maintain sensor synchronization, and provide real-time monitoring. The results of the evaluation will serve as the basis for refining the system and validating effectiveness of the SapSense system.
+\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
 
-\begin{figure}[h]
+\begin{figure}[h!]
+	% Custom caption before the graphic
+	\caption[Process flow of the SapSense system.]{
+		\textbf{Figure \thefigure}\\
+		\textit{Process flow of the SapSense system.}
+	}
+	
 	\centering
 	\includegraphics[width=0.6\textwidth]{figures/SapSense_Flowchart.pdf}
+	\label{fig:sapsense_flowchart}
 \end{figure}
 
-	Figure 5 illustrates the process flow of the SapSense system in monitoring coconut sap harvesting. The procedure begins with the assignment of each farmer to manage 10–15 coconut trees. Each tree is tapped once a day, and a clean, empty harvesting container is placed on the tapped flower to collect the sap. After a waiting period of five hours, the collected sap is harvested and subjected to a quality evaluation.
+
+Figure~\ref{fig:sapsense_flowchart} illustrates the process flow of the SapSense system in monitoring coconut sap harvesting.
+ The procedure begins with the assignment of each farmer to manage 10–15 coconut trees. Each tree is tapped once a day, and a clean, empty harvesting container is placed on the tapped flower to collect the sap. After a waiting period of five hours, the collected sap is harvested and subjected to a quality evaluation.
 
 	If the extracted sap passes the quality check, it is accepted for production and then delivered to the processing plant. Otherwise, if the sap fails to meet quality standards, it is immediately rejected to prevent spoilage or contamination in the production chain. This approach ensures that only fresh and high-quality coconut sap proceeds to the next stage of processing.
 	
@@ -145,95 +205,148 @@
 	
 \subsection{Context-Level Diagram}
 
-The Context-Level Diagram provides a high-level view of how the SapSense system interacts with its main users, Coconut Farmers and Administrators. It illustrates how sensor data flows into the system and how the system outputs actionable information to its users without detailing internal processes.\\
-\textbf{Figure 3.6}\\
-\textit{Context-Level Diagram for Coconut Farmers}
+The Context-Level Diagram provides a high-level view of how the SapSense system interacts with its main users, Coconut Farmers and Administrators. It illustrates how sensor data flows into the system and how the system outputs actionable information to its users without detailing internal processes.\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
 
-\begin{figure}[h]
+\begin{figure}[h!]
+	% Custom caption before the graphic
+	\caption[Context-Level Diagram for Coconut Farmers.]{
+		\textbf{Figure \thefigure}\\
+		\textit{Context-Level Diagram for Coconut Farmers.}
+	}
+	
 	\centering
 	\includegraphics[width=0.8\textwidth]{figures/SapSense_DiagramFarmers.pdf}
+	\label{fig:diagram_farmers}
 \end{figure}
 
-	Figure 3.6 presents the interaction between Coconut Farmers and the SapSense system. IoT sensors installed in the sap collection containers provide raw input in the form of pH, temperature, humidity, and volume readings. These inputs flow into the SapSense system where they are processed into useful outputs. Farmers, as primary end users, receive real-time monitoring results, harvest alerts, sap quality notifications, and collection reports through the mobile application. They also log in to the system and submit container or harvest details.
+
+Figure~\ref{fig:diagram_farmers} presents the interaction between Coconut Farmers and the SapSense system.
+ IoT sensors installed in the sap collection containers provide raw input in the form of pH, temperature, humidity, and volume readings. These inputs flow into the SapSense system where they are processed into useful outputs. Farmers, as primary end users, receive real-time monitoring results, harvest alerts, sap quality notifications, and collection reports through the mobile application. They also log in to the system and submit container or harvest details.
 	
-	The system helps farmers decide when to collect sap, how much sap has been gathered, and whether the sap is still safe for processing. Farmers are also notified if conditions such as temperature or pH move outside the acceptable range. This prevents losses from spoilage and allows quick action in the field. Collection reports help farmers track their yield across days or weeks, giving them a record that supports planning and productivity checks. By combining continuous sensor data with simple mobile access, SapSense provides farmers with the tools to manage their daily harvesting work with more accuracy and less risk of waste.\\
-	\textbf{Figure 3.7}\\
-	\textit{Context-Level Diagram for Admin}
-
-\begin{figure}[h]
-	\centering
-	\includegraphics[width=0.8\textwidth]{figures/SapSense_DiagramAdmin.pdf}
-\end{figure}
-
-	Figure 3.7 illustrates the interaction between Administrators and the SapSense system. Like with farmers, IoT sensors act as the system’s data source, providing pH, temperature, humidity, and volume readings. These raw inputs are processed into information that supports higher-level decision-making. The outputs for administrators include dashboard reports, yield statistics, quality reports, and system logs. Administrators log in through the web application, send operational requests, and validate or reject sap batches based on the data provided by the system.
+	The system helps farmers decide when to collect sap, how much sap has been gathered, and whether the sap is still safe for processing. Farmers are also notified if conditions such as temperature or pH move outside the acceptable range. This prevents losses from spoilage and allows quick action in the field. Collection reports help farmers track their yield across days or weeks, giving them a record that supports planning and productivity checks. By combining continuous sensor data with simple mobile access, SapSense provides farmers with the tools to manage their daily harvesting work with more accuracy and less risk of waste.\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+	
+	\begin{figure}[h!]
+		% Custom caption before the graphic
+		\caption[Context-Level Diagram for Admin.]{
+			\textbf{Figure \thefigure}\\
+			\textit{Context-Level Diagram for Admin.}
+		}
+		
+		\centering
+		\includegraphics[width=0.8\textwidth]{figures/SapSense_DiagramAdmin.pdf}
+		\label{fig:diagram_admin}
+	\end{figure}
+	
+	
+	Figure~\ref{fig:diagram_admin} illustrates the interaction between Administrators and the SapSense system. Like with farmers, IoT sensors act as the system’s data source, providing pH, temperature, humidity, and volume readings. These raw inputs are processed into information that supports higher-level decision-making. The outputs for administrators include dashboard reports, yield statistics, quality reports, and system logs. Administrators log in through the web application, send operational requests, and validate or reject sap batches based on the data provided by the system.
 	
 	Through dashboard reports, administrators gain an overview of farm conditions and sap quality across multiple farmers. Yield statistics show production trends that are useful for planning supply and distribution. Quality reports highlight deviations from required standards and help ensure only fresh sap enters the production process. System logs track sensor performance, power supply, and data transmission, helping administrators identify technical issues early.
 	
 \subsection{Data Flow Diagram}
 
-	The Data Flow Diagram (DFD) provides a detailed view of how information moves through the SapSense system, outlining the key processes that transform raw data into actionable insights for end-users.\\
-	\textbf{Figure 3.8}\\
-	\textit{Coconut Farmer/Tapper Data Flow Diagram}
+	The Data Flow Diagram (DFD) provides a detailed view of how information moves through the SapSense system, outlining the key processes that transform raw data into actionable insights for end-users.\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+	
+	\begin{figure}[h!]
+		% Custom caption before the graphic
+		\caption[Coconut Farmer/Tapper Data Flow Diagram.]{
+			\textbf{Figure \thefigure}\\
+			\textit{Coconut Farmer/Tapper Data Flow Diagram.}
+		}
+		
+		\centering
+		\includegraphics[width=0.8\textwidth]{figures/SapSense_DataFlowFarmer.pdf}
+		\label{fig:dataflow_farmer}
+	\end{figure}
 
-\begin{figure}[h]
-	\centering
-	\includegraphics[width=0.8\textwidth]{figures/SapSense_DataFlowFarmer.pdf}
-\end{figure}
-
-	Figure 3.8 shows how data flows for coconut farmers and tappers. Farmers type their login name and pass, which goes to process 1.0. The login step sends the data to the User Information data store, and the store gives back login info. The login step then sends a feedback to the farmer to acknowledge the login. After that, the farmer notes their info of the container to the Container Information data store in process 2.0. The system can also alert or note to the farmer to collect the container. This flow makes sure the farmer can log in and communicate current status with ease.\\
-	\textbf{Figure 3.9}\\
-	\textit{Administrator Data Flow Diagram}
-
-\begin{figure}[h]
-	\centering
-	\includegraphics[width=0.8\textwidth]{figures/SapSense_DataFlowAdmin.pdf}
-\end{figure}
-
-	Figure 3.9 shows the outline of how data flows for the administrator. The admin types their login name and pass, which goes to process 1.0. This process checks with the User Information data store and gives back login feedback. The admin can see the state of the containers through a notification in process 2.0. The information about the current containers are stored in the Container Information data store. Next, the admin can send alerts in process 3.0. This alert is saved in the Feedback / Alert data store. This flow makes sure the admin can log in, track bins, and send alerts with ease.
+	
+	Figure~\ref{fig:dataflow_farmer} shows how data flows for coconut farmers and tappers. Farmers type their login name and password, which goes to process 1.0.
+	The login step sends the data to the User Information data store, and the store gives back login info. The login step then sends a feedback to the farmer to acknowledge the login. After that, the farmer notes their info of the container to the Container Information data store in process 2.0. The system can also alert or note to the farmer to collect the container. This flow makes sure the farmer can log in and communicate current status with ease.\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+	
+	\begin{figure}[h!]
+		% Custom caption before the graphic
+		\caption[Administrator Data Flow Diagram.]{
+			\textbf{Figure \thefigure}\\
+			\textit{Administrator Data Flow Diagram.}
+		}
+		
+		\centering
+		\includegraphics[width=0.8\textwidth]{figures/SapSense_DataFlowAdmin.pdf}
+		\label{fig:dataflow_admin}
+	\end{figure}
+	
+	Figure~\ref{fig:dataflow_admin} shows the outline of how data flows for the administrator.
+	 The admin types their login name and pass, which goes to process 1.0. This process checks with the User Information data store and gives back login feedback. The admin can see the state of the containers through a notification in process 2.0. The information about the current containers are stored in the Container Information data store. Next, the admin can send alerts in process 3.0. This alert is saved in the Feedback / Alert data store. This flow makes sure the admin can log in, track bins, and send alerts with ease.
 
 \subsection{Use Case Diagram}
 
-	The Use Case Diagram visually represents how different actors interact with the SapSense system. It passively captures real time monitoring data relaying them to the farming staff to actively tell them if a potential harvest is at hand or if there are any anomalies in the data collection that warrant it to be checked on.\\
-	\textbf{Figure 3.10}\\
-	\textit{Client-side Use Case Diagram}
+	The Use Case Diagram visually represents how different actors interact with the SapSense system. It passively captures real time monitoring data relaying them to the farming staff to actively tell them if a potential harvest is at hand or if there are any anomalies in the data collection that warrant it to be checked on.\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+	
+	\begin{figure}[h!]
+		% Custom caption before the graphic
+		\caption[Client-side Use Case Diagram.]{
+			\textbf{Figure \thefigure}\\
+			\textit{Client-side Use Case Diagram.}
+		}
+		
+		\centering
+		\includegraphics[width=0.8\textwidth]{figures/SapSense_UseCaseClient.pdf}
+		\label{fig:usecase_client}
+	\end{figure}
+	
 
-\begin{figure}[h]
-	\centering
-	\includegraphics[width=0.8\textwidth]{figures/SapSense_UseCaseClient.pdf}
-\end{figure}
-
-	The client-side use case diagram for SapSense outlines the core workflow for the farmer. After logging into the mobile app, the farmer is presented with a dashboard to view their assigned sap collection containers and check their current status, such as fill level. The system actively extends this functionality by automatically sending the farmer critical notifications. These alerts inform the farmer when a container is full and ready for harvest or, crucially, if the sap's pH level has reached a critical point, indicating potential spoilage and the need for immediate collection to preserve maximum desired quantity and quality.\\
-	\textbf{Figure 3.11}\\
-	\textit{Administrator-side Use Case Diagram}
-
-\begin{figure}[h]
-	\centering
-	\includegraphics[width=0.8\textwidth]{figures/SapSense_UseCaseAdmin.pdf}
-\end{figure}
-
-	The administrator side use case diagram for SapSense, after logging into the web dashboard, the administrator has the complete management/administrative system management view. The core functions include monitoring the entire operation by viewing all assigned containers and receiving system-generated notifications about their status. The administrator can also directly manage the system's core elements, which includes registering and assigning containers to farmers, as well as creating and managing farmer profiles. Furthermore, the system facilitates communication by allowing the administrator to send notifications directly to farmers, likely to relay instructions or important updates based on the alerts received.
+	The Figure~\ref{fig:usecase_client} client-side use case diagram for SapSense outlines the core workflow for the farmer. After logging into the mobile app, the farmer is presented with a dashboard to view their assigned sap collection containers and check their current status, such as fill level. The system actively extends this functionality by automatically sending the farmer critical notifications. These alerts inform the farmer when a container is full and ready for harvest or, crucially, if the sap's pH level has reached a critical point, indicating potential spoilage and the need for immediate collection to preserve maximum desired quantity and quality.\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+	
+	\begin{figure}[h!]
+		% Custom caption before the graphic
+		\caption[Administrator-side Use Case Diagram.]{
+			\textbf{Figure \thefigure}\\
+			\textit{Administrator-side Use Case Diagram.}
+		}
+		
+		\centering
+		\includegraphics[width=0.8\textwidth]{figures/SapSense_UseCaseAdmin.pdf}
+		\label{fig:usecase_admin}
+	\end{figure}
+	
+	\pagebreak
+	
+	Figure~\ref{fig:usecase_admin} illustrates the administrator-side use case diagram of the SapSense system. After logging into the web dashboard, the administrator is provided with a complete view of the management and administrative functionalities.
+	 The core functions include monitoring the entire operation by viewing all assigned containers and receiving system-generated notifications about their status. The administrator can also directly manage the system's core elements, which includes registering and assigning containers to farmers, as well as creating and managing farmer profiles. Furthermore, the system facilitates communication by allowing the administrator to send notifications directly to farmers, likely to relay instructions or important updates based on the alerts received.
 	
 \subsection{Activity Diagram}
 
-	The Activity Diagram shows the sequence of actions within the SapSense system. It illustrates how farmers and administrators interact with the system from login to container assignment, data monitoring, and feedback. The diagram also captures decision points, such as determining whether the sap meets quality standards, and shows the resulting actions like harvest approval, rejection, or reporting. It emphasizes the flow of information between users and the system to ensure timely collection and reduced wastage.\\
-	\textbf{Figure 3.12}\\
-\textit{Activity Diagram of Mobile App Notifier}
-
-\begin{figure}[h]
-	\centering
-	\includegraphics[width=0.8\textwidth]{figures/SapSense_MobileActivity.pdf}
-\end{figure}
-\pagebreak
-	The Activity Diagram illustrates the farmer’s interaction with the SapSense mobile application. The process begins with the farmer logging in and assigning a container to a coconut tree. Once assigned, the system’s sensors continuously collect data such as pH, volume, temperature, and humidity. The system then processes the data and displays it on the mobile dashboard. A decision point evaluates the pH range: if the value is between 5.3 and 7.5, the system notifies the farmer that the sap is ready for harvest; otherwise, it alerts the farmer that the sap has spoiled. This ensures that the farmer receives timely and accurate feedback to guide harvesting decisions and minimize sap wastage.\\
-	\textbf{Figure 3.13}\\
-	\textit{Activity Diagram of Web-App Dashboard}
-
-\begin{figure}[h]
-	\centering
-	\includegraphics[width=0.6\textwidth]{figures/SapSense_WebActivity.pdf}
-\end{figure}
-
-	The Activity Diagram demonstrates the administrator’s interaction with the SapSense web application. The process begins with the administrator logging into the system and accessing the dashboard, which presents reports on yield, sap quality, and environmental conditions. A decision point evaluates whether the collected sap meets the required quality standards. If the standards are met, the batch is approved, recorded, and updated in the system. If the sap does not meet the standards, the system rejects the batch and notifies the farmer. This structured process ensures that only high-quality sap proceeds to production while providing administrators with oversight and control of farm operations.
+	The Activity Diagram shows the sequence of actions within the SapSense system. It illustrates how farmers and administrators interact with the system from login to container assignment, data monitoring, and feedback. The diagram also captures decision points, such as determining whether the sap meets quality standards, and shows the resulting actions like harvest approval, rejection, or reporting. It emphasizes the flow of information between users and the system to ensure timely collection and reduced wastage.\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+	
+	\begin{figure}[h!]
+		% Custom caption before the graphic
+		\caption[Activity Diagram of Mobile App Notifier.]{
+			\textbf{Figure \thefigure}\\
+			\textit{Activity Diagram of Mobile App Notifier.}
+		}
+		
+		\centering
+		\includegraphics[width=0.8\linewidth]{figures/SapSense_MobileActivity.pdf}
+		\label{fig:mobile_activity}
+	\end{figure} 
+	
+	The 	Figure~\ref{fig:mobile_activity} Activity Diagram illustrates the farmer’s interaction with the SapSense mobile application. The process begins with the farmer logging in and assigning a container to a coconut tree. Once assigned, the system’s sensors continuously collect data such as pH, volume, temperature, and humidity. The system then processes the data and displays it on the mobile dashboard. A decision point evaluates the pH range: if the value is between 5.3 and 7.5, the system notifies the farmer that the sap is ready for harvest; otherwise, it alerts the farmer that the sap has spoiled. This ensures that the farmer receives timely and accurate feedback to guide harvesting decisions and minimize sap wastage.\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+	
+	\begin{figure}[h!]
+		% Custom caption before the graphic
+		\caption[Activity Diagram of Web-App Dashboard.]{
+			\textbf{Figure \thefigure}\\
+			\textit{Activity Diagram of Web-App Dashboard.}
+		}
+		
+		\centering
+		\includegraphics[width=0.6\linewidth]{figures/SapSense_WebActivity.pdf}
+		\label{fig:web_activity}
+	\end{figure}
+	
+	\pagebreak
+	
+	Figure~\ref{fig:web_activity} demonstrates the administrator’s interaction with the SapSense web application. The diagram shows how the administrator navigates and manages the system through the web dashboard.
+	 The process begins with the administrator logging into the system and accessing the dashboard, which presents reports on yield, sap quality, and environmental conditions. A decision point evaluates whether the collected sap meets the required quality standards. If the standards are met, the batch is approved, recorded, and updated in the system. If the sap does not meet the standards, the system rejects the batch and notifies the farmer. This structured process ensures that only high-quality sap proceeds to production while providing administrators with oversight and control of farm operations.
 
 
 
