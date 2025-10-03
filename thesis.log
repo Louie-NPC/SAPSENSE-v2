@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.4) (preloaded format=xelatex 2025.9.29)  3 OCT 2025 21:13
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.4) (preloaded format=xelatex 2025.9.29)  3 OCT 2025 22:13
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -507,11 +507,8 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 \Gm@dimlist=\toks28
 
 (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
-) (basicinfo.tex) (thesis.aux (chapter1.aux) (chapter2.aux) (chapter3.aux
-
-LaTeX Warning: Label `fig:ipo_sapsense' multiply defined.
-
-) (chapter4.aux) (chapter5.aux) (appendix.aux) (bibliography.aux) (cv.aux)
+) (basicinfo.tex) (thesis.aux (chapter1.aux) (chapter2.aux) (chapter3.aux)
+(chapter4.aux) (chapter5.aux) (appendix.aux) (bibliography.aux) (cv.aux)
 (caa.aux))
 \openout1 = `thesis.aux'.
 
@@ -757,10 +754,15 @@ eera
 
  (chapter3.tex
 Chapter 3.
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--10
+
+ []
+
 File: figures/SapSense_Waterfall.pdf Graphic file (type pdf)
 <use figures/SapSense_Waterfall.pdf>
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 
 
@@ -778,27 +780,22 @@ LaTeX Warning: `h' float specifier changed to `ht'.
 [28]
 
 [29]
-Overfull \hbox (4.48303pt too wide) in paragraph at lines 59--73
-[][] 
- []
-
-
 
 [30]
 File: figures/SapSense_Setting.pdf Graphic file (type pdf)
 <use figures/SapSense_Setting.pdf>
 
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 
 
 [31]
+
+[32]
 File: figures/SapSense_Setup.pdf Graphic file (type pdf)
 <use figures/SapSense_Setup.pdf>
 
-
-[32]
 
 [33]
 
@@ -814,10 +811,14 @@ File: figures/SapSense_Flowchart.pdf Graphic file (type pdf)
 <use figures/SapSense_Flowchart.pdf>
 
 
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+
+
 [37]
 
 [38]
-Overfull \hbox (15.11801pt too wide) in paragraph at lines 148--151
+Overfull \hbox (15.11801pt too wide) in paragraph at lines 208--209
 []\TU/lmr/m/n/12 The Context-Level Diagram provides a high-level view of how th
 e SapSense
  []
@@ -831,21 +832,14 @@ File: figures/SapSense_DiagramAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_DiagramAdmin.pdf>
 
 
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-
-
 [40]
-
-[41]
 File: figures/SapSense_DataFlowFarmer.pdf Graphic file (type pdf)
 <use figures/SapSense_DataFlowFarmer.pdf>
+
+
+[41]
 File: figures/SapSense_DataFlowAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_DataFlowAdmin.pdf>
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
 
 
 [42]
@@ -853,39 +847,16 @@ File: figures/SapSense_UseCaseClient.pdf Graphic file (type pdf)
 <use figures/SapSense_UseCaseClient.pdf>
 
 
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-
-
 [43]
 File: figures/SapSense_UseCaseAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_UseCaseAdmin.pdf>
 
 
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-
-Overfull \hbox (26.09584pt too wide) in paragraph at lines 214--215
-\TU/lmr/m/n/12 the web dashboard, the administrator has the complete management
-/administrative
- []
-
-
-
 [44]
-Overfull \hbox (3.05801pt too wide) in paragraph at lines 218--221
+Overfull \hbox (3.05801pt too wide) in paragraph at lines 318--319
 []\TU/lmr/m/n/12 The Activity Diagram shows the sequence of actions within the 
 SapSense
  []
-
-
-
-[45]
-File: figures/SapSense_MobileActivity.pdf Graphic file (type pdf)
-<use figures/SapSense_MobileActivity.pdf>
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
 
 File: figures/SapSense_MobileActivity.pdf Graphic file (type pdf)
 <use figures/SapSense_MobileActivity.pdf>
@@ -894,46 +865,38 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 
 
+[45]
+
 [46]
-Overfull \hbox (17.70602pt too wide) in paragraph at lines 236--239
-[]\TU/lmr/m/n/12 The Activity Diagram illustrates the farmer’s interaction with
- the SapSense
- []
-
-
-
-[47]
 File: figures/SapSense_WebActivity.pdf Graphic file (type pdf)
 <use figures/SapSense_WebActivity.pdf>
 
 
-LaTeX Warning: `h' float specifier changed to `ht'.
+[47]
+Overfull \hbox (7.994pt too wide) in paragraph at lines 348--350
+[]\TU/lmr/m/n/12 Figure []14[] demonstrates the administrator’s interaction wit
+h the SapSense
+ []
 
-
-
-[48]
-
-[49]
 File: figures/sinegraph.jpg Graphic file (type bmp)
 <figures/sinegraph.jpg>
 File: figures/cosinegraph.jpg Graphic file (type bmp)
 <figures/cosinegraph.jpg>
 
-
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 )
 
-[50]
+[48]
 
-[51]
+[49]
 \openout2 = `chapter4.aux'.
 
  (chapter4.tex
 Chapter 4.
 )
 
-[52
+[50
 
 
 
@@ -945,21 +908,21 @@ Chapter 4.
 Chapter 5.
 
 
-[53
+[51
 
 
 
 
 ]
 
-[54])
+[52])
 
-[55]
+[53]
 \openout2 = `appendix.aux'.
 
  (appendix.tex)
 
-[56
+[54
 
 
 
@@ -969,7 +932,7 @@ Chapter 5.
 
  (bibliography.tex (thesis.bbl))
 
-[57
+[55
 
 
 
@@ -979,7 +942,7 @@ Chapter 5.
 
  (cv.tex)
 
-[58
+[56
 
 
 
@@ -998,7 +961,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 11--12
 
 )
 
-[59
+[57
 
 
 
@@ -1008,20 +971,16 @@ Underfull \hbox (badness 10000) in paragraph at lines 11--12
 LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
-
-
-LaTeX Warning: There were multiply-defined labels.
-
 Package rerunfilecheck Info: File `thesis.out' has not changed.
 (rerunfilecheck)             Checksum: BAEC1471D9BADFA935BCBABF18BFAB75;10663.
  ) 
 Here is how much of TeX's memory you used:
- 14610 strings out of 403245
- 228932 string characters out of 5460760
- 657330 words of memory out of 5000000
- 42749 multiletter control sequences out of 15000+600000
+ 14624 strings out of 403245
+ 229227 string characters out of 5460760
+ 658186 words of memory out of 5000000
+ 42763 multiletter control sequences out of 15000+600000
  635457 words of font info for 92 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 77i,10n,82p,1445b,532s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 77i,12n,82p,1445b,532s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on thesis.pdf (71 pages).
+Output written on thesis.pdf (69 pages).
