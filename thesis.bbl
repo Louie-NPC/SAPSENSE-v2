@@ -1,15 +1,38 @@
 \begin{thebibliography}{}
 
-\bibitem[\protect\astroncite{Monica+~Ani}{2019}]{Castillio2019}
-Monica+~Ani, P. A.~C. (2019).
-\newblock The philippine coconut industry: Status, policies and strategic
-  directions for development. fftc agricultural policy articles.
+\bibitem[\protect\astroncite{Asghar et~al.}{2020a}]{Asghar2020}
+Asghar, M.~T., Yusof, Y.~A., Mokhtar, M.~N., Ya'acob, M.~E., Ghazali, H.~M.,
+  Varith, J., Chang, L.~S., and Manaf, Y.~N. (2020a).
+\newblock Processing of coconut sap into sugar syrup using rotary evaporation,
+  microwave, and open-heat evaporation techniques.
+\newblock {\em Journal of the Science of Food and Agriculture},
+  100(10):4012--4019.
 
-\bibitem[\protect\astroncite{of~hygienic practice for coconut~sap
-  sugar}{2020}]{PNSBAFS1672015Codeofhygienicpracticeforcoconutsapsugar2020}
-of~hygienic practice for coconut~sap sugar, P. .~C. (2020).
-\newblock Pns bafs 167 2015 - cohp coconut sap sugar.
-\newblock {\em Bureau of Agriculture and Fisheries Standards.}
+\bibitem[\protect\astroncite{Asghar et~al.}{2020b}]{Asghar2019}
+Asghar, M.~T., Yusof, Y.~A., Mokhtar, M.~N., Ya’acob, M.~E., Ghazali, H.~M.,
+  Chang, L.~S., and Manaf, Y.~N. (2020b).
+\newblock Coconut (cocos nucifera l.) sap as a potential source of sugar:
+  Antioxidant and nutritional properties.
+\newblock {\em Food Science \& Nutrition}, 8(4):1777--1787.
+
+\bibitem[\protect\astroncite{Castillo}{2019}]{Castillo2019}
+Castillo, M.~A. (2019).
+\newblock The philippine coconut industry: Status, policies and strategic
+  directions for development.
+\newblock FFTC Agricultural Policy Articles.
+
+\bibitem[\protect\astroncite{Ferdoush and Li}{2014}]{Ferdoush2014}
+Ferdoush, S. and Li, X. (2014).
+\newblock Wireless sensor network system design using raspberry pi and arduino
+  for environmental monitoring applications.
+\newblock {\em Procedia Computer Science}, 34:103--110.
+
+\bibitem[\protect\astroncite{Hebbar et~al.}{2015}]{Hebbar2015}
+Hebbar, K.~B., Arivalagan, M., Manikantan, M.~R., Mathew, A.~C., Thamban, C.,
+  Thomas, G.~V., and Chowdappa, P. (2015).
+\newblock Coconut inflorescence sap and its value addition as sugar: Collection
+  techniques, yield, properties and market perspective.
+\newblock {\em Current Science}, 109(8):1411--1417.
 
 \bibitem[\protect\astroncite{Pandiselvam et~al.}{2021}]{Pandiselvam2021}
 Pandiselvam, R., Manikantan, M.~R., Binu, S.~M., Ramesh, S.~V., Beegum, S.,
@@ -17,6 +40,42 @@ Pandiselvam, R., Manikantan, M.~R., Binu, S.~M., Ramesh, S.~V., Beegum, S.,
   S. (2021).
 \newblock Reaction kinetics of physico-chemical attributes in coconut
   inflorescence sap during fermentation.
-\newblock {\em Journal of Food Science and Technology}, 58:3589--3597.
+\newblock {\em Journal of Food Science and Technology}, 58(9):3589--3597.
+
+\bibitem[\protect\astroncite{(PNS)}{2015}]{PNS2015}
+(PNS), P. N.~S. (2015).
+\newblock Pns/bafs 167:2015 code of hygienic practice for coconut sap sugar.
+\newblock Bureau of Agriculture and Fisheries Standards.
+
+\bibitem[\protect\astroncite{Samsudeen et~al.}{2013}]{Samsudeen2013}
+Samsudeen, K., Niral, V., Jerard, B.~A., Kumar, M., Sugatha, P., and Hebbar,
+  K.~B. (2013).
+\newblock Influence of variety and season in the inflorescence sap production
+  in cocos nucifera l.
+\newblock {\em Journal of Plantation Crops}, 41(1):57--61.
+
+\bibitem[\protect\astroncite{Shetty et~al.}{2017}]{Shetty2017}
+Shetty, P., D’Souza, A., Poojari, S., Narayana, J., and Rajeeva, P. (2017).
+\newblock Fermentation kinetics of coconut palm sap.
+\newblock {\em International Journal of Applied Sciences and Biotechnology},
+  5(3):375--381.
+
+\bibitem[\protect\astroncite{Singh et~al.}{2023}]{Singh2023}
+Singh, C.~N., R, V., N, V., and M, T.~A. (2023).
+\newblock Design and selection of solar-powered peltier-based cooling neera
+  (coconut sap) collecting system.
+\newblock {\em Journal of Food Process Engineering}, 46(8):e14383.
+
+\bibitem[\protect\astroncite{Tzounis et~al.}{2017}]{Tzounis2017}
+Tzounis, A., Katsoulas, N., Bartzanas, T., and Kittas, C. (2017).
+\newblock Internet of things in agriculture, recent advances and future
+  challenges.
+\newblock {\em Biosystems Engineering}, 164:31--48.
+
+\bibitem[\protect\astroncite{Wiboonsirikul et~al.}{2024}]{Wiboonsirikul2024}
+Wiboonsirikul, J., Ongkunaruk, P., and Poonpan, P. (2024).
+\newblock Determining key factors affecting coconut sap quality after
+  harvesting.
+\newblock {\em Heliyon}, 10(8):e29002.
 
 \end{thebibliography}
