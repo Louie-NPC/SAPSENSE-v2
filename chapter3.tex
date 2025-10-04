@@ -390,13 +390,49 @@ The Performance Overview section shows the average quality rating, which helps f
 
 At the bottom, the Quick Actions section has buttons for View Monitoring and Generate Report. These give farmers fast access to important tasks without going through many menus. The design is simple, clear, and easy for farmers to use.
 
-\subsection{Hardware Design}
+\section{Hardware Design}
 The hardware design of the system serves as the foundation for its overall functionality, reliability, and efficiency. It integrates a set of electronic components that work together to gather environmental data, process information, and ensure proper operation of the prototype. Each component was carefully selected based on performance, compatibility, and affordability, considering both technical requirements and cost efficiency. 
+
+\subsection{Materials, Descriptions,  and Cost}
+
+\begin{longtable}{p{3.5cm}|p{5cm}|p{3cm}}
+    \caption[System Components, Description \& Cost.]{
+        \textbf{Table \thetable}\\
+        \textit{Hardware Components, Description \& Cost}
+    } \label{tab:system_components_cost} \\
+
+    \hline
+    \textbf{Component} & \textbf{Description} & \textbf{Cost} \\ \hline
+    \endfirsthead
+
+    % Continuation caption
+    \multicolumn{3}{l}{\textit{Continuation of Table \thetable}} \\ \hline
+    \textbf{Component} & \textbf{Description} & \textbf{Cost} \\ \hline
+    \endhead
+
+    \hline
+    \endfoot
+
+    \hline
+    \endlastfoot
+
+    % --- Table Content ---
+    pH Sensor & Measures coconut sap acidity, connected to microcontroller & ₱1,500 – ₱2,500 \\
+    Solar Panel - 12V 150mA (110x110mm) & Power system acting as a power source for lithium battery; mounted on a container lid & ₱300 – ₱600 \\
+    ESP32 & Collects sensor data, transmits via Wi-Fi to the server system, and enters sleep mode for power efficiency & ₱400 – ₱800 \\
+    Ultrasonic Sensor & Measures sap volume in the container, connected to Microcontroller & ₱100 – ₱250 \\
+    DHT11 Sensor & Monitors internal temperature/humidity, connected to Microcontroller & ₱80 – ₱150 \\
+    Firebase Realtime & Switch/router for secure Wi-Fi communication between Microcontroller and Database & – \\
+    Raspberry Pi 4 & Deploys a cloud server that holds microcontroller data for storage, dashboard, and reports; also deploys saved data onto the Web App and Mobile application & ₱3,800 – ₱5,000 \\
+    Network Infrastructure & Manages charging of a rechargeable battery from a solar panel while providing regulated power to the Microcontroller & ₱2,400 \\
+    WiFi Booster & Increases overall range and network reach of the server; reduces downtime in communication between microcontrollers & ₱400 – ₱700 \\
+    DS3231 Real-Time Clock (RTC) Module (24hrs) & Dedicated low-power chip that keeps track of time (year, month, day, hour, minute, second) even when microcontroller is powered off & ₱150 – ₱300 \\
+
+\end{longtable}
 
 
 \subsection{Hardware Design Layout}
 The hardware design layout outlines the arrangement of components that make the system work as a whole. It shows how sensors, the microcontroller, the power source, and the server connect to support data collection, processing, and transmission
-\pagebreak
 
 \begin{figure}[h!]
 	% Custom caption before the graphic
@@ -411,13 +447,22 @@ The hardware design layout outlines the arrangement of components that make the 
 \end{figure}
 
 In Figure~\ref{fig:hardware_design_layout}, the layout shows how the system components connect to enable data collection. The pH sensor, ultrasonic sensor, and DHT11 sensor are linked to the ESP32 microcontroller, which processes the readings. A lithium-ion battery supplies power and is maintained by a solar panel through a charge controller, ensuring continuous operation in the field. The ESP32 transmits sensor data wirelessly to the Raspberry Pi, which acts as a local server before forwarding the information to the cloud. This arrangement supports real-time monitoring while maintaining reliable power and communication flow.
-\pagebreak
 
+\section{Software Development}
 
-\subsection{Data Analysis and Reporting}
+The software development process followed the modified Waterfall Model to ensure structured progress from requirements analysis to testing. The applications were built using a stack of tools and frameworks, with each part handling a defined role. TypeScript served as the main programming language, supported by JavaScript in configuration files. React and React Native were used for web and mobile user interfaces, while Tailwind CSS and shadcn-ui provided styling and components. HTML acted as the entry point for the web application, and Node.js with npm managed dependencies and builds.
+
+The front end for the web was developed with Vite, TypeScript, React, Tailwind, and shadcn-ui, producing interfaces that are fast, consistent, and easy to maintain. The mobile application was built with React Native and TypeScript to ensure portability and responsiveness. The back end was designed to handle data collection and processing. The ESP32 microcontroller gathered sensor readings, which were sent to the Raspberry Pi server and then synchronized with the cloud.
+
+The database and backend services integrated MySQL and Firebase to provide reliable data storage, retrieval, and synchronization. The DevOps layer included GitHub for version control, npm for package management, and Vite as the build system. Firebase also supported hosting, authentication, and notifications to maintain smooth operations. These tools allowed iterative development cycles that refined each module and ensured seamless integration with the hardware, producing accurate, reliable, and accessible information for both farmers and administrators.
+
+\section{Data Analysis and Reporting}
 
 Visualization: Shows collection status on the User Interface, specifically pH level, Temperature, Humidity percentage, battery level, and current harvest volume
 Reporting: Insights and collected data are uploaded to the server and are compiled into reports and displayed in the User interface for ease of understanding and visualization for administrators
+
+\section{Power Requirement Estimation}
+The SapSense system is solar-powered, combining an ESP32 microcontroller with pH, ultrasonic, and DHT11 sensors.
 
 \subsection{System Components and Assumptions}
 
@@ -452,6 +497,75 @@ Table~\ref{tab:system_components_assumptions} lists the components of the system
 	\label{tab:system_components_assumptions}
 \end{table}
 
+\subsection{Energy Consumption and Battery Sizing}
+
+The total current during wake operation is calculated as:
+\[
+I_{\text{WAKE}} = 120\,\text{mA} + 3\,\text{mA} + 15\,\text{mA} + 2.5\,\text{mA} = 140.5\,\text{mA} \;(0.1405\,\text{A})
+\]
+
+The device wakes every five minutes, resulting in 288 wake cycles per day. Each cycle lasts 5 seconds, giving a total daily wake duration of:
+\[
+t_{\text{WAKE}} = 288 \times 5\,\text{s} = 1440\,\text{s} = 0.4\,\text{h}
+\]
+
+During wake mode, the energy consumption on the 3.3~V rail is:
+\[
+E_{\text{SLEEP}} = 3.3 \times 0.00015 \times 23.6 = 0.012 \,\text{Wh}
+\]
+
+Thus, the total daily energy on the 3.3~V rail becomes:
+\[
+E_{\text{RAIL}} = 0.185 + 0.012 = 0.197 \,\text{Wh/day}
+\]
+
+Considering regulator inefficiency (\(90\%\)), the required energy from the 3.7~V battery is:
+\[
+E_{\text{BATT}} = \frac{0.197}{0.90} = 0.219 \,\text{Wh/day}
+\]
+
+This corresponds to a daily battery drain of:
+\[
+C_{\text{DAY}} = \frac{0.219}{3.7} \times 1000 = 59.2 \,\text{mAh/day}
+\]
+
+For three days of autonomy without sunlight, the battery must supply:
+\[
+C_{\text{3DAY}} = 59.2 \times 3 = 177.6 \,\text{mAh}
+\]
+
+Applying an 80\% depth-of-discharge (DoD) limit and a 20\% design margin, the minimum required battery capacity is:
+\[
+C_{\text{REQ}} = \frac{177.6}{0.80} \times 1.20 = 266 \,\text{mAh}
+\]
+
+Thus, a Li-ion battery with a capacity in the range of 500--1000~mAh is recommended to ensure stable operation under real-world conditions and to extend the system autonomy beyond the three-day design case.
+
+\subsection{Solar Panel Sizing}
+
+The required solar panel rating was estimated based on the daily rail energy consumption of \(0.197 \,\text{Wh/day}\). Correcting for both regulator efficiency (\(90\%\)) and charging efficiency (\(85\%\)) gives:
+\[
+E_{\text{PANEL}} = \frac{0.197}{0.90 \times 0.85} = 0.258 \,\text{Wh/day}
+\]
+
+Dividing by 4 peak sun hours per day yields the theoretical solar power requirement:
+\[
+P_{\text{PANEL}} = \frac{0.258}{4} = 0.064 \,\text{W}
+\]
+
+Although the theoretical requirement is only 64~mW, this value is impractical because of environmental variability, seasonal changes, shading, and wiring losses. To account for these real-world factors, the researchers recommended the use of a solar panel rated between 1~W and 3~W. This ensures reliable system operation even under suboptimal sunlight conditions.
+
+\subsection{Imapact of Sap Interval}
+The analysis revealed that energy consumption is strongly dependent on the sampling interval. If the node samples once per minute instead of once every five minutes, daily energy demand increases by a factor of five, approaching 1 Wh/day. Conversely, sampling every 15 minutes reduces daily demand to 0.066 Wh/day, demonstrating the critical influence of duty cycling on system longevity.
+
+\section{Data Collection and Processing}
+
+The SapSense system relies heavily on accurate and timely data collection to monitor the quality and quantity of coconut sap. By integrating multiple sensors into a single container, the system is capable of continuously measuring critical parameters such as pH, temperature, humidity, and sap volume. These raw data points are then processed by the microcontroller (ESP32) and transmitted wirelessly to a cloud database for real-time monitoring and long-term storage. This process ensures that every batch of sap harvested is documented, analyzed, and traceable, providing farmers with a reliable decision-making tool.
+
+\section{Implementation}
+
+The implementation phase focuses on developing the software components of the SapSense system, employing the integrated multi-sensor network as the primary data input source. This minimized setup complexity and facilitated smooth integration into the coconut sap harvesting environment.
+
 
 \subsection{Sap Detection}
 
@@ -467,7 +581,7 @@ The table on sap detection lists the sensors, their measured parameters, accepta
 	}
 	
 	\centering
-	\begin{tabular}{m{2.5cm}|m{3cm}|m{3cm}|m{4.5cm}}
+	\begin{tabular}{m{2.5cm}|m{3cm}|m{3cm}|m{4cm}}
 		\hline
 \textbf{Sensor} & \textbf{Parameter Measured} & \textbf{Acceptable Range} & \textbf{Action if Outside Range} \\ \hline
 		
@@ -482,12 +596,39 @@ The table on sap detection lists the sensors, their measured parameters, accepta
 
 The acceptable range is 5.3 to 7.5 pH; anything below or above this indicates that fermentation has started, and the sap may no longer be usable. In addition to pH, the system can also measure temperature, since higher temperatures speed up fermentation. By using automated detection, farmers no longer need to depend on manual sensory checks like tasting, smelling, or simple paper-strip tests, which are prone to errors. This ensures only safe and high-quality sap is considered for processing.
 
+\section{Testing and Evaluation}
+
+The SapSense system will undergo a thorough testing and evaluation process to ensure it meets all its intended goals. The researchers will work closely with the system’s end-users coconut farmers and farm owners to identify any defects, performance issues, or usability concerns. This collaborative approach is vital for ensuring the system's reliability and for confirming it delivers real value in a practical, real-world farm setting.
+
+\subsection{System Testing}
+
+The SapSense system will undergo a series of rigorous tests to validate its functionality and ensure it meets all design specifications. This process is structured in three distinct phases: Unit Testing, Integration Testing, and User Acceptance Testing.
+The initial phase will focus on individual component validation. Each sensor, the pH sensor, ultrasonic sensor, and DHT11 sensor will be individually calibrated to ensure the accuracy and precision of their readings. The researchers will verify that each sensor functions correctly and independently, providing reliable data for sap detection, volume tracking, and environmental monitoring. This foundational step is critical to confirming the integrity of the data collected by the system.
+The researchers will also conduct integration testing since this is a multi-sensor network monitoring system. Once the individual sensors are validated, the focus will shift to how they operate as a unified system. The researchers will perform comprehensive tests to ensure seamless data flow between all hardware and software components. This will include verifying that the pH, ultrasonic, and DHT11 sensors communicate effectively with the microcontroller  ESP32, and that the microcontroller reliably transmits data wirelessly to the cloud database and the mobile application. This phase will also test the system's ability to operate under varying conditions, ensuring the data remains consistent and accurate regardless of external factors like temperature or humidity fluctuations.
+The final and most crucial phase will involve deploying the complete SapSense system with its intended users: coconut farmers and farm owners. This will take place in a real-world coconut farm environment. During this period, users will interact with the system and perform typical daily tasks while researchers observe and gather feedback. This practical testing will validate the system’s overall usability, effectiveness, and its alignment with the farmers’ operational needs. The accuracy of sensor readings will be cross-referenced with traditional manual measurements, and the system's performance will be evaluated under a variety of realistic scenarios, including different times of day and various weather conditions. The success of UAT will confirm the system's readiness for real-world application.
+
+\subsection{Functional Testing of the SapSense Device }
+
+	The functional testing of the SapSense device focuses on ensuring that each hardware component performs according to the system requirements. The pH sensor is tested to verify that it accurately measures the acidity of coconut sap and sends alerts when readings fall outside the acceptable range of 5.3 to 7.5. The ultrasonic sensor is checked for its ability to measure the sap volume inside the container and transmit values accurately to the ESP32 microcontroller. The DHT11 sensor is tested to confirm that it consistently records temperature and humidity, which are critical factors in fermentation. The ESP32 microcontroller is evaluated for its ability to integrate sensor inputs, process data, and send information to the cloud server without delay or data loss. The solar panel and rechargeable battery are also tested to ensure they can provide stable and continuous operation in outdoor farm conditions. Functional testing will be conducted by installing the device in actual coconut sap collection containers and comparing sensor outputs with manual reference instruments such as calibrated pH meters, measuring cylinders, and thermometers. Additional trials will be performed under different conditions, including day and night collection times, weather changes, and varying sap volumes, to confirm that the device is accurate, reliable, and practical for farmers in real harvesting environments.
+
+\subsection{Functional Testing of the Web Application}
+The functional testing of the web application focused on features designed for administrators who manage and oversee the system. The authentication module was tested with valid and invalid credentials to confirm secure login and proper access control. The dashboard was checked by comparing field sensor readings with displayed values for pH, temperature, and volume, ensuring that administrators received accurate and timely monitoring data.
+The reporting module was tested by generating harvest and activity summaries and validating them against raw database records. Notifications were simulated under conditions such as pH dropping below 5.3 and container volume reaching capacity, and alerts were reviewed for accuracy, timing, and proper display within the web interface. Data visualization features, including logs and charts, were evaluated to confirm that updates occurred in real time and supported administrators in decision-making.
+Browser compatibility testing was performed on Chrome, Firefox, and Edge to confirm consistent operation. Reliability testing under unstable network connections confirmed that the application synchronized data once connectivity was restored. These tests established that the web application provided administrators with secure access, accurate monitoring, and dependable reporting for managing coconut sap collection.
 
 \subsection{Functional Testing of the Mobile Application}
 
 The evaluation of the mobile application verified essential features that assist farmers during sap collection. The login module was tested with multiple user accounts to confirm proper authentication and account security. 
-
 The dashboard was tested for accuracy by comparing displayed values of pH, temperature, and volume against sensor data from the field. Notifications were checked by simulating different conditions, such as pH falling below 5.3 or volume reaching capacity, to ensure alerts arrived promptly on the device. The report generation feature was tested by exporting harvest summaries and cross-checking them with raw data stored in the server. Usability was assessed by observing farmers as they navigated through the application to confirm that they could access monitoring, notifications, and reports without confusion. Testing also included different phones and network conditions to confirm reliability across devices and variable internet connectivity. These steps ensured the mobile application worked as intended and provided timely, accurate, and accessible information to farmers.
+
+\subsection{Evaluation}
+
+The evaluation process for the SapSense system will involve both functional and usability testing. A blackbox approach will be used for functional testing, where different input scenarios will be applied without examining the system’s internal structure. A customized testing form, based on the project’s requirement specifications, will be used to record whether the system’s outputs align with the intended behaviors. 
+The System Usability Scale (SUS) developed by Brooke (1995) will be employed for usability testing. Participants will be guided through major system features, such as viewing sensor feeds, tracking sap quality, and accessing mobile application. After interacting with the system, they will complete the SUS questionnaire to provide feedback on usability, learnability, and overall satisfaction. In addition to SUS, qualitative feedback sessions and observation of user behavior will be incorporated to capture insights that may not be reflected in numerical scores. A total of 10 respondents will be selected through purposive sampling, focusing on households and small-scale coconut sap collectors  who actively participate in harvesting and processing within El Salvador City. In usability testing, Jakob Nielsen and Thomas K. Landauer (1993) introduced a mathematical model to estimate how many usability problems are likely to be found as the number of test users increases. Their research showed that the first few users reveal the majority of usability issues, with diminishing returns as more users are added. In particular, they argued that testing with five participants can uncover around 80% of usability problems, while increasing the sample to ten can reveal close to 98%. This insight has influenced many studies and design practices, making small-scale usability testing both practical and effective. 
+Field testing in real farming environments may also be carried out to determine how the system performs under actual working conditions, including factors such as connectivity stability, sensor accuracy, and ease of use in outdoor settings. These combined evaluation techniques will yield both measurable and descriptive data, ensuring that technical performance, user experience, and contextual usability are fully addressed. The results will serve as a foundation for iterative improvements, enabling developers to enhance system responsiveness, simplify the interface, and strengthen features most relevant to farmers’ daily operations. Ultimately, this comprehensive evaluation process will refine the SapSense system’s performance, maximize user acceptance, and ensure its readiness for sustainable and effective deployment by coconut farmers and administrators.
+
+
+
 
 
 
