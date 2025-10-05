@@ -1,0 +1,66 @@
+This is BibTeX, Version 0.99d
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: thesis.aux
+Reallocating 'name_of_file' (item size: 1) to 13 items.
+A level-1 auxiliary file: chapter1.aux
+Reallocating 'name_of_file' (item size: 1) to 13 items.
+A level-1 auxiliary file: chapter2.aux
+Reallocating 'name_of_file' (item size: 1) to 13 items.
+A level-1 auxiliary file: chapter3.aux
+Reallocating 'name_of_file' (item size: 1) to 13 items.
+A level-1 auxiliary file: chapter4.aux
+Reallocating 'name_of_file' (item size: 1) to 13 items.
+A level-1 auxiliary file: chapter5.aux
+Reallocating 'name_of_file' (item size: 1) to 13 items.
+A level-1 auxiliary file: appendix.aux
+Reallocating 'name_of_file' (item size: 1) to 17 items.
+A level-1 auxiliary file: bibliography.aux
+Reallocating 'name_of_file' (item size: 1) to 4 items.
+The style file: apa.bst
+Reallocating 'name_of_file' (item size: 1) to 10 items.
+Reallocating 'name_of_file' (item size: 1) to 7 items.
+A level-1 auxiliary file: cv.aux
+Reallocating 'name_of_file' (item size: 1) to 8 items.
+A level-1 auxiliary file: caa.aux
+Database file #1: telemetry.bib
+You've used 12 entries,
+            1940 wiz_defined-function locations,
+            572 strings with 6831 characters,
+and the built_in function-call counts, 5662 in all, are:
+= -- 531
+> -- 329
+< -- 3
++ -- 121
+- -- 118
+* -- 566
+:= -- 1007
+add.period$ -- 36
+call.type$ -- 12
+change.case$ -- 119
+chr.to.int$ -- 11
+cite$ -- 12
+duplicate$ -- 160
+empty$ -- 331
+format.name$ -- 132
+if$ -- 1046
+int.to.chr$ -- 2
+int.to.str$ -- 0
+missing$ -- 10
+newline$ -- 63
+num.names$ -- 36
+pop$ -- 92
+preamble$ -- 1
+purify$ -- 119
+quote$ -- 0
+skip$ -- 119
+stack$ -- 0
+substring$ -- 394
+swap$ -- 22
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 72
+warning$ -- 0
+while$ -- 42
+width$ -- 0
+write$ -- 156
