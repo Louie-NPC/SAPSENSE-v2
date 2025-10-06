@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.2)  6 OCT 2025 10:01
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.2)  6 OCT 2025 10:18
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -849,127 +849,118 @@ Package pdftex.def Info: figures/SapSense_Setup.pdf  used on input line 141.
 
 pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Architecture.pdf): PDF in
 clusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_Architecture.pdf, id=700, 631.39888pt x 325.215pt>
+<figures/SapSense_Architecture.pdf, id=700, 3571.3425pt x 1781.69632pt>
 File: figures/SapSense_Architecture.pdf Graphic file (type pdf)
 <use figures/SapSense_Architecture.pdf>
 Package pdftex.def Info: figures/SapSense_Architecture.pdf  used on input line 
 168.
-(pdftex.def)             Requested size: 317.98921pt x 163.78813pt.
+(pdftex.def)             Requested size: 397.48502pt x 198.29805pt.
 
 
 [35 <./figures/SapSense_Architecture.pdf>]
 
 [36]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Flowchart.pdf): PDF inclu
-sion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_Flowchart.pdf, id=714, 312.20638pt x 406.3983pt>
-File: figures/SapSense_Flowchart.pdf Graphic file (type pdf)
-<use figures/SapSense_Flowchart.pdf>
-Package pdftex.def Info: figures/SapSense_Flowchart.pdf  used on input line 194
-.
-(pdftex.def)             Requested size: 238.49342pt x 310.4472pt.
-
-LaTeX Warning: `!h' float specifier changed to `!ht'.
-
-
-
 [37]
 
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Flowchart.pdf): PDF inclu
+sion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_Flowchart.pdf, id=754, 312.20638pt x 406.3983pt>
+File: figures/SapSense_Flowchart.pdf Graphic file (type pdf)
+<use figures/SapSense_Flowchart.pdf>
+Package pdftex.def Info: figures/SapSense_Flowchart.pdf  used on input line 195
+.
+(pdftex.def)             Requested size: 317.98921pt x 413.94408pt.
+
+
 [38 <./figures/SapSense_Flowchart.pdf>]
-Overfull \hbox (15.09886pt too wide) in paragraph at lines 208--209
+Overfull \hbox (15.09886pt too wide) in paragraph at lines 209--210
 []\OT1/cmr/m/n/12 The Context-Level Di-a-gram pro-vides a high-level view of ho
 w the SapSense
  []
 
 
 
+[39]
+
 pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DiagramFarmers.pdf): PDF 
 inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_DiagramFarmers.pdf, id=730, 437.71529pt x 116.35469pt>
+<figures/SapSense_DiagramFarmers.pdf, id=769, 437.71529pt x 116.35469pt>
 File: figures/SapSense_DiagramFarmers.pdf Graphic file (type pdf)
 <use figures/SapSense_DiagramFarmers.pdf>
 Package pdftex.def Info: figures/SapSense_DiagramFarmers.pdf  used on input lin
-e 218.
-(pdftex.def)             Requested size: 317.98921pt x 84.53342pt.
+e 220.
+(pdftex.def)             Requested size: 397.48502pt x 105.66632pt.
 
 
-[39 <./figures/SapSense_DiagramFarmers.pdf>]
+[40 <./figures/SapSense_DiagramFarmers.pdf>]
 
 pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DiagramAdmin.pdf): PDF in
 clusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_DiagramAdmin.pdf, id=741, 434.58359pt x 145.50359pt>
+<figures/SapSense_DiagramAdmin.pdf, id=780, 434.58359pt x 145.50359pt>
 File: figures/SapSense_DiagramAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_DiagramAdmin.pdf>
 Package pdftex.def Info: figures/SapSense_DiagramAdmin.pdf  used on input line 
-236.
-(pdftex.def)             Requested size: 317.98921pt x 106.46982pt.
+238.
+(pdftex.def)             Requested size: 397.48502pt x 133.08783pt.
 
 
-[40 <./figures/SapSense_DiagramAdmin.pdf>]
+[41 <./figures/SapSense_DiagramAdmin.pdf>]
 
 pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DataFlowFarmer.pdf): PDF 
 inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_DataFlowFarmer.pdf, id=752, 437.71529pt x 138.5175pt>
+<figures/SapSense_DataFlowFarmer.pdf, id=791, 437.71529pt x 138.5175pt>
 File: figures/SapSense_DataFlowFarmer.pdf Graphic file (type pdf)
 <use figures/SapSense_DataFlowFarmer.pdf>
 Package pdftex.def Info: figures/SapSense_DataFlowFarmer.pdf  used on input lin
-e 257.
-(pdftex.def)             Requested size: 317.98921pt x 100.63503pt.
+e 259.
+(pdftex.def)             Requested size: 417.36047pt x 132.08333pt.
 
-
-[41 <./figures/SapSense_DataFlowFarmer.pdf>]
-
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DataFlowAdmin.pdf): PDF i
-nclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_DataFlowAdmin.pdf, id=762, 437.71529pt x 130.5678pt>
-File: figures/SapSense_DataFlowAdmin.pdf Graphic file (type pdf)
-<use figures/SapSense_DataFlowAdmin.pdf>
-Package pdftex.def Info: figures/SapSense_DataFlowAdmin.pdf  used on input line
- 273.
-(pdftex.def)             Requested size: 317.98921pt x 94.85944pt.
-
-
-[42 <./figures/SapSense_DataFlowAdmin.pdf>]
-
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UseCaseClient.pdf): PDF i
-nclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_UseCaseClient.pdf, id=772, 406.3983pt x 312.20638pt>
-File: figures/SapSense_UseCaseClient.pdf Graphic file (type pdf)
-<use figures/SapSense_UseCaseClient.pdf>
-Package pdftex.def Info: figures/SapSense_UseCaseClient.pdf  used on input line
- 292.
-(pdftex.def)             Requested size: 317.98921pt x 244.30125pt.
-
-
-[43 <./figures/SapSense_UseCaseClient.pdf>]
-
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UseCaseAdmin.pdf): PDF in
-clusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_UseCaseAdmin.pdf, id=783, 406.3983pt x 312.20638pt>
-File: figures/SapSense_UseCaseAdmin.pdf Graphic file (type pdf)
-<use figures/SapSense_UseCaseAdmin.pdf>
-Package pdftex.def Info: figures/SapSense_UseCaseAdmin.pdf  used on input line 
-307.
-(pdftex.def)             Requested size: 317.98921pt x 244.30125pt.
-
-
-[44 <./figures/SapSense_UseCaseAdmin.pdf>]
-Overfull \hbox (3.37953pt too wide) in paragraph at lines 318--319
-[]\OT1/cmr/m/n/12 The Ac-tiv-ity Di-a-gram shows the se-quence of ac-tions with
-in the SapSense
+Overfull \hbox (19.87546pt too wide) in paragraph at lines 259--261
+ [][] 
  []
 
 
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_MobileActivity.pdf): PDF 
-inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_MobileActivity.pdf, id=793, 326.17859pt x 348.34138pt>
-File: figures/SapSense_MobileActivity.pdf Graphic file (type pdf)
-<use figures/SapSense_MobileActivity.pdf>
-Package pdftex.def Info: figures/SapSense_MobileActivity.pdf  used on input lin
-e 328.
-(pdftex.def)             Requested size: 317.98921pt x 339.61287pt.
+[42 <./figures/SapSense_DataFlowFarmer.pdf>]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DataFlowAdmin.pdf): PDF i
+nclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_DataFlowAdmin.pdf, id=801, 437.71529pt x 130.5678pt>
+File: figures/SapSense_DataFlowAdmin.pdf Graphic file (type pdf)
+<use figures/SapSense_DataFlowAdmin.pdf>
+Package pdftex.def Info: figures/SapSense_DataFlowAdmin.pdf  used on input line
+ 275.
+(pdftex.def)             Requested size: 417.36047pt x 124.50288pt.
+
+Overfull \hbox (19.87546pt too wide) in paragraph at lines 275--277
+ [][] 
+ []
+
+
+
+[43 <./figures/SapSense_DataFlowAdmin.pdf>]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UseCaseClient.pdf): PDF i
+nclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_UseCaseClient.pdf, id=812, 406.3983pt x 312.20638pt>
+File: figures/SapSense_UseCaseClient.pdf Graphic file (type pdf)
+<use figures/SapSense_UseCaseClient.pdf>
+Package pdftex.def Info: figures/SapSense_UseCaseClient.pdf  used on input line
+ 294.
+(pdftex.def)             Requested size: 397.48502pt x 305.37419pt.
+
+
+[44 <./figures/SapSense_UseCaseClient.pdf>]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UseCaseAdmin.pdf): PDF in
+clusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_UseCaseAdmin.pdf, id=822, 406.3983pt x 312.20638pt>
+File: figures/SapSense_UseCaseAdmin.pdf Graphic file (type pdf)
+<use figures/SapSense_UseCaseAdmin.pdf>
+Package pdftex.def Info: figures/SapSense_UseCaseAdmin.pdf  used on input line 
+309.
+(pdftex.def)             Requested size: 397.48502pt x 305.37419pt.
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
@@ -977,171 +968,196 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 [45]
 
-[46 <./figures/SapSense_MobileActivity.pdf>]
+[46 <./figures/SapSense_UseCaseAdmin.pdf>]
+Overfull \hbox (3.37953pt too wide) in paragraph at lines 320--321
+[]\OT1/cmr/m/n/12 The Ac-tiv-ity Di-a-gram shows the se-quence of ac-tions with
+in the SapSense
+ []
+
+
+
+[47]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_MobileActivity.pdf): PDF 
+inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_MobileActivity.pdf, id=840, 326.17859pt x 348.34138pt>
+File: figures/SapSense_MobileActivity.pdf Graphic file (type pdf)
+<use figures/SapSense_MobileActivity.pdf>
+Package pdftex.def Info: figures/SapSense_MobileActivity.pdf  used on input lin
+e 331.
+(pdftex.def)             Requested size: 397.48502pt x 424.51875pt.
+
+
+[48 <./figures/SapSense_MobileActivity.pdf>]
 
 pdfTeX warning: pdflatex.exe (file ./figures/SapSense_WebActivity.pdf): PDF inc
 lusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_WebActivity.pdf, id=808, 286.1892pt x 410.49359pt>
+<figures/SapSense_WebActivity.pdf, id=851, 286.1892pt x 410.49359pt>
 File: figures/SapSense_WebActivity.pdf Graphic file (type pdf)
 <use figures/SapSense_WebActivity.pdf>
 Package pdftex.def Info: figures/SapSense_WebActivity.pdf  used on input line 3
-42.
-(pdftex.def)             Requested size: 238.49342pt x 342.08131pt.
+45.
+(pdftex.def)             Requested size: 278.2383pt x 399.08653pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 
-[47 <./figures/SapSense_WebActivity.pdf>]
-Overfull \hbox (7.9531pt too wide) in paragraph at lines 348--350
+
+[49]
+Overfull \hbox (7.9531pt too wide) in paragraph at lines 351--353
 []\OT1/cmr/m/n/12 Figure []14[] demon-strates the ad-min-is-tra-tor's in-ter-ac
 -tion with the SapSense
  []
 
 
 
+[50 <./figures/SapSense_WebActivity.pdf>]
+
 pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UIAdmin.pdf): PDF inclusi
 on: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_UIAdmin.pdf, id=818, 1408.51219pt x 708.39656pt>
+<figures/SapSense_UIAdmin.pdf, id=866, 1408.51219pt x 708.39656pt>
 File: figures/SapSense_UIAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_UIAdmin.pdf>
-Package pdftex.def Info: figures/SapSense_UIAdmin.pdf  used on input line 361.
-(pdftex.def)             Requested size: 238.49342pt x 119.93939pt.
+Package pdftex.def Info: figures/SapSense_UIAdmin.pdf  used on input line 364.
+(pdftex.def)             Requested size: 397.48502pt x 199.9062pt.
 
 
-[48 <./figures/SapSense_UIAdmin.pdf>]
+[51 <./figures/SapSense_UIAdmin.pdf>]
 
-[49]
+[52]
 
 pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UIFarmer.pdf): PDF inclus
 ion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_UIFarmer.pdf, id=831, 255.95625pt x 579.66562pt>
+<figures/SapSense_UIFarmer.pdf, id=878, 255.95625pt x 579.66562pt>
 File: figures/SapSense_UIFarmer.pdf Graphic file (type pdf)
 <use figures/SapSense_UIFarmer.pdf>
-Package pdftex.def Info: figures/SapSense_UIFarmer.pdf  used on input line 383.
+Package pdftex.def Info: figures/SapSense_UIFarmer.pdf  used on input line 386.
 
 (pdftex.def)             Requested size: 158.99158pt x 360.07002pt.
 
 
-[50 <./figures/SapSense_UIFarmer.pdf>]
-Underfull \hbox (badness 10000) in paragraph at lines 421--421
+[53 <./figures/SapSense_UIFarmer.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 424--424
 []|\OT1/cmr/m/n/12 Solar Panel -
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 421--421
+Underfull \hbox (badness 10000) in paragraph at lines 424--424
 \OT1/cmr/m/n/12 12V 150mA
  []
 
 
-Underfull \hbox (badness 2359) in paragraph at lines 421--421
+Underfull \hbox (badness 2359) in paragraph at lines 424--424
 \OT1/cmr/m/n/12 power source for lithium
  []
 
 
-Underfull \hbox (badness 2245) in paragraph at lines 422--422
+Underfull \hbox (badness 2245) in paragraph at lines 425--425
 \OT1/cmr/m/n/12 sys-tem, and en-ters sleep
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 425--425
+Underfull \hbox (badness 10000) in paragraph at lines 428--428
 []|\OT1/cmr/m/n/12 Switch/router for se-cure
  []
 
 
-Underfull \hbox (badness 1789) in paragraph at lines 425--425
+Underfull \hbox (badness 1789) in paragraph at lines 428--428
 \OT1/cmr/m/n/12 Wi-Fi com-mu-ni-ca-tion be-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 427--427
+Underfull \hbox (badness 10000) in paragraph at lines 430--430
 []|\OT1/cmr/m/n/12 Network In-fras-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 427--427
+Underfull \hbox (badness 10000) in paragraph at lines 430--430
 []|\OT1/cmr/m/n/12 Manages charg-ing of a
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 427--427
+Underfull \hbox (badness 10000) in paragraph at lines 430--430
 \OT1/cmr/m/n/12 reg-u-lated power to the
  []
 
 
-Underfull \hbox (badness 1783) in paragraph at lines 429--429
+Underfull \hbox (badness 1783) in paragraph at lines 432--432
 []|\OT1/cmr/m/n/12 Dedicated low-power chip
  []
 
 
-Underfull \hbox (badness 1460) in paragraph at lines 429--429
+Underfull \hbox (badness 1460) in paragraph at lines 432--432
 \OT1/cmr/m/n/12 that keeps track of time
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 429--429
+Underfull \hbox (badness 1371) in paragraph at lines 432--432
 \OT1/cmr/m/n/12 (year, month, day, hour,
  []
 
-[51] [52]
+[54] [55]
 
 pdfTeX warning: pdflatex.exe (file ./figures/SapSense_HardwareDesignLayout.pdf)
 : PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_HardwareDesignLayout.pdf, id=847, 629.35126pt x 404.26031pt>
+<figures/SapSense_HardwareDesignLayout.pdf, id=895, 629.35126pt x 404.26031pt>
 File: figures/SapSense_HardwareDesignLayout.pdf Graphic file (type pdf)
 <use figures/SapSense_HardwareDesignLayout.pdf>
 Package pdftex.def Info: figures/SapSense_HardwareDesignLayout.pdf  used on inp
-ut line 445.
+ut line 448.
 (pdftex.def)             Requested size: 317.98921pt x 204.25778pt.
 
 
-[53 <./figures/SapSense_HardwareDesignLayout.pdf>]
-Overfull \hbox (4.38924pt too wide) in paragraph at lines 453--454
+[56 <./figures/SapSense_HardwareDesignLayout.pdf>]
+Overfull \hbox (4.38924pt too wide) in paragraph at lines 456--457
 []\OT1/cmr/m/n/12 The soft-ware de-vel-op-ment pro-cess fol-lowed the mod-i-fie
 d Wa-ter-fall Model
  []
 
 
 
-[54]
-
-[55]
-
-[56]
-
 [57]
 
 [58]
 
 [59]
-Underfull \hbox (badness 10000) in paragraph at lines 586--586
+
+[60]
+
+[61]
+
+[62]
+Underfull \hbox (badness 10000) in paragraph at lines 589--589
 []|\OT1/cmr/bx/n/12 Parameter
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 586--586
+Underfull \hbox (badness 10000) in paragraph at lines 589--589
 []|\OT1/cmr/bx/n/12 Acceptable
  []
 
 
-Underfull \hbox (badness 1831) in paragraph at lines 586--586
+Underfull \hbox (badness 1831) in paragraph at lines 589--589
 []|\OT1/cmr/bx/n/12 Action if Out-side
  []
 
 
-Underfull \hbox (badness 6204) in paragraph at lines 588--588
+Underfull \hbox (badness 6204) in paragraph at lines 591--591
 []|\OT1/cmr/m/n/12 Acidity of co-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 590--590
+Underfull \hbox (badness 10000) in paragraph at lines 593--593
 []|\OT1/cmr/m/n/12 Temperature
  []
 
 
-Underfull \hbox (badness 1655) in paragraph at lines 590--590
+Underfull \hbox (badness 1655) in paragraph at lines 593--593
 []|\OT1/cmr/m/n/12 Alert if higher, fer-
  []
 
 
-Overfull \hbox (7.37439pt too wide) in paragraph at lines 584--594
+Overfull \hbox (7.37439pt too wide) in paragraph at lines 587--597
  [][] 
  []
 
@@ -1149,12 +1165,6 @@ Overfull \hbox (7.37439pt too wide) in paragraph at lines 584--594
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 
-
-[60]
-
-[61]
-
-[62]
 
 [63]
 
@@ -1164,16 +1174,22 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 [66]
 
-[67])
+[67]
 
 [68]
+
+[69]
+
+[70])
+
+[71]
 \openout2 = `chapter4.aux'.
 
  (chapter4.tex
 Chapter 4.
 )
 
-[69
+[72
 
 
 
@@ -1185,25 +1201,25 @@ Chapter 4.
 Chapter 5.
 
 
-[70
+[73
 
 
 
 
 ]
 
-[71]
-
-[72]
-
-[73])
-
 [74]
+
+[75]
+
+[76])
+
+[77]
 \openout2 = `appendix.aux'.
 
  (appendix.tex)
 
-[75
+[78
 
 
 
@@ -1213,25 +1229,25 @@ Chapter 5.
 
  (bibliography.tex (thesis.bbl
 
-[76
+[79
 
 
 
 
 ]))
 
-[77]
+[80]
 \openout2 = `cv.aux'.
 
  (cv.tex
 
-[78
+[81
 
 
 
 ])
 
-[79]
+[82]
 \openout2 = `caa.aux'.
 
  (caa.tex
@@ -1246,13 +1262,13 @@ Underfull \hbox (badness 10000) in paragraph at lines 11--12
 
 
 
-[80
+[83
 
 
 
 ])
 
-[81] (thesis.aux (chapter1.aux) (chapter2.aux) (chapter3.aux) (chapter4.aux)
+[84] (thesis.aux (chapter1.aux) (chapter2.aux) (chapter3.aux) (chapter4.aux)
 (chapter5.aux) (appendix.aux) (bibliography.aux) (cv.aux) (caa.aux))
  ***********
 LaTeX2e <2025-06-01> patch level 1
@@ -1266,8 +1282,8 @@ Package rerunfilecheck Info: File `thesis.out' has not changed.
 ### simple group (level 1) entered at line 3 ({)
 ### bottom level 
 Here is how much of TeX's memory you used:
- 15285 strings out of 468130
- 246832 string characters out of 5429665
+ 15288 strings out of 468130
+ 246853 string characters out of 5429665
  665411 words of memory out of 5000000
  43390 multiletter control sequences out of 15000+600000
  638842 words of font info for 88 fonts, out of 8000000 for 9000
@@ -1286,9 +1302,9 @@ msfonts/cm/cmr8.pfb><C:/Users/Gabriel/AppData/Local/Programs/MiKTeX/fonts/type1
 /public/amsfonts/cm/cmsy10.pfb><C:/Users/Gabriel/AppData/Local/Programs/MiKTeX/
 fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/Gabriel/AppData/Local/Progr
 ams/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt12.pfb>
-Output written on thesis.pdf (93 pages, 1815295 bytes).
+Output written on thesis.pdf (96 pages, 4174558 bytes).
 PDF statistics:
- 1069 PDF objects out of 1200 (max. 8388607)
- 199 named destinations out of 1000 (max. 500000)
+ 1116 PDF objects out of 1200 (max. 8388607)
+ 202 named destinations out of 1000 (max. 500000)
  662 words of extra memory for PDF output out of 10000 (max. 10000000)
 
