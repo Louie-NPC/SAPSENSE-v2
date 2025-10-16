@@ -39,36 +39,36 @@
 \contentsline {subsection}{\numberline {3.4.1}System Architecture}{35}{subsection.3.4.1}%
 \contentsline {subsection}{\numberline {3.4.2}Flowchart}{37}{subsection.3.4.2}%
 \contentsline {subsection}{\numberline {3.4.3}Context-Level Diagram}{39}{subsection.3.4.3}%
-\contentsline {subsection}{\numberline {3.4.4}Data Flow Diagram}{41}{subsection.3.4.4}%
-\contentsline {subsection}{\numberline {3.4.5}Use Case Diagram}{43}{subsection.3.4.5}%
-\contentsline {subsection}{\numberline {3.4.6}Activity Diagram}{45}{subsection.3.4.6}%
-\contentsline {subsection}{\numberline {3.4.7}User Interface Design}{48}{subsection.3.4.7}%
-\contentsline {section}{\numberline {3.5}Hardware Design}{51}{section.3.5}%
-\contentsline {subsection}{\numberline {3.5.1}Materials, Descriptions, and Cost}{51}{subsection.3.5.1}%
-\contentsline {subsection}{\numberline {3.5.2}Hardware Design Layout}{53}{subsection.3.5.2}%
-\contentsline {section}{\numberline {3.6}Software Development}{54}{section.3.6}%
-\contentsline {section}{\numberline {3.7}Data Analysis and Reporting}{55}{section.3.7}%
-\contentsline {section}{\numberline {3.8}Power Requirement Estimation}{56}{section.3.8}%
-\contentsline {subsection}{\numberline {3.8.1}System Components and Assumptions}{56}{subsection.3.8.1}%
-\contentsline {subsection}{\numberline {3.8.2}Energy Consumption and Battery Sizing}{57}{subsection.3.8.2}%
-\contentsline {subsection}{\numberline {3.8.3}Solar Panel Sizing}{58}{subsection.3.8.3}%
-\contentsline {subsection}{\numberline {3.8.4}Imapact of Sap Interval}{59}{subsection.3.8.4}%
-\contentsline {section}{\numberline {3.9}Data Collection and Processing}{59}{section.3.9}%
-\contentsline {section}{\numberline {3.10}Implementation}{60}{section.3.10}%
-\contentsline {subsection}{\numberline {3.10.1}Sap Detection}{60}{subsection.3.10.1}%
-\contentsline {section}{\numberline {3.11}Testing and Evaluation}{61}{section.3.11}%
-\contentsline {subsection}{\numberline {3.11.1}System Testing}{62}{subsection.3.11.1}%
-\contentsline {subsection}{\numberline {3.11.2}Functional Testing of the SapSense Device }{63}{subsection.3.11.2}%
-\contentsline {subsection}{\numberline {3.11.3}Functional Testing of the Web Application}{64}{subsection.3.11.3}%
-\contentsline {subsection}{\numberline {3.11.4}Functional Testing of the Mobile Application}{65}{subsection.3.11.4}%
-\contentsline {subsection}{\numberline {3.11.5}Evaluation}{66}{subsection.3.11.5}%
-\contentsline {chapter}{\numberline {4}RESULTS AND DISCUSSION}{69}{chapter.4}%
-\contentsline {chapter}{\numberline {5}CONCLUSIONS AND RECOMMENDATIONS}{70}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Summary of Findings}{70}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Conclusion}{72}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Recommendations}{74}{section.5.3}%
-\contentsline {chapter}{APPENDICES}{75}{chapter*.27}%
-\contentsline {chapter}{REFERENCES}{76}{chapter*.27}%
-\contentsline {chapter}{CURRICULUM VITAE}{78}{chapter*.28}%
-\contentsline {chapter}{CERTIFICATE OF AUTHENTIC AUTHORSHIP}{80}{chapter*.28}%
+\contentsline {subsection}{\numberline {3.4.4}Data Flow Diagram}{42}{subsection.3.4.4}%
+\contentsline {subsection}{\numberline {3.4.5}Use Case Diagram}{44}{subsection.3.4.5}%
+\contentsline {subsection}{\numberline {3.4.6}Activity Diagram}{47}{subsection.3.4.6}%
+\contentsline {subsection}{\numberline {3.4.7}User Interface Design}{51}{subsection.3.4.7}%
+\contentsline {section}{\numberline {3.5}Hardware Design}{54}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Materials, Descriptions, and Cost}{54}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Hardware Design Layout}{56}{subsection.3.5.2}%
+\contentsline {section}{\numberline {3.6}Software Development}{57}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Data Analysis and Reporting}{58}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Power Requirement Estimation}{59}{section.3.8}%
+\contentsline {subsection}{\numberline {3.8.1}System Components and Assumptions}{59}{subsection.3.8.1}%
+\contentsline {subsection}{\numberline {3.8.2}Energy Consumption and Battery Sizing}{60}{subsection.3.8.2}%
+\contentsline {subsection}{\numberline {3.8.3}Solar Panel Sizing}{61}{subsection.3.8.3}%
+\contentsline {subsection}{\numberline {3.8.4}Imapact of Sap Interval}{62}{subsection.3.8.4}%
+\contentsline {section}{\numberline {3.9}Data Collection and Processing}{62}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Implementation}{63}{section.3.10}%
+\contentsline {subsection}{\numberline {3.10.1}Sap Detection}{63}{subsection.3.10.1}%
+\contentsline {section}{\numberline {3.11}Testing and Evaluation}{64}{section.3.11}%
+\contentsline {subsection}{\numberline {3.11.1}System Testing}{65}{subsection.3.11.1}%
+\contentsline {subsection}{\numberline {3.11.2}Functional Testing of the SapSense Device }{66}{subsection.3.11.2}%
+\contentsline {subsection}{\numberline {3.11.3}Functional Testing of the Web Application}{67}{subsection.3.11.3}%
+\contentsline {subsection}{\numberline {3.11.4}Functional Testing of the Mobile Application}{68}{subsection.3.11.4}%
+\contentsline {subsection}{\numberline {3.11.5}Evaluation}{69}{subsection.3.11.5}%
+\contentsline {chapter}{\numberline {4}RESULTS AND DISCUSSION}{72}{chapter.4}%
+\contentsline {chapter}{\numberline {5}CONCLUSIONS AND RECOMMENDATIONS}{73}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Summary of Findings}{73}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Conclusion}{75}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Recommendations}{77}{section.5.3}%
+\contentsline {chapter}{APPENDICES}{78}{chapter*.27}%
+\contentsline {chapter}{REFERENCES}{79}{chapter*.27}%
+\contentsline {chapter}{CURRICULUM VITAE}{81}{chapter*.28}%
+\contentsline {chapter}{CERTIFICATE OF AUTHENTIC AUTHORSHIP}{83}{chapter*.28}%
 \contentsfinish 
