@@ -1,7 +1,236 @@
 \chapter*{APPENDICES}
 \addcontentsline{toc}{chapter}{APPENDICES}
-{\baselineskip=1\baselineskip
+\setlength{\baselineskip}{1\baselineskip}
 
-Type your appendix here.
+% ===== APPENDIX A =====
+\centering
+\section*{APPENDIX A}
+\addcontentsline{toc}{section}{APPENDIX A}
+\begin{center}
+	{\normalfont\normalsize GANTT CHART}
+\end{center}
 
-}
+\begin{figure}[h!]
+	\centering
+	\includegraphics[width=1\linewidth]{figures/Gantt-Chart.pdf}
+	\label{fig:gantt_chart}
+\end{figure}
+
+\pagebreak
+
+% ===== APPENDIX B =====
+\centering
+\section*{APPENDIX B}
+\addcontentsline{toc}{section}{APPENDIX B}
+\begin{center}
+	{\normalfont\normalsize FUNCTIONAL TESTING FORM}
+\end{center}
+
+\textbf{A. Hardware and Data Capture}
+
+\begin{table}[h!]
+	\caption[Functional Testing Form for Hardware and Data Capture.]{
+		\textbf{Table \thetable}\\
+		\textit{Functional Testing Form for Hardware and Data Capture}
+	}
+	\centering
+	\begin{tabular}{m{0.6cm}|m{4cm}|m{3.5cm}|m{0.8cm}|m{0.7cm}|m{2cm}}
+		\hline
+		\textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
+		1 & Sensor powers on and initializes correctly. & Sensor activates and displays readiness. & & & \\ \hline
+		2 & pH, Ultrasonic, and DHT11 sensors collect data properly. & Accurate readings displayed on serial monitor or app. & & & \\ \hline
+		3 & Multiple readings under the same conditions are consistent. & Readings show minimal variance (±5\%). & & & \\ \hline
+		4 & ESP32 collects and transmits sensor data. & Data packets successfully sent to Raspberry Pi server. & & & \\ \hline
+		5 & Data stored correctly in Firebase database. & Database shows complete and valid entries. & & & \\ \hline
+	\end{tabular}
+	\label{tab:functional_testing_A}
+\end{table}
+
+\pagebreak
+
+\textbf{B. Mobile Application (Farmer Side)}
+
+\begin{table}[h!]
+	\caption[Functional Testing Form for Mobile Application (Farmer Side).]{
+		\textbf{Table \thetable}\\
+		\textit{Functional Testing Form for Mobile Application (Farmer Side)}
+	}
+	\centering
+	\begin{tabular}{m{0.6cm}|m{4cm}|m{3.5cm}|m{0.8cm}|m{0.7cm}|m{2cm}}
+		\hline
+		\textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
+		1 & User login and authentication. & Users can log in using valid credentials. & & & \\ \hline
+		2 & Soil health readings display correctly. & Dashboard shows latest sensor readings. & & & \\ \hline
+		3 & Crop recommendation generation. & App suggests appropriate crops based on soil data. & & & \\ \hline
+		4 & Fertilizer recommendation with dosage and schedule. & Correct fertilizer type and amount displayed. & & & \\ \hline
+		5 & Multiple crop recommendations work without error. & The system handles multiple queries smoothly. & & & \\ \hline
+		6 & Offline mode and data synchronization. & Data syncs automatically once reconnected. & & & \\ \hline
+		7 & Farm information update. & Farmers can add/edit farm details successfully. & & & \\ \hline
+	\end{tabular}
+	\label{tab:functional_testing_B}
+\end{table}
+
+\pagebreak
+
+\textbf{C. Web Application (Administrator Side)}
+
+\begin{table}[h!]
+	\caption[Functional Testing Form for Web Application (Administrator Side).]{
+		\textbf{Table \thetable}\\
+		\textit{Functional Testing Form for Web Application (Administrator Side)}
+	}
+	\centering
+	\begin{tabular}{m{0.6cm}|m{4cm}|m{3.5cm}|m{0.8cm}|m{0.7cm}|m{2cm}}
+		\hline
+		\textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
+		1 & Admin login and authentication. & DA officials can securely log in. & & & \\ \hline
+		2 & Real-time soil health dashboard. & Data from sensors updates in real time. & & & \\ \hline
+		3 & GIS mapping visualization. & Farm locations shown accurately on the map. & & & \\ \hline
+		4 & Farmer profile management. & Officials can view and edit farmer data. & & & \\ \hline
+		5 & Crop rules and recommendation management. & Admins can modify rules and save updates. & & & \\ \hline
+		6 & Web responsiveness. & The system is accessible and functional on all devices. & & & \\ \hline
+	\end{tabular}
+	\label{tab:functional_testing_C}
+\end{table}
+
+\pagebreak
+
+\textbf{D. System-Wide Features}
+
+\begin{table}[h!]
+	\caption[Functional Testing Form for System-Wide Features.]{
+		\textbf{Table \thetable}\\
+		\textit{Functional Testing Form for System-Wide Features}
+	}
+	\centering
+	\begin{tabular}{m{0.6cm}|m{4cm}|m{3.5cm}|m{0.8cm}|m{0.7cm}|m{2cm}}
+		\hline
+		\textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
+		1 & End-to-end data flow. & Data moves seamlessly from sensor → gateway → Firebase → apps. & & & \\ \hline
+		2 & Error handling for missing/corrupt data. & System displays proper error messages or retries. & & & \\ \hline
+		3 & Security and access control. & Only authorized users can access restricted features. & & & \\ \hline
+		4 & Multi-user capability. & Multiple users can operate simultaneously without system crash. & & & \\ \hline
+	\end{tabular}
+	\label{tab:functional_testing_D}
+\end{table}
+
+\pagebreak
+
+% ===== APPENDIX C =====
+\centering
+\section*{APPENDIX C}
+\addcontentsline{toc}{section}{APPENDIX C}
+\begin{center}
+	{\normalfont\normalsize USABILITY TESTING SCALE}
+\end{center}
+
+\textbf{System Usability Scale (SUS) Questionnaire}
+
+\begin{figure}[h!]
+	\centering
+	\includegraphics[width=1\linewidth]{figures/sus-form.pdf}
+	\label{fig:sus-form}
+\end{figure}
+
+\pagebreak
+
+% ===== APPENDIX D =====
+\centering
+\section*{APPENDIX D}
+\addcontentsline{toc}{section}{APPENDIX D}
+\begin{center}
+	{\normalfont\normalsize TESTING CONDUCTED}
+\end{center}
+Screenshots and summary of the functional and usability tests performed for the SapSense system.
+
+% ===== APPENDIX E =====
+\centering
+\section*{APPENDIX E}
+\addcontentsline{toc}{section}{APPENDIX E}
+\begin{center}
+	{\normalfont\normalsize LETTER OF CONSENT FOR INTERVIEW}
+\end{center}
+
+% ===== APPENDIX F =====
+\centering
+\section*{APPENDIX F}
+\addcontentsline{toc}{section}{APPENDIX F}
+\begin{center}
+	{\normalfont\normalsize LETTER OF REQUEST FOR SOIL TESTING KIT}
+\end{center}
+
+% ===== APPENDIX G =====
+\centering
+\section*{APPENDIX G}
+\addcontentsline{toc}{section}{APPENDIX G}
+\begin{center}
+	{\normalfont\normalsize DOCUMENTS REVIEWED}
+\end{center}
+
+% ===== APPENDIX H =====
+\centering
+\section*{APPENDIX H}
+\addcontentsline{toc}{section}{APPENDIX H}
+\begin{center}
+	{\normalfont\normalsize INTERVIEW QUESTIONS}
+\end{center}
+
+% ===== APPENDIX I =====
+\centering
+\section*{APPENDIX I}
+\addcontentsline{toc}{section}{APPENDIX I}
+\begin{center}
+	{\normalfont\normalsize CALIBRATION OF SENSORS}
+\end{center}
+Calibration data for pH sensor, ultrasonic sensor, and DHT11 sensor used in SapSense, verified through soil testing kit and environmental readings.
+
+% ===== APPENDIX J =====
+\centering
+\section*{APPENDIX J}
+\addcontentsline{toc}{section}{APPENDIX J}
+\begin{center}
+	{\normalfont\normalsize DOCUMENTATION OF THE IMPLEMENTATION}
+\end{center}
+Includes photos and records of the actual system assembly, sensor integration, and field testing.
+
+% ===== APPENDIX K =====
+\centering
+\section*{APPENDIX K}
+\addcontentsline{toc}{section}{APPENDIX K}
+\begin{center}
+	{\normalfont\normalsize FUNCTIONAL AND USABILITY TESTING CONDUCTED}
+\end{center}
+Detailed observations, user feedback, and performance summaries gathered during field trials.
+
+% ===== APPENDIX L =====
+\centering
+\section*{APPENDIX L}
+\addcontentsline{toc}{section}{APPENDIX L}
+\begin{center}
+	{\normalfont\normalsize SAP COLLECTION RESULTS}
+\end{center}
+
+% ===== APPENDIX M =====
+\centering
+\section*{APPENDIX M}
+\addcontentsline{toc}{section}{APPENDIX M}
+\begin{center}
+	{\normalfont\normalsize SENSOR DATA SHEET}
+\end{center}
+Technical specifications of sensors used: pH sensor, ultrasonic sensor, DHT11, ESP32, and solar components.
+
+% ===== APPENDIX N =====
+\centering
+\section*{APPENDIX N}
+\addcontentsline{toc}{section}{APPENDIX N}
+\begin{center}
+	{\normalfont\normalsize TURNITIN RESULTS}
+\end{center}
+
+% ===== APPENDIX O =====
+\centering
+\section*{APPENDIX O}
+\addcontentsline{toc}{section}{APPENDIX O}
+\begin{center}
+	{\normalfont\normalsize GRAMMARIAN RESULTS}
+\end{center}
