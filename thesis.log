@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.4) (preloaded format=xelatex 2025.9.29)  17 OCT 2025 13:24
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.4) (preloaded format=xelatex 2025.9.29)  17 OCT 2025 14:16
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -628,11 +628,6 @@ File: uwasy.fd 2020/01/19 v2.4 Wasy-2 symbol font definitions
 
 
 [4] (thesis.lot
-Overfull \hbox (1.351pt too wide) in paragraph at lines 9--9
- [][] [][]\TU/lmr/m/n/12 Functional Testing Form for Hardware and Data Cap- 
- []
-
-
 Overfull \hbox (16.02301pt too wide) in paragraph at lines 10--10
  [][] [][]\TU/lmr/m/n/12 Functional Testing Form for Mobile Application (Farmer
  
@@ -1042,264 +1037,483 @@ File: figures/Gantt-Chart.pdf Graphic file (type pdf)
 
 
 ]
-Overfull \hbox (4.00018pt too wide) in paragraph at lines 39--39
+Overfull \hbox (4.00018pt too wide) in paragraph at lines 37--37
 []|\TU/lmr/bx/n/12 No.| 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 40--40
-[]|\TU/lmr/m/n/12 Sensor activates
+Overfull \hbox (6.56706pt too wide) in alignment at lines 31--38
+ [] [] [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 2326) in paragraph at lines 41--41
-[]|\TU/lmr/m/n/12 pH, Ultrasonic, and
+Overfull \hbox (4.00018pt too wide) in paragraph at lines 41--41
+[]|\TU/lmr/bx/n/12 No.| 
  []
 
 
-Underfull \hbox (badness 5563) in paragraph at lines 41--41
+Overfull \hbox (6.56706pt too wide) in alignment at lines 38--42
+ [] [] [] [] [] [] 
+ []
+
+
+Overfull \hbox (6.56706pt too wide) in alignment at lines 42--45
+ [] [] [] [] [] [] 
+ []
+
+
+Overfull \hbox (6.56706pt too wide) in alignment at lines 45--47
+ [] [] [] [] [] [] 
+ []
+
+
+Underfull \hbox (badness 3428) in paragraph at lines 49--49
+[]|\TU/lmr/m/n/12 pH sensor measures
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 49--49
+[]|\TU/lmr/m/n/12 Readings match
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 49--49
+\TU/lmr/m/n/12 ter within ±0.1
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 50--50
+[]|\TU/lmr/m/n/12 pH sensor triggers
+ []
+
+
+Underfull \hbox (badness 4467) in paragraph at lines 50--50
+[]|\TU/lmr/m/n/12 System sends vi-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 50--50
+\TU/lmr/m/n/12 sual/audio alert
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 51--51
+[]|\TU/lmr/m/n/12 Ultrasonic sensor
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 51--51
+[]|\TU/lmr/m/n/12 Displayed volume
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 51--51
+\TU/lmr/m/n/12 matches manual
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 52--52
+[]|\TU/lmr/m/n/12 Ultrasonic sensor
+ []
+
+
+Underfull \hbox (badness 5741) in paragraph at lines 52--52
+\TU/lmr/m/n/12 transmits data cor-
+ []
+
+
+Underfull \hbox (badness 1845) in paragraph at lines 52--52
+[]|\TU/lmr/m/n/12 Sensor values up-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 53--53
+[]|\TU/lmr/m/n/12 Readings match
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 53--53
+\TU/lmr/m/n/12 thermome-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 53--53
+\TU/lmr/m/n/12 ter/hygrometer
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 53--53
+\TU/lmr/m/n/12 within ±2°C /
+ []
+
+
+Underfull \hbox (badness 3209) in paragraph at lines 54--54
+[]|\TU/lmr/m/n/12 ESP32 processes all
+ []
+
+
+Underfull \hbox (badness 5787) in paragraph at lines 54--54
+[]|\TU/lmr/m/n/12 Data packets re-
+ []
+
+
+Underfull \hbox (badness 1635) in paragraph at lines 55--55
+\TU/lmr/m/n/12 tery maintain stable
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 55--55
+[]|\TU/lmr/m/n/12 Device operates
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 55--55
+\TU/lmr/m/n/12 continuously for
+ []
+
+
+Underfull \hbox (badness 2903) in paragraph at lines 55--55
+\TU/lmr/m/n/12 24 hours without
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 56--56
+[]|\TU/lmr/m/n/12 Device performance
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 56--56
+\TU/lmr/m/n/12 under varied field
+ []
+
+
+Underfull \hbox (badness 5563) in paragraph at lines 56--56
 []|\TU/lmr/m/n/12 Accurate readings
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 42--42
-[]|\TU/lmr/m/n/12 Readings show
+Underfull \hbox (badness 10000) in paragraph at lines 56--56
+\TU/lmr/m/n/12 observed during
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 42--42
-\TU/lmr/m/n/12 minimal variance
+Underfull \hbox (badness 10000) in paragraph at lines 56--56
+\TU/lmr/m/n/12 day/night and
  []
 
 
-Underfull \hbox (badness 6220) in paragraph at lines 43--43
-[]|\TU/lmr/m/n/12 ESP32 collects and
+Overfull \hbox (6.56706pt too wide) in alignment at lines 47--57
+ [] [] [] [] [] [] 
  []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-[]|\TU/lmr/m/n/12 Data packets
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 43--43
-\TU/lmr/m/n/12 successfully sent
- []
-
-
-Underfull \hbox (badness 8113) in paragraph at lines 43--43
-\TU/lmr/m/n/12 to Raspberry Pi
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 44--44
-[]|\TU/lmr/m/n/12 Database shows
- []
-
-
-Overfull \hbox (6.56706pt too wide) in paragraph at lines 37--47
- [][] 
- []
-
-
 
 [73]
-Overfull \hbox (4.00018pt too wide) in paragraph at lines 61--61
+Overfull \hbox (4.00018pt too wide) in paragraph at lines 69--69
 []|\TU/lmr/bx/n/12 No.| 
  []
 
 
-Underfull \hbox (badness 3271) in paragraph at lines 62--62
-[]|\TU/lmr/m/n/12 User login and au-
+Overfull \hbox (6.56706pt too wide) in alignment at lines 63--70
+ [] [] [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 2662) in paragraph at lines 62--62
-[]|\TU/lmr/m/n/12 Users can log in
+Overfull \hbox (4.00018pt too wide) in paragraph at lines 73--73
+[]|\TU/lmr/bx/n/12 No.| 
  []
 
 
-Underfull \hbox (badness 3302) in paragraph at lines 63--63
-[]|\TU/lmr/m/n/12 Soil health readings
+Overfull \hbox (6.56706pt too wide) in alignment at lines 70--74
+ [] [] [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 63--63
-[]|\TU/lmr/m/n/12 Dashboard shows
+Overfull \hbox (6.56706pt too wide) in alignment at lines 74--77
+ [] [] [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 2600) in paragraph at lines 64--64
-[]|\TU/lmr/m/n/12 App suggests ap-
+Overfull \hbox (6.56706pt too wide) in alignment at lines 77--79
+ [] [] [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 64--64
-\TU/lmr/m/n/12 propriate crops
+Underfull \hbox (badness 10000) in paragraph at lines 81--81
+[]|\TU/lmr/m/n/12 Farmer login with
  []
 
 
-Underfull \hbox (badness 6608) in paragraph at lines 65--65
-[]|\TU/lmr/m/n/12 Fertilizer recommen-
+Underfull \hbox (badness 10000) in paragraph at lines 81--81
+[]|\TU/lmr/m/n/12 User successfully
  []
 
 
-Underfull \hbox (badness 7451) in paragraph at lines 65--65
-\TU/lmr/m/n/12 dation with dosage
+Underfull \hbox (badness 3758) in paragraph at lines 82--82
+[]|\TU/lmr/m/n/12 Login attempt with
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 65--65
-[]|\TU/lmr/m/n/12 Correct fertilizer
+Underfull \hbox (badness 2426) in paragraph at lines 82--82
+\TU/lmr/m/n/12 message and pre-
  []
 
 
-Underfull \hbox (badness 2495) in paragraph at lines 65--65
-\TU/lmr/m/n/12 type and amount
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+[]|\TU/lmr/m/n/12 Dashboard displays
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 66--66
-[]|\TU/lmr/m/n/12 Multiple crop rec-
+Underfull \hbox (badness 3792) in paragraph at lines 83--83
+\TU/lmr/m/n/12 correct sensor read-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 66--66
-\TU/lmr/m/n/12 ommendations work
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+[]|\TU/lmr/m/n/12 pH, temperature,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 66--66
-\TU/lmr/m/n/12 multiple queries
+Underfull \hbox (badness 10000) in paragraph at lines 83--83
+\TU/lmr/m/n/12 web and device
  []
 
 
-Underfull \hbox (badness 3229) in paragraph at lines 67--67
-[]|\TU/lmr/m/n/12 Data syncs auto-
+Underfull \hbox (badness 10000) in paragraph at lines 84--84
+[]|\TU/lmr/m/n/12 Alert appears
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 68--68
-[]|\TU/lmr/m/n/12 Farmers can
+Underfull \hbox (badness 10000) in paragraph at lines 84--84
+\TU/lmr/m/n/12 promptly with
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 68--68
-\TU/lmr/m/n/12 add/edit farm
+Underfull \hbox (badness 5893) in paragraph at lines 85--85
+[]|\TU/lmr/m/n/12 Container full alert
  []
 
 
-Overfull \hbox (6.56706pt too wide) in paragraph at lines 59--71
- [][] 
+Underfull \hbox (badness 10000) in paragraph at lines 85--85
+[]|\TU/lmr/m/n/12 Notification
  []
 
 
+Underfull \hbox (badness 10000) in paragraph at lines 85--85
+\TU/lmr/m/n/12 matches actual
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 86--86
+[]|\TU/lmr/m/n/12 Report values
+ []
+
+
+Underfull \hbox (badness 4752) in paragraph at lines 88--88
+[]|\TU/lmr/m/n/12 Consistent perfor-
+ []
+
+
+Underfull \hbox (badness 3364) in paragraph at lines 88--88
+\TU/lmr/m/n/12 mance across de-
+ []
+
+
+Overfull \hbox (6.56706pt too wide) in alignment at lines 79--90
+ [] [] [] [] [] [] 
+ []
 
 [74]
-Overfull \hbox (4.00018pt too wide) in paragraph at lines 85--85
+Overfull \hbox (4.00018pt too wide) in paragraph at lines 103--103
 []|\TU/lmr/bx/n/12 No.| 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 87--87
-\TU/lmr/m/n/12 updates in real
+Overfull \hbox (6.56706pt too wide) in alignment at lines 97--104
+ [] [] [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 88--88
-[]|\TU/lmr/m/n/12 Farm locations
+Overfull \hbox (4.00018pt too wide) in paragraph at lines 107--107
+[]|\TU/lmr/bx/n/12 No.| 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 88--88
-\TU/lmr/m/n/12 shown accurately
+Overfull \hbox (6.56706pt too wide) in alignment at lines 104--108
+ [] [] [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 2318) in paragraph at lines 89--89
-[]|\TU/lmr/m/n/12 Farmer profile man-
+Overfull \hbox (6.56706pt too wide) in alignment at lines 108--111
+ [] [] [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 1552) in paragraph at lines 89--89
-[]|\TU/lmr/m/n/12 Officials can view
+Overfull \hbox (6.56706pt too wide) in alignment at lines 111--113
+ [] [] [] [] [] [] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 89--89
-\TU/lmr/m/n/12 and edit farmer
+Underfull \hbox (badness 10000) in paragraph at lines 115--115
+[]|\TU/lmr/m/n/12 Admin login with
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 90--90
-[]|\TU/lmr/m/n/12 Crop rules and
+Underfull \hbox (badness 10000) in paragraph at lines 117--117
+[]|\TU/lmr/m/n/12 Dashboard displays
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 90--90
-\TU/lmr/m/n/12 recommendation
+Underfull \hbox (badness 10000) in paragraph at lines 117--117
+\TU/lmr/m/n/12 real-time readings
  []
 
 
-Underfull \hbox (badness 1242) in paragraph at lines 91--91
-\TU/lmr/m/n/12 cessible and func-
+Underfull \hbox (badness 10000) in paragraph at lines 117--117
+\TU/lmr/m/n/12 (pH, temperature,
  []
 
 
-Underfull \hbox (badness 2875) in paragraph at lines 91--91
-\TU/lmr/m/n/12 tional on all de-
+Underfull \hbox (badness 2689) in paragraph at lines 117--117
+[]|\TU/lmr/m/n/12 Values match ac-
  []
 
 
-Overfull \hbox (6.56706pt too wide) in paragraph at lines 83--94
- [][] 
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
+[]|\TU/lmr/m/n/12 Report output
  []
 
 
+Underfull \hbox (badness 10000) in paragraph at lines 118--118
+\TU/lmr/m/n/12 matches raw
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 119--119
+[]|\TU/lmr/m/n/12 Notification alert
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 119--119
+\TU/lmr/m/n/12 dashboard with
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 120--120
+[]|\TU/lmr/m/n/12 Notification alert
+ []
+
+
+Underfull \hbox (badness 5460) in paragraph at lines 120--120
+\TU/lmr/m/n/12 when sap container
+ []
+
+
+Underfull \hbox (badness 1132) in paragraph at lines 120--120
+[]|\TU/lmr/m/n/12 Alert appears im-
+ []
+
+
+Underfull \hbox (badness 1430) in paragraph at lines 120--120
+\TU/lmr/m/n/12 mediately on web
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 121--121
+[]|\TU/lmr/m/n/12 Data visualization
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 122--122
+[]|\TU/lmr/m/n/12 Cross-browser com-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 123--123
+[]|\TU/lmr/m/n/12 System synchroniza-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 123--123
+\TU/lmr/m/n/12 tion after network
+ []
+
+
+Underfull \hbox (badness 4582) in paragraph at lines 123--123
+\TU/lmr/m/n/12 updates after re-
+ []
+
+
+Overfull \hbox (6.56706pt too wide) in alignment at lines 113--124
+ [] [] [] [] [] [] 
+ []
 
 [75]
-Overfull \hbox (4.00018pt too wide) in paragraph at lines 108--108
+Overfull \hbox (4.00018pt too wide) in paragraph at lines 137--137
 []|\TU/lmr/bx/n/12 No.| 
  []
 
 
-Underfull \hbox (badness 1320) in paragraph at lines 109--109
+Overfull \hbox (6.56706pt too wide) in alignment at lines 131--138
+ [] [] [] [] [] [] 
+ []
+
+
+Overfull \hbox (4.00018pt too wide) in paragraph at lines 141--141
+[]|\TU/lmr/bx/n/12 No.| 
+ []
+
+
+Overfull \hbox (6.56706pt too wide) in alignment at lines 138--142
+ [] [] [] [] [] [] 
+ []
+
+
+Overfull \hbox (6.56706pt too wide) in alignment at lines 142--145
+ [] [] [] [] [] [] 
+ []
+
+
+Overfull \hbox (6.56706pt too wide) in alignment at lines 145--147
+ [] [] [] [] [] [] 
+ []
+
+
+Underfull \hbox (badness 1320) in paragraph at lines 149--149
 \TU/lmr/m/n/12 lessly from sensor
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 110--110
+Underfull \hbox (badness 10000) in paragraph at lines 150--150
 []|\TU/lmr/m/n/12 Error handling for
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 110--110
+Underfull \hbox (badness 10000) in paragraph at lines 150--150
 []|\TU/lmr/m/n/12 System displays
  []
 
 
-Underfull \hbox (badness 1552) in paragraph at lines 110--110
+Underfull \hbox (badness 1552) in paragraph at lines 150--150
 \TU/lmr/m/n/12 proper error mes-
  []
 
 
-Underfull \hbox (badness 5050) in paragraph at lines 111--111
+Underfull \hbox (badness 5050) in paragraph at lines 151--151
 []|\TU/lmr/m/n/12 Security and access
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
+Underfull \hbox (badness 10000) in paragraph at lines 151--151
 []|\TU/lmr/m/n/12 Only authorized
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 111--111
+Underfull \hbox (badness 10000) in paragraph at lines 151--151
 \TU/lmr/m/n/12 users can access
  []
 
 
-Overfull \hbox (6.56706pt too wide) in paragraph at lines 106--115
- [][] 
+Overfull \hbox (6.56706pt too wide) in alignment at lines 147--153
+ [] [] [] [] [] [] 
  []
 
 
@@ -1334,17 +1548,17 @@ LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `thesis.out' has not changed.
-(rerunfilecheck)             Checksum: AF8AAE575F497539087746998F25AF47;14412.
+(rerunfilecheck)             Checksum: 56CB007C7AC670D59AB3FFE3162C884A;14412.
  )
 (\end occurred inside a group at level 1)
 
 ### simple group (level 1) entered at line 3 ({)
 ### bottom level 
 Here is how much of TeX's memory you used:
- 14494 strings out of 403245
- 226751 string characters out of 5460760
- 665046 words of memory out of 5000000
- 42688 multiletter control sequences out of 15000+600000
+ 14498 strings out of 403245
+ 226776 string characters out of 5460760
+ 675399 words of memory out of 5000000
+ 42692 multiletter control sequences out of 15000+600000
  633347 words of font info for 74 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  77i,12n,82p,1463b,684s stack positions out of 10000i,1000n,20000p,200000b,200000s

@@ -7,6 +7,8 @@ Reallocating 'name_of_file' (item size: 1) to 13 items.
 A level-1 auxiliary file: chapter2.aux
 Reallocating 'name_of_file' (item size: 1) to 13 items.
 A level-1 auxiliary file: chapter3.aux
+Reallocating 'name_of_file' (item size: 1) to 13 items.
+A level-1 auxiliary file: appendix.aux
 Reallocating 'name_of_file' (item size: 1) to 17 items.
 A level-1 auxiliary file: bibliography.aux
 Reallocating 'name_of_file' (item size: 1) to 4 items.
@@ -15,7 +17,7 @@ Reallocating 'name_of_file' (item size: 1) to 10 items.
 Database file #1: telemetry.bib
 You've used 14 entries,
             1940 wiz_defined-function locations,
-            582 strings with 7132 characters,
+            583 strings with 7144 characters,
 and the built_in function-call counts, 6412 in all, are:
 = -- 611
 > -- 349
