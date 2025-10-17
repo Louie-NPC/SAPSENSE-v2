@@ -7,13 +7,14 @@
 \section*{APPENDIX A}
 \addcontentsline{toc}{section}{APPENDIX A}
 \begin{center}
-	{\normalfont\normalsize GANTT CHART}
+    {\normalfont\normalsize GANTT CHART}
 \end{center}
 
 \begin{figure}[h!]
-	\centering
-	\includegraphics[width=1\linewidth]{figures/Gantt-Chart.pdf}
-	\label{fig:gantt_chart}
+    \centering
+    \includegraphics[width=1\linewidth]{figures/Gantt-Chart.pdf}
+    %\caption{Project Gantt Chart}
+    \label{fig:gantt_chart}
 \end{figure}
 
 \pagebreak
@@ -22,31 +23,32 @@
 \section*{APPENDIX B}
 \addcontentsline{toc}{section}{APPENDIX B}
 \begin{center}
-	{\normalfont\normalsize FUNCTIONAL TESTING FORM}
+    {\normalfont\normalsize FUNCTIONAL TESTING FORM}
 \end{center}
 
 % ===== A. SapSense Device =====
 \textbf{A. SapSense Device}
 
-\begin{longtable}{m{0.6cm}|m{4cm}|m{3.5cm}|m{0.8cm}|m{0.7cm}|m{2cm}}
-	\caption[Functional Testing for SapSense Device.]{
-		\textbf{Table \thetable}\\
-		\textit{Functional Testing of the SapSense Device}
-	}
-	\label{tab:functional_sapsense_device} \\ \hline
-	\textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
-	\endfirsthead
-	
-	\multicolumn{6}{c}{{\bfseries Table \thetable\ (continued)}}\\[0.5em]\hline
-	\textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
-	\endhead
-	
-	\hline \multicolumn{6}{r}{{\textit{Continued on next page...}}}\\ \hline
-	\endfoot
-	\hline
-	\endlastfoot
-	
-	1 & pH sensor measures sap acidity accurately. & Readings match calibrated pH meter within ±0.1 accuracy. & & & \\ \hline
+\begin{longtable}{p{0.6cm}|p{4cm}|p{3.8cm}|p{.8cm}|p{.8cm}|p{1.5cm}}
+    \caption[Functional Testing for SapSense Device.]{
+        \textbf{Table \thetable}\\
+        \textit{Functional Testing of the SapSense Device}
+    } \label{tab:functional_sapsense_device} \\
+
+    \hline
+    \textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
+    \endfirsthead
+
+    \multicolumn{6}{l}{\textit{Continuation of Table \thetable}} \\ \hline
+    \textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
+    \endhead
+
+    \hline
+    \endfoot
+    \hline
+    \endlastfoot
+
+          1 & pH sensor measures sap acidity accurately. & Readings match calibrated pH meter within ±0.1 accuracy. & & & \\ \hline
 	2 & pH sensor triggers alert when pH < 5.3 or > 7.5. & System sends visual/audio alert and logs event. & & & \\ \hline
 	3 & Ultrasonic sensor measures sap volume in container. & Displayed volume matches manual measuring cylinder within ±5\%. & & & \\ \hline
 	4 & Ultrasonic sensor transmits data correctly to ESP32. & Sensor values update in serial monitor without delay. & & & \\ \hline
@@ -56,29 +58,29 @@
 	8 & Device performance under varied field conditions. & Accurate readings observed during day/night and weather changes. & & & \\ \hline
 \end{longtable}
 
-
 % ===== B. Mobile Application (Farmer Side) =====
 \textbf{B. Mobile Application (Farmer Side)}
 
-\begin{longtable}{m{0.6cm}|m{4cm}|m{3.5cm}|m{0.8cm}|m{0.7cm}|m{2cm}}
-	\caption[Functional Testing Form for Mobile Application (Farmer Side).]{
-		\textbf{Table \thetable}\\
-		\textit{Functional Testing Form for Mobile Application (Farmer Side)}
-	}
-	\label{tab:functional_mobile_app} \\ \hline
-	\textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
-	\endfirsthead
-	
-	\multicolumn{6}{c}{{\bfseries Table \thetable\ (continued)}}\\[0.5em]\hline
-	\textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
-	\endhead
-	
-	\hline \multicolumn{6}{r}{{\textit{Continued on next page...}}}\\ \hline
-	\endfoot
-	\hline
-	\endlastfoot
-	
-	1 & Farmer login with valid credentials. & User successfully logs in to the app. & & & \\ \hline
+\begin{longtable}{p{0.6cm}|p{4cm}|p{3.8cm}|p{.8cm}|p{.8cm}|p{1.5cm}}
+    \caption[Functional Testing Form for Mobile Application (Farmer Side).]{
+        \textbf{Table \thetable}\\
+        \textit{Functional Testing Form for Mobile Application (Farmer Side)}
+    } \label{tab:functional_mobile_app} \\
+
+    \hline
+    \textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
+    \endfirsthead
+
+    \multicolumn{6}{l}{\textit{Continuation of Table \thetable}} \\ \hline
+    \textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
+    \endhead
+
+    \hline
+    \endfoot
+    \hline
+    \endlastfoot
+
+           1 & Farmer login with valid credentials. & User successfully logs in to the app. & & & \\ \hline
 	2 & Login attempt with invalid credentials. & App displays error message and prevents access. & & & \\ \hline
 	3 & Dashboard displays correct sensor readings. & pH, temperature, and volume match web and device data. & & & \\ \hline
 	4 & pH < 5.3 triggers mobile notification. & Alert appears promptly with correct timestamp. & & & \\ \hline
@@ -89,30 +91,29 @@
 	9 & Network reconnection test. & Data automatically syncs after internet restoration. & & & \\ \hline
 \end{longtable}
 
-
-
 % ===== C. Web Application (Administrator Side) =====
 \textbf{C. Web Application (Administrator Side)}
 
-\begin{longtable}{m{0.6cm}|m{4cm}|m{3.5cm}|m{0.8cm}|m{0.7cm}|m{2cm}}
-	\caption[Functional Testing Form for Web Application (Administrator Side).]{
-		\textbf{Table \thetable}\\
-		\textit{Functional Testing Form for Web Application (Administrator Side)}
-	}
-	\label{tab:functional_web_app} \\ \hline
-	\textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
-	\endfirsthead
-	
-	\multicolumn{6}{c}{{\bfseries Table \thetable\ (continued)}}\\[0.5em]\hline
-	\textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
-	\endhead
-	
-	\hline \multicolumn{6}{r}{{\textit{Continued on next page...}}}\\ \hline
-	\endfoot
-	\hline
-	\endlastfoot
-	
-	1 & Admin login with valid credentials. & Admin successfully logs into the system. & & & \\ \hline
+\begin{longtable}{p{0.6cm}|p{4cm}|p{3.8cm}|p{.8cm}|p{.8cm}|p{1.5cm}}
+    \caption[Functional Testing Form for Web Application (Administrator Side).]{
+        \textbf{Table \thetable}\\
+        \textit{Functional Testing Form for Web Application (Administrator Side)}
+    } \label{tab:functional_web_app} \\
+
+    \hline
+    \textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
+    \endfirsthead
+
+    \multicolumn{6}{l}{\textit{Continuation of Table \thetable}} \\ \hline
+    \textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
+    \endhead
+
+    \hline
+    \endfoot
+    \hline
+    \endlastfoot
+
+ 	1 & Admin login with valid credentials. & Admin successfully logs into the system. & & & \\ \hline
 	2 & Admin login with invalid credentials. & System denies access and shows error message. & & & \\ \hline
 	3 & Dashboard displays real-time readings (pH, temperature, volume). & Values match actual sensor readings within 5-second update rate. & & & \\ \hline
 	4 & Harvest report generation. & Report output matches raw database data. & & & \\ \hline
@@ -123,35 +124,6 @@
 	9 & System synchronization after network loss. & Data automatically updates after reconnection. & & & \\ \hline
 \end{longtable}
 
-
-
-% ===== D. System-Wide Features =====
-\textbf{D. System-Wide Features}
-
-\begin{longtable}{m{0.6cm}|m{4cm}|m{3.5cm}|m{0.8cm}|m{0.7cm}|m{2cm}}
-	\caption[Functional Testing Form for System-Wide Features.]{
-		\textbf{Table \thetable}\\
-		\textit{Functional Testing Form for System-Wide Features}
-	}
-	\label{tab:functional_testing_D} \\ \hline
-	\textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
-	\endfirsthead
-	
-	\multicolumn{6}{c}{{\bfseries Table \thetable\ (continued)}}\\[0.5em]\hline
-	\textbf{No.} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Yes} & \textbf{No} & \textbf{Remarks} \\ \hline
-	\endhead
-	
-	\hline \multicolumn{6}{r}{{\textit{Continued on next page...}}}\\ \hline
-	\endfoot
-	\hline
-	\endlastfoot
-	
-	1 & End-to-end data flow. & Data moves seamlessly from sensor → gateway → Firebase → apps. & & & \\ \hline
-	2 & Error handling for missing/corrupt data. & System displays proper error messages or retries. & & & \\ \hline
-	3 & Security and access control. & Only authorized users can access restricted features. & & & \\ \hline
-	4 & Multi-user capability. & Multiple users can operate simultaneously without system crash. & & & \\ \hline
-\end{longtable}
-
 \pagebreak
 
 % ===== APPENDIX C =====
@@ -159,18 +131,20 @@
 \section*{APPENDIX C}
 \addcontentsline{toc}{section}{APPENDIX C}
 \begin{center}
-	{\normalfont\normalsize USABILITY TESTING SCALE}
+    {\normalfont\normalsize USABILITY TESTING SCALE}
 \end{center}
 
 \textbf{System Usability Scale (SUS) Questionnaire}
 
 \begin{figure}[h!]
-	\centering
-	\includegraphics[width=1\linewidth]{figures/sus-form.pdf}
-	\label{fig:sus-form}
+    \centering
+    \includegraphics[width=1\linewidth]{figures/sus-form.pdf}
+   % \caption{System Usability Scale (SUS) Form}
+    \label{fig:sus-form}
 \end{figure}
 
 \pagebreak
+
 
 % ===== APPENDIX D =====
 \centering
@@ -220,7 +194,6 @@ Screenshots and summary of the functional and usability tests performed for the 
 \begin{center}
 	{\normalfont\normalsize CALIBRATION OF SENSORS}
 \end{center}
-Calibration data for pH sensor, ultrasonic sensor, and DHT11 sensor used in SapSense, verified through soil testing kit and environmental readings.
 
 % ===== APPENDIX J =====
 \centering

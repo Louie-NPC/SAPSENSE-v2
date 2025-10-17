@@ -283,6 +283,7 @@ Figure~\ref{fig:diagram_farmers} presents the interaction between Coconut Farmer
 \subsection{Use Case Diagram}
 
 	The Use Case Diagram visually represents how different actors interact with the SapSense system. It passively captures real time monitoring data relaying them to the farming staff to actively tell them if a potential harvest is at hand or if there are any anomalies in the data collection that warrant it to be checked on.\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
+
 	
 	\begin{figure}[h!]
 		% Custom caption before the graphic
@@ -292,13 +293,16 @@ Figure~\ref{fig:diagram_farmers} presents the interaction between Coconut Farmer
 		}
 		
 		\centering
-		\includegraphics[width=1\textwidth]{figures/SapSense_UseCaseClient.pdf}
+		\includegraphics[width=\textwidth]{figures/SapSense_UseCaseClient.pdf}
 		\label{fig:usecase_client}
 	\end{figure}
 	
+The Figure~\ref{fig:usecase_client} client-side use case diagram for SapSense outlines the core workflow for the farmer. After logging into the mobile app, the farmer is presented with a dashboard to view their assigned sap collection containers and check their current status, such as fill level. The system actively extends this functionality by automatically sending the farmer critical notifications. These alerts inform the farmer when a container is full and ready for harvest or, crucially, if the sap's pH level has reached a critical point, indicating potential spoilage and the need for immediate collection to preserve maximum desired quantity and quality.\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
 
-	The Figure~\ref{fig:usecase_client} client-side use case diagram for SapSense outlines the core workflow for the farmer. After logging into the mobile app, the farmer is presented with a dashboard to view their assigned sap collection containers and check their current status, such as fill level. The system actively extends this functionality by automatically sending the farmer critical notifications. These alerts inform the farmer when a container is full and ready for harvest or, crucially, if the sap's pH level has reached a critical point, indicating potential spoilage and the need for immediate collection to preserve maximum desired quantity and quality.\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
-	
+Figure~\ref{fig:usecase_admin} illustrates the administrator-side use case diagram of the SapSense system. After logging into the web dashboard, the administrator is provided with a complete view of the management and administrative functionalities.
+	 The core functions include monitoring the entire operation by viewing all assigned containers and receiving system-generated notifications about their status. The administrator can also directly manage the system's core elements, which includes registering and assigning containers to farmers, as well as creating and managing farmer profiles. Furthermore, the system facilitates communication by allowing the administrator to send notifications directly to farmers, likely to relay instructions or important updates based on the alerts received.
+
+
 	\begin{figure}[h!]
 		% Custom caption before the graphic
 		\caption[Administrator-side Use Case Diagram.]{
@@ -307,20 +311,17 @@ Figure~\ref{fig:diagram_farmers} presents the interaction between Coconut Farmer
 		}
 		
 		\centering
-		\includegraphics[width=1\textwidth]{figures/SapSense_UseCaseAdmin.pdf}
+		\includegraphics[width=\textwidth]{figures/SapSense_UseCaseAdmin.pdf}
 		\label{fig:usecase_admin}
 	\end{figure}
 	
 	\pagebreak
 	
-	Figure~\ref{fig:usecase_admin} illustrates the administrator-side use case diagram of the SapSense system. After logging into the web dashboard, the administrator is provided with a complete view of the management and administrative functionalities.
-	 The core functions include monitoring the entire operation by viewing all assigned containers and receiving system-generated notifications about their status. The administrator can also directly manage the system's core elements, which includes registering and assigning containers to farmers, as well as creating and managing farmer profiles. Furthermore, the system facilitates communication by allowing the administrator to send notifications directly to farmers, likely to relay instructions or important updates based on the alerts received.
 	
 \subsection{Activity Diagram}
 
 	The Activity Diagram shows the sequence of actions within the SapSense system. It illustrates how farmers and administrators interact with the system from login to container assignment, data monitoring, and feedback. The diagram also captures decision points, such as determining whether the sap meets quality standards, and shows the resulting actions like harvest approval, rejection, or reporting. It emphasizes the flow of information between users and the system to ensure timely collection and reduced wastage.\captionsetup[figure]{labelformat=empty, justification=raggedright, singlelinecheck=false}
 	
-	\pagebreak
 	\begin{figure}[h!]
 		% Custom caption before the graphic
 		\caption[Activity Diagram of Mobile App Notifier.]{
@@ -329,7 +330,7 @@ Figure~\ref{fig:diagram_farmers} presents the interaction between Coconut Farmer
 		}
 		
 		\centering
-		\includegraphics[width=1\linewidth]{figures/SapSense_MobileActivity.pdf}
+		\includegraphics[width=\linewidth]{figures/SapSense_MobileActivity.pdf}
 		\label{fig:mobile_activity}
 	\end{figure} 
 	
@@ -343,16 +344,18 @@ Figure~\ref{fig:diagram_farmers} presents the interaction between Coconut Farmer
 		}
 		
 		\centering
-		\includegraphics[width=0.65\linewidth]{figures/SapSense_WebActivity.pdf}
+		\includegraphics[width=0.7\linewidth]{figures/SapSense_WebActivity.pdf}
 		\label{fig:web_activity}
 	\end{figure}
 	
-	\pagebreak
+	
 	
 	Figure~\ref{fig:web_activity} demonstrates the administrator’s interaction with the SapSense web application. The diagram shows how the administrator navigates and manages the system through the web dashboard.
 	 The process begins with the administrator logging into the system and accessing the dashboard, which presents reports on yield, sap quality, and environmental conditions. A decision point evaluates whether the collected sap meets the required quality standards. If the standards are met, the batch is approved, recorded, and updated in the system. If the sap does not meet the standards, the system rejects the batch and notifies the farmer. This structured process ensures that only high-quality sap proceeds to production while providing administrators with oversight and control of farm operations.
 
 \subsection{User Interface Design}
+
+The following figure illustrates the admin interface of the SapSense system, which is designed to support management, monitoring, and decision-making tasks. It provides a clean and structured layout that allows the administrator to oversee farm operations with ease.
 
 \begin{figure}[h!]
 	% Custom caption before the graphic
@@ -367,7 +370,6 @@ Figure~\ref{fig:diagram_farmers} presents the interaction between Coconut Farmer
 \end{figure}
 
 \pagebreak
-The following figure illustrates the admin interface of the SapSense system, which is designed to support management, monitoring, and decision-making tasks. It provides a clean and structured layout that allows the administrator to oversee farm operations with ease.
 
 In Figure~\ref{fig:ui_design_admin}, the dashboard highlights critical information through summary panels that showcase the number of trees, active farmers, monthly harvest totals, overall salaries, and the average quality rating. These indicators help the admin keep track of productivity and system performance at a glance.
 
