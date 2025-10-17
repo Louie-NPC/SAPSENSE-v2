@@ -48,8 +48,8 @@
     \hline
     \endlastfoot
 
-          1 & pH sensor measures sap acidity accurately. & Readings match calibrated pH meter within ±0.1 accuracy. & & & \\ \hline
-	2 & pH sensor triggers alert when pH < 5.3 or > 7.5. & System sends visual/audio alert and logs event. & & & \\ \hline
+    1 & pH sensor measures sap acidity accurately. & Readings match calibrated pH meter within ±0.1 accuracy. & & & \\ \hline
+	2 & pH sensor triggers alert when pH $<$ 5.3 or $>$ 7.5. & System sends visual/audio alert and logs event. & & & \\ \hline
 	3 & Ultrasonic sensor measures sap volume in container. & Displayed volume matches manual measuring cylinder within ±5\%. & & & \\ \hline
 	4 & Ultrasonic sensor transmits data correctly to ESP32. & Sensor values update in serial monitor without delay. & & & \\ \hline
 	5 & DHT11 sensor records temperature and humidity accurately. & Readings match thermometer/hygrometer within ±2°C / ±5\%. & & & \\ \hline
@@ -83,7 +83,7 @@
            1 & Farmer login with valid credentials. & User successfully logs in to the app. & & & \\ \hline
 	2 & Login attempt with invalid credentials. & App displays error message and prevents access. & & & \\ \hline
 	3 & Dashboard displays correct sensor readings. & pH, temperature, and volume match web and device data. & & & \\ \hline
-	4 & pH < 5.3 triggers mobile notification. & Alert appears promptly with correct timestamp. & & & \\ \hline
+	4 & pH $<$ 5.3 triggers mobile notification. & Alert appears promptly with correct timestamp. & & & \\ \hline
 	5 & Container full alert displayed on app. & Notification matches actual field condition. & & & \\ \hline
 	6 & Harvest report generation. & Report values match stored data on server. & & & \\ \hline
 	7 & Farmer usability test (navigation). & User completes key actions without assistance. & & & \\ \hline
@@ -117,7 +117,7 @@
 	2 & Admin login with invalid credentials. & System denies access and shows error message. & & & \\ \hline
 	3 & Dashboard displays real-time readings (pH, temperature, volume). & Values match actual sensor readings within 5-second update rate. & & & \\ \hline
 	4 & Harvest report generation. & Report output matches raw database data. & & & \\ \hline
-	5 & Notification alert when pH < 5.3. & Alert displayed on dashboard with timestamp. & & & \\ \hline
+	5 & Notification alert when pH $<$ 5.3. & Alert displayed on dashboard with timestamp. & & & \\ \hline
 	6 & Notification alert when sap container full. & Alert appears immediately on web interface. & & & \\ \hline
 	7 & Data visualization charts update in real time. & Graphs refresh dynamically with new sensor inputs. & & & \\ \hline
 	8 & Cross-browser compatibility. & Site functions correctly on Chrome, Firefox, and Edge. & & & \\ \hline
