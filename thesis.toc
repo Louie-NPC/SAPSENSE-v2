@@ -1,12 +1,8 @@
 {\bfseries \hfill Page No.\vspace \bigskipamount \par }
 \contentsline {chapter}{TITLE PAGE}{i}{chapter*.1}%
-\contentsline {chapter}{APPROVAL SHEET}{ii}{chapter*.2}%
-\contentsline {chapter}{ABSTRACT}{iii}{chapter*.2}%
-\contentsline {chapter}{DEDICATION}{iv}{chapter*.2}%
-\contentsline {chapter}{ACKNOWLEDGMENT}{v}{chapter*.2}%
-\contentsline {chapter}{TABLE OF CONTENTS}{vii}{chapter*.2}%
-\contentsline {chapter}{LIST OF TABLES}{x}{chapter*.3}%
-\contentsline {chapter}{LIST OF FIGURES}{xi}{chapter*.4}%
+\contentsline {chapter}{TABLE OF CONTENTS}{ii}{chapter*.1}%
+\contentsline {chapter}{LIST OF TABLES}{v}{chapter*.2}%
+\contentsline {chapter}{LIST OF FIGURES}{vi}{chapter*.3}%
 \contentsline {chapter}{\numberline {1}INTRODUCTION}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Background of the Study}{1}{section.1.1}%
 \contentsline {section}{\numberline {1.2}Statement of the Problem}{4}{section.1.2}%
@@ -62,13 +58,21 @@
 \contentsline {subsection}{\numberline {3.11.3}Functional Testing of the Web Application}{67}{subsection.3.11.3}%
 \contentsline {subsection}{\numberline {3.11.4}Functional Testing of the Mobile Application}{68}{subsection.3.11.4}%
 \contentsline {subsection}{\numberline {3.11.5}Evaluation}{69}{subsection.3.11.5}%
-\contentsline {chapter}{\numberline {4}RESULTS AND DISCUSSION}{72}{chapter.4}%
-\contentsline {chapter}{\numberline {5}CONCLUSIONS AND RECOMMENDATIONS}{73}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Summary of Findings}{73}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Conclusion}{75}{section.5.2}%
-\contentsline {section}{\numberline {5.3}Recommendations}{77}{section.5.3}%
-\contentsline {chapter}{APPENDICES}{78}{chapter*.27}%
-\contentsline {chapter}{REFERENCES}{79}{chapter*.27}%
-\contentsline {chapter}{CURRICULUM VITAE}{81}{chapter*.28}%
-\contentsline {chapter}{CERTIFICATE OF AUTHENTIC AUTHORSHIP}{83}{chapter*.28}%
+\contentsline {chapter}{APPENDICES}{72}{chapter*.25}%
+\contentsline {section}{APPENDIX A}{72}{section*.26}%
+\contentsline {section}{APPENDIX B}{73}{section*.28}%
+\contentsline {section}{APPENDIX C}{77}{section*.33}%
+\contentsline {section}{APPENDIX D}{78}{section*.35}%
+\contentsline {section}{APPENDIX E}{78}{section*.36}%
+\contentsline {section}{APPENDIX F}{78}{section*.37}%
+\contentsline {section}{APPENDIX G}{78}{section*.38}%
+\contentsline {section}{APPENDIX H}{78}{section*.39}%
+\contentsline {section}{APPENDIX I}{78}{section*.40}%
+\contentsline {section}{APPENDIX J}{79}{section*.41}%
+\contentsline {section}{APPENDIX K}{79}{section*.42}%
+\contentsline {section}{APPENDIX L}{79}{section*.43}%
+\contentsline {section}{APPENDIX M}{79}{section*.44}%
+\contentsline {section}{APPENDIX N}{79}{section*.45}%
+\contentsline {section}{APPENDIX O}{80}{section*.46}%
+\contentsline {chapter}{REFERENCES}{81}{section*.46}%
 \contentsfinish 
