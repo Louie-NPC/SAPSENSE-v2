@@ -187,9 +187,9 @@ Figure~\ref{fig:sapsense_architecture} illustrates the detailed interactions bet
 \pagebreak
 \begin{figure}[h!]
 	% Custom caption before the graphic
-	\caption[Process flow of the SapSense system.]{
+	\caption[Process flow of Manual Process.]{
 		\textbf{Figure \thefigure}\\
-		\textit{Process flow of the SapSense system.}
+		\textit{Process flow of Manual Process.}
 	}
 	
 	\centering
@@ -405,42 +405,75 @@ At the bottom, the Quick Actions section has buttons for View Monitoring and Gen
 \section{Hardware Design}
 The hardware design of the system serves as the foundation for its overall functionality, reliability, and efficiency. It integrates a set of electronic components that work together to gather environmental data, process information, and ensure proper operation of the prototype. Each component was carefully selected based on performance, compatibility, and affordability, considering both technical requirements and cost efficiency. 
 
-\subsection{Materials, Descriptions,  and Cost}
+\subsection{Materials, Descriptions, Specifications, and Cost}
 
-\begin{longtable}{p{3.5cm}|p{5cm}|p{3cm}}
-    \caption[System Components, Description \& Cost.]{
-        \textbf{Table \thetable}\\
-        \textit{Hardware Components, Description \& Cost}
-    } \label{tab:system_components_cost} \\
-
-    \hline
-    \textbf{Component} & \textbf{Description} & \textbf{Cost} \\ \hline
-    \endfirsthead
-
-    % Continuation caption
-    \multicolumn{3}{l}{\textit{Continuation of Table \thetable}} \\ \hline
-    \textbf{Component} & \textbf{Description} & \textbf{Cost} \\ \hline
-    \endhead
-
-    \hline
-    \endfoot
-
-    \hline
-    \endlastfoot
-
-    % --- Table Content ---
-    pH Sensor & Measures coconut sap acidity, connected to microcontroller & ₱1,500 – ₱2,500 \\
-    Solar Panel - 12V 150mA (110x110mm) & Power system acting as a power source for lithium battery; mounted on a container lid & ₱300 – ₱600 \\
-    ESP32 & Collects sensor data, transmits via Wi-Fi to the server system, and enters sleep mode for power efficiency & ₱400 – ₱800 \\
-    Ultrasonic Sensor & Measures sap volume in the container, connected to Microcontroller & ₱100 – ₱250 \\
-    DHT11 Sensor & Monitors internal temperature/humidity, connected to Microcontroller & ₱80 – ₱150 \\
-    Firebase Realtime & Switch/router for secure Wi-Fi communication between Microcontroller and Database & – \\
-    Raspberry Pi 4 & Deploys a cloud server that holds microcontroller data for storage, dashboard, and reports; also deploys saved data onto the Web App and Mobile application & ₱3,800 – ₱5,000 \\
-    Network Infrastructure & Manages charging of a rechargeable battery from a solar panel while providing regulated power to the Microcontroller & ₱2,400 \\
-    WiFi Booster & Increases overall range and network reach of the server; reduces downtime in communication between microcontrollers & ₱400 – ₱700 \\
-    DS3231 Real-Time Clock (RTC) Module (24hrs) & Dedicated low-power chip that keeps track of time (year, month, day, hour, minute, second) even when microcontroller is powered off & ₱150 – ₱300 \\
-
+\begin{longtable}{p{3.2cm}|p{4cm}|p{3cm}|p{2.5cm}}
+	\caption[System Components, Description, Specifications \& Cost.]{
+		\textbf{Table \thetable}\\
+		\textit{Hardware Components, Description, Specifications \& Cost}
+	} \label{tab:system_components_specs_cost} \\
+	
+	\hline
+	\textbf{Component} & \textbf{Description} & \textbf{Specifications} & \textbf{Cost} \\ \hline
+	\endfirsthead
+	
+	% Continuation caption
+	\multicolumn{4}{l}{\textit{Continuation of Table \thetable}} \\ \hline
+	\textbf{Component} & \textbf{Description} & \textbf{Specifications} & \textbf{Cost} \\ \hline
+	\endhead
+	
+	\hline
+	\endfoot
+	
+	\hline
+	\endlastfoot
+	
+	% --- Table Content ---
+	pH Sensor & Measures coconut sap acidity, connected to microcontroller &
+	pH range: 0–14, Accuracy: ±0.1pH, Operating voltage: 5V &
+	₱1,500 – ₱2,500 \\ \hline
+	
+	Solar Panel - 12V 150mA (110x110mm) & Power system acting as a power source for lithium battery; mounted on a container lid &
+	Voltage: 12V, Current: 150mA, Size: 110×110mm &
+	₱300 – ₱600 \\ \hline
+	
+	ESP32 & Collects sensor data, transmits via Wi-Fi to the server system, and enters sleep mode for power efficiency &
+	Dual-core 32-bit MCU, 2.4GHz Wi-Fi, Bluetooth, 30 GPIO pins &
+	₱400 – ₱800 \\ \hline
+	
+	Ultrasonic Sensor & Measures sap volume in the container, connected to Microcontroller &
+	Range: 2–400cm, Accuracy: ±3mm, Operating voltage: 5V &
+	₱100 – ₱250 \\ \hline
+	
+	DHT11 Sensor & Monitors internal temperature/humidity, connected to Microcontroller &
+	Temp range: 0–50°C, Humidity: 20–90\%, Accuracy: ±2°C, ±5\%RH &
+	₱80 – ₱150 \\ \hline
+	
+	Firebase Realtime & Switch/router for secure Wi-Fi communication between Microcontroller and Database &
+	Cloud database; NoSQL, real-time sync, HTTPS-based API &
+	– \\ \hline
+	
+	Raspberry Pi 4 & Deploys a cloud server that holds microcontroller data for storage, dashboard, and reports; also deploys saved data onto the Web App and Mobile application &
+	1.5GHz Quad-core CPU, 4GB RAM, USB 3.0, Wi-Fi + Bluetooth &
+	₱3,800 – ₱5,000 \\ \hline
+	
+	Network Infrastructure & Manages charging of a rechargeable battery from a solar panel while providing regulated power to the Microcontroller &
+	Input: 6–24V DC, Output: 5V 3A regulated, MPPT controller &
+	₱2,400 \\ \hline
+	
+	WiFi Booster & Increases overall range and network reach of the server; reduces downtime in communication between microcontrollers &
+	Frequency: 2.4GHz, Gain: 8dBi, Coverage: up to 100m &
+	₱400 – ₱700 \\ \hline
+	
+	DS3231 Real-Time Clock (RTC) Module (24hrs) & Dedicated low-power chip that keeps track of time (year, month, day, hour, minute, second) even when microcontroller is powered off &
+	Accuracy: ±2ppm, Voltage: 3.3V–5V, Backup battery: CR2032 &
+	₱150 – ₱300 \\ \hline
+	
+	% --- Total Row ---
+	\multicolumn{3}{r|}{\textbf{Total Estimated Cost}} & \textbf{~₱15,000} \\
+	
 \end{longtable}
+
 
 
 \subsection{Hardware Design Layout}
