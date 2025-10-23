@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.2)  23 OCT 2025 21:49
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.2)  23 OCT 2025 21:55
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -955,48 +955,42 @@ inclusion: found PDF version <1.7>, but at most version <1.5> allowed
 File: figures/SapSense_MobileActivity.pdf Graphic file (type pdf)
 <use figures/SapSense_MobileActivity.pdf>
 Package pdftex.def Info: figures/SapSense_MobileActivity.pdf  used on input lin
-e 333.
-(pdftex.def)             Requested size: 198.74251pt x 441.53227pt.
+e 335.
+(pdftex.def)             Requested size: 218.61797pt x 485.69041pt.
 
 
 [46 <./figures/SapSense_UseCaseAdmin.pdf>]
 
 [47 <./figures/SapSense_MobileActivity.pdf>]
 
+[48]
+
 pdfTeX warning: pdflatex.exe (file ./figures/SapSense_WebActivity.pdf): PDF inc
 lusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_WebActivity.pdf, id=876, 327.14218pt x 391.4625pt>
+<figures/SapSense_WebActivity.pdf, id=880, 327.14218pt x 391.4625pt>
 File: figures/SapSense_WebActivity.pdf Graphic file (type pdf)
 <use figures/SapSense_WebActivity.pdf>
 Package pdftex.def Info: figures/SapSense_WebActivity.pdf  used on input line 3
-49.
+53.
 (pdftex.def)             Requested size: 278.2383pt x 332.95972pt.
 
-LaTeX Warning: `!h' float specifier changed to `!ht'.
-
-
-Overfull \hbox (7.9531pt too wide) in paragraph at lines 355--357
+Overfull \hbox (7.9531pt too wide) in paragraph at lines 359--361
 []\OT1/cmr/m/n/12 Figure []14[] demon-strates the ad-min-is-tra-tor's in-ter-ac
 -tion with the SapSense
  []
 
 
 
-[48]
+[49 <./figures/SapSense_WebActivity.pdf>]
 
 pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UIAdmin.pdf): PDF inclusi
 on: found PDF version <1.7>, but at most version <1.5> allowed
-<figures/SapSense_UIAdmin.pdf, id=882, 1408.51219pt x 708.39656pt>
+<figures/SapSense_UIAdmin.pdf, id=896, 1408.51219pt x 708.39656pt>
 File: figures/SapSense_UIAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_UIAdmin.pdf>
-Package pdftex.def Info: figures/SapSense_UIAdmin.pdf  used on input line 370.
+Package pdftex.def Info: figures/SapSense_UIAdmin.pdf  used on input line 374.
 (pdftex.def)             Requested size: 397.48502pt x 199.9062pt.
 
-LaTeX Warning: `!h' float specifier changed to `!ht'.
-
-
-
-[49 <./figures/SapSense_WebActivity.pdf>]
 
 [50 <./figures/SapSense_UIAdmin.pdf>]
 
@@ -1007,68 +1001,68 @@ ion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_UIFarmer.pdf, id=908, 255.95625pt x 579.66562pt>
 File: figures/SapSense_UIFarmer.pdf Graphic file (type pdf)
 <use figures/SapSense_UIFarmer.pdf>
-Package pdftex.def Info: figures/SapSense_UIFarmer.pdf  used on input line 391.
+Package pdftex.def Info: figures/SapSense_UIFarmer.pdf  used on input line 395.
 
 (pdftex.def)             Requested size: 158.99158pt x 360.07002pt.
 
 
 [52 <./figures/SapSense_UIFarmer.pdf>]
-Underfull \hbox (badness 10000) in paragraph at lines 429--429
+Underfull \hbox (badness 10000) in paragraph at lines 433--433
 []|\OT1/cmr/m/n/12 Solar Panel -
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 429--429
+Underfull \hbox (badness 10000) in paragraph at lines 433--433
 \OT1/cmr/m/n/12 12V 150mA
  []
 
 
-Underfull \hbox (badness 2359) in paragraph at lines 429--429
+Underfull \hbox (badness 2359) in paragraph at lines 433--433
 \OT1/cmr/m/n/12 power source for lithium
  []
 
 
-Underfull \hbox (badness 2245) in paragraph at lines 430--430
+Underfull \hbox (badness 2245) in paragraph at lines 434--434
 \OT1/cmr/m/n/12 sys-tem, and en-ters sleep
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 433--433
+Underfull \hbox (badness 10000) in paragraph at lines 437--437
 []|\OT1/cmr/m/n/12 Switch/router for se-cure
  []
 
 
-Underfull \hbox (badness 1789) in paragraph at lines 433--433
+Underfull \hbox (badness 1789) in paragraph at lines 437--437
 \OT1/cmr/m/n/12 Wi-Fi com-mu-ni-ca-tion be-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 435--435
+Underfull \hbox (badness 10000) in paragraph at lines 439--439
 []|\OT1/cmr/m/n/12 Network In-fras-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 435--435
+Underfull \hbox (badness 10000) in paragraph at lines 439--439
 []|\OT1/cmr/m/n/12 Manages charg-ing of a
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 435--435
+Underfull \hbox (badness 10000) in paragraph at lines 439--439
 \OT1/cmr/m/n/12 reg-u-lated power to the
  []
 
 
-Underfull \hbox (badness 1783) in paragraph at lines 437--437
+Underfull \hbox (badness 1783) in paragraph at lines 441--441
 []|\OT1/cmr/m/n/12 Dedicated low-power chip
  []
 
 
-Underfull \hbox (badness 1460) in paragraph at lines 437--437
+Underfull \hbox (badness 1460) in paragraph at lines 441--441
 \OT1/cmr/m/n/12 that keeps track of time
  []
 
 
-Underfull \hbox (badness 1371) in paragraph at lines 437--437
+Underfull \hbox (badness 1371) in paragraph at lines 441--441
 \OT1/cmr/m/n/12 (year, month, day, hour,
  []
 
@@ -1080,12 +1074,12 @@ pdfTeX warning: pdflatex.exe (file ./figures/SapSense_HardwareDesignLayout.pdf)
 File: figures/SapSense_HardwareDesignLayout.pdf Graphic file (type pdf)
 <use figures/SapSense_HardwareDesignLayout.pdf>
 Package pdftex.def Info: figures/SapSense_HardwareDesignLayout.pdf  used on inp
-ut line 453.
+ut line 457.
 (pdftex.def)             Requested size: 357.73409pt x 229.78925pt.
 
 
 [55 <./figures/SapSense_HardwareDesignLayout.pdf>]
-Overfull \hbox (4.38924pt too wide) in paragraph at lines 461--462
+Overfull \hbox (4.38924pt too wide) in paragraph at lines 465--466
 []\OT1/cmr/m/n/12 The soft-ware de-vel-op-ment pro-cess fol-lowed the mod-i-fie
 d Wa-ter-fall Model
  []
@@ -1103,37 +1097,37 @@ d Wa-ter-fall Model
 [60]
 
 [61]
-Underfull \hbox (badness 10000) in paragraph at lines 594--594
+Underfull \hbox (badness 10000) in paragraph at lines 598--598
 []|\OT1/cmr/bx/n/12 Parameter
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 594--594
+Underfull \hbox (badness 10000) in paragraph at lines 598--598
 []|\OT1/cmr/bx/n/12 Acceptable
  []
 
 
-Underfull \hbox (badness 1831) in paragraph at lines 594--594
+Underfull \hbox (badness 1831) in paragraph at lines 598--598
 []|\OT1/cmr/bx/n/12 Action if Out-side
  []
 
 
-Underfull \hbox (badness 6204) in paragraph at lines 596--596
+Underfull \hbox (badness 6204) in paragraph at lines 600--600
 []|\OT1/cmr/m/n/12 Acidity of co-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 598--598
+Underfull \hbox (badness 10000) in paragraph at lines 602--602
 []|\OT1/cmr/m/n/12 Temperature
  []
 
 
-Underfull \hbox (badness 1655) in paragraph at lines 598--598
+Underfull \hbox (badness 1655) in paragraph at lines 602--602
 []|\OT1/cmr/m/n/12 Alert if higher, fer-
  []
 
 
-Overfull \hbox (7.37439pt too wide) in paragraph at lines 592--602
+Overfull \hbox (7.37439pt too wide) in paragraph at lines 596--606
  [][] 
  []
 
@@ -1697,7 +1691,7 @@ ta/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Gabr
 iel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:
 /Users/Gabriel/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmt
 i12.pfb>
-Output written on thesis.pdf (85 pages, 5164696 bytes).
+Output written on thesis.pdf (85 pages, 5164727 bytes).
 PDF statistics:
  1146 PDF objects out of 1200 (max. 8388607)
  206 named destinations out of 1000 (max. 500000)
