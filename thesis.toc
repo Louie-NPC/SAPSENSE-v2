@@ -38,7 +38,7 @@
 \contentsline {subsection}{\numberline {3.4.4}Data Flow Diagram}{42}{subsection.3.4.4}%
 \contentsline {subsection}{\numberline {3.4.5}Use Case Diagram}{44}{subsection.3.4.5}%
 \contentsline {subsection}{\numberline {3.4.6}Activity Diagram}{46}{subsection.3.4.6}%
-\contentsline {subsection}{\numberline {3.4.7}User Interface Design}{50}{subsection.3.4.7}%
+\contentsline {subsection}{\numberline {3.4.7}User Interface Design}{49}{subsection.3.4.7}%
 \contentsline {section}{\numberline {3.5}Hardware Design}{53}{section.3.5}%
 \contentsline {subsection}{\numberline {3.5.1}Materials, Descriptions, and Cost}{53}{subsection.3.5.1}%
 \contentsline {subsection}{\numberline {3.5.2}Hardware Design Layout}{55}{subsection.3.5.2}%
