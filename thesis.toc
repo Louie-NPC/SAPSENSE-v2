@@ -62,17 +62,5 @@
 \contentsline {section}{APPENDIX A}{71}{section*.26}%
 \contentsline {section}{APPENDIX B}{72}{section*.28}%
 \contentsline {section}{APPENDIX C}{75}{section*.29}%
-\contentsline {section}{APPENDIX D}{76}{section*.31}%
-\contentsline {section}{APPENDIX E}{76}{section*.32}%
-\contentsline {section}{APPENDIX F}{76}{section*.33}%
-\contentsline {section}{APPENDIX G}{76}{section*.34}%
-\contentsline {section}{APPENDIX H}{76}{section*.35}%
-\contentsline {section}{APPENDIX I}{76}{section*.36}%
-\contentsline {section}{APPENDIX J}{76}{section*.37}%
-\contentsline {section}{APPENDIX K}{77}{section*.38}%
-\contentsline {section}{APPENDIX L}{77}{section*.39}%
-\contentsline {section}{APPENDIX M}{77}{section*.40}%
-\contentsline {section}{APPENDIX N}{77}{section*.41}%
-\contentsline {section}{APPENDIX O}{77}{section*.42}%
-\contentsline {chapter}{REFERENCES}{78}{section*.42}%
+\contentsline {chapter}{REFERENCES}{76}{figure.caption.30}%
 \contentsfinish 
