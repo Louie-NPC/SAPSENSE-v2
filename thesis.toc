@@ -40,10 +40,10 @@
 \contentsline {subsection}{\numberline {3.4.6}Activity Diagram}{46}{subsection.3.4.6}%
 \contentsline {subsection}{\numberline {3.4.7}User Interface Design}{50}{subsection.3.4.7}%
 \contentsline {section}{\numberline {3.5}Hardware Design}{53}{section.3.5}%
-\contentsline {subsection}{\numberline {3.5.1}Materials, Descriptions, and Cost}{53}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.1}Materials, Descriptions, Specifications, and Cost}{53}{subsection.3.5.1}%
 \contentsline {subsection}{\numberline {3.5.2}Hardware Design Layout}{55}{subsection.3.5.2}%
 \contentsline {section}{\numberline {3.6}Software Development}{56}{section.3.6}%
-\contentsline {section}{\numberline {3.7}Data Analysis and Reporting}{57}{section.3.7}%
+\contentsline {section}{\numberline {3.7}Data Analysis and Reporting}{58}{section.3.7}%
 \contentsline {section}{\numberline {3.8}Power Requirement Estimation}{58}{section.3.8}%
 \contentsline {subsection}{\numberline {3.8.1}System Components and Assumptions}{58}{subsection.3.8.1}%
 \contentsline {subsection}{\numberline {3.8.2}Energy Consumption and Battery Sizing}{59}{subsection.3.8.2}%
@@ -52,15 +52,16 @@
 \contentsline {section}{\numberline {3.9}Data Collection and Processing}{61}{section.3.9}%
 \contentsline {section}{\numberline {3.10}Implementation}{62}{section.3.10}%
 \contentsline {subsection}{\numberline {3.10.1}Sap Detection}{62}{subsection.3.10.1}%
-\contentsline {section}{\numberline {3.11}Testing and Evaluation}{63}{section.3.11}%
+\contentsline {section}{\numberline {3.11}Testing and Evaluation}{64}{section.3.11}%
 \contentsline {subsection}{\numberline {3.11.1}System Testing}{64}{subsection.3.11.1}%
-\contentsline {subsection}{\numberline {3.11.2}Functional Testing of the SapSense Device }{65}{subsection.3.11.2}%
-\contentsline {subsection}{\numberline {3.11.3}Functional Testing of the Web Application}{66}{subsection.3.11.3}%
-\contentsline {subsection}{\numberline {3.11.4}Functional Testing of the Mobile Application}{67}{subsection.3.11.4}%
-\contentsline {subsection}{\numberline {3.11.5}Evaluation}{68}{subsection.3.11.5}%
-\contentsline {chapter}{APPENDICES}{71}{chapter*.25}%
-\contentsline {section}{APPENDIX A}{71}{section*.26}%
-\contentsline {section}{APPENDIX B}{72}{section*.28}%
-\contentsline {section}{APPENDIX C}{75}{section*.29}%
-\contentsline {chapter}{REFERENCES}{76}{figure.caption.30}%
+\contentsline {subsection}{\numberline {3.11.2}Functional Testing of the SapSense Device }{66}{subsection.3.11.2}%
+\contentsline {subsection}{\numberline {3.11.3}Functional Testing of the Web Application}{67}{subsection.3.11.3}%
+\contentsline {subsection}{\numberline {3.11.4}Functional Testing of the Mobile Application}{68}{subsection.3.11.4}%
+\contentsline {subsection}{\numberline {3.11.5}Evaluation}{69}{subsection.3.11.5}%
+\contentsline {chapter}{REFERENCES}{72}{subsection.3.11.5}%
+\contentsline {chapter}{APPENDICES}{74}{chapter*.26}%
+\contentsline {section}{APPENDIX A}{74}{section*.27}%
+\contentsline {section}{APPENDIX B}{75}{section*.29}%
+\contentsline {section}{APPENDIX C}{78}{section*.30}%
+\contentsline {chapter}{CURRICULUM VITAE}{79}{figure.caption.31}%
 \contentsfinish 
