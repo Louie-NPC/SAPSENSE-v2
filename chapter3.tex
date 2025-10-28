@@ -545,58 +545,68 @@ Table~\ref{tab:system_components_assumptions} lists the components of the system
 \subsection{Energy Consumption and Battery Sizing}
 
 The total current during wake operation is calculated as:
-\[
+\begin{equation}
 I_{\text{WAKE}} = 120\,\text{mA} + 3\,\text{mA} + 15\,\text{mA} + 2.5\,\text{mA} = 140.5\,\text{mA} \;(0.1405\,\text{A})
-\]
+\end{equation}
+\myequation{Total current during wake operation}
 
 The device wakes every five minutes, resulting in 288 wake cycles per day. Each cycle lasts 5 seconds, giving a total daily wake duration of:
-\[
+\begin{equation}
 t_{\text{WAKE}} = 288 \times 5\,\text{s} = 1440\,\text{s} = 0.4\,\text{h}
-\]
+\end{equation}
+\myequation{Total daily wake duration}
 
 During wake mode, the energy consumption on the 3.3~V rail is:
-\[
+\begin{equation}
 E_{\text{SLEEP}} = 3.3 \times 0.00015 \times 23.6 = 0.012 \,\text{Wh}
-\]
+\end{equation}
+\myequation{Energy consumption during sleep mode}
 
 Thus, the total daily energy on the 3.3~V rail becomes:
-\[
+\begin{equation}
 E_{\text{RAIL}} = 0.185 + 0.012 = 0.197 \,\text{Wh/day}
-\]
+\end{equation}
+\myequation{Total daily energy on the 3.3V rail}
 
 Considering regulator inefficiency (\(90\%\)), the required energy from the 3.7~V battery is:
-\[
+\begin{equation}
 E_{\text{BATT}} = \frac{0.197}{0.90} = 0.219 \,\text{Wh/day}
-\]
+\end{equation}
+\myequation{Required battery energy considering regulator inefficiency}
 
 This corresponds to a daily battery drain of:
-\[
+\begin{equation}
 C_{\text{DAY}} = \frac{0.219}{3.7} \times 1000 = 59.2 \,\text{mAh/day}
-\]
+\end{equation}
+\myequation{Daily battery drain}
 
 For three days of autonomy without sunlight, the battery must supply:
-\[
+\begin{equation}
 C_{\text{3DAY}} = 59.2 \times 3 = 177.6 \,\text{mAh}
-\]
+\end{equation}
+\myequation{Three-day battery capacity requirement}
 
 Applying an 80\% depth-of-discharge (DoD) limit and a 20\% design margin, the minimum required battery capacity is:
-\[
+\begin{equation}
 C_{\text{REQ}} = \frac{177.6}{0.80} \times 1.20 = 266 \,\text{mAh}
-\]
+\end{equation}
+\myequation{Minimum required battery capacity with DoD and design margin}
 
 Thus, a Li-ion battery with a capacity in the range of 500--1000~mAh is recommended to ensure stable operation under real-world conditions and to extend the system autonomy beyond the three-day design case.
 
 \subsection{Solar Panel Sizing}
 
 The required solar panel rating was estimated based on the daily rail energy consumption of \(0.197 \,\text{Wh/day}\). Correcting for both regulator efficiency (\(90\%\)) and charging efficiency (\(85\%\)) gives:
-\[
+\begin{equation}
 E_{\text{PANEL}} = \frac{0.197}{0.90 \times 0.85} = 0.258 \,\text{Wh/day}
-\]
+\end{equation}
+\myequation{Daily energy required from the solar panel}
 
 Dividing by 4 peak sun hours per day yields the theoretical solar power requirement:
-\[
+\begin{equation}
 P_{\text{PANEL}} = \frac{0.258}{4} = 0.064 \,\text{W}
-\]
+\end{equation}
+\myequation{Solar panel power requirement based on peak sun hours}
 
 Although the theoretical requirement is only 64~mW, this value is impractical because of environmental variability, seasonal changes, shading, and wiring losses. To account for these real-world factors, the researchers recommended the use of a solar panel rated between 1~W and 3~W. This ensures reliable system operation even under suboptimal sunlight conditions.
 
