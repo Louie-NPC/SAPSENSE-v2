@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.4) (preloaded format=xelatex 2025.9.29)  19 OCT 2025 01:22
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.3)  28 OCT 2025 10:44
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -8,28 +8,28 @@ LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2025-09-02>
 (maththesis.cls
 Document Class: maththesis 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/base\report.cls
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/base\report.cls
 Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/base\size12.clo
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/base\size12.clo
 File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 )
-\c@part=\count271
-\c@chapter=\count272
-\c@section=\count273
-\c@subsection=\count274
-\c@subsubsection=\count275
-\c@paragraph=\count276
-\c@subparagraph=\count277
-\c@figure=\count278
-\c@table=\count279
+\c@part=\count275
+\c@chapter=\count276
+\c@section=\count277
+\c@subsection=\count278
+\c@subsubsection=\count279
+\c@paragraph=\count280
+\c@subparagraph=\count281
+\c@figure=\count282
+\c@table=\count283
 \abovecaptionskip=\skip49
 \belowcaptionskip=\skip50
 \bibindent=\dimen148
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 \@emptytoks=\toks17
 \symAMSa=\mathgroup4
@@ -37,34 +37,35 @@ Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
 LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
-)) (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+))
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
 Package: amsmath 2025/06/16 v2.17y AMS math features
 \@mathmargin=\skip51
 
 For additional information on amsmath, use the `?' option.
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
 Package: amstext 2024/11/17 v2.01 AMS text
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks18
 \ex@=\dimen149
 ))
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
 \pmbraise@=\dimen150
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
-\inf@bad=\count280
+\inf@bad=\count284
 LaTeX Info: Redefining \frac on input line 233.
-\uproot@=\count281
-\leftroot@=\count282
+\uproot@=\count285
+\leftroot@=\count286
 LaTeX Info: Redefining \overline on input line 398.
 LaTeX Info: Redefining \colon on input line 409.
-\classnum@=\count283
-\DOTSCASE@=\count284
+\classnum@=\count287
+\DOTSCASE@=\count288
 LaTeX Info: Redefining \ldots on input line 495.
 LaTeX Info: Redefining \dots on input line 498.
 LaTeX Info: Redefining \cdots on input line 619.
@@ -77,20 +78,20 @@ LaTeX Info: Redefining \Bigg on input line 724.
 \big@size=\dimen151
 LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
 LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
-\macc@depth=\count285
+\macc@depth=\count289
 LaTeX Info: Redefining \bmod on input line 904.
 LaTeX Info: Redefining \pmod on input line 909.
 LaTeX Info: Redefining \smash on input line 939.
 LaTeX Info: Redefining \relbar on input line 969.
 LaTeX Info: Redefining \Relbar on input line 970.
-\c@MaxMatrixCols=\count286
+\c@MaxMatrixCols=\count290
 \dotsspace@=\muskip17
-\c@parentequation=\count287
-\dspbrk@lvl=\count288
+\c@parentequation=\count291
+\dspbrk@lvl=\count292
 \tag@help=\toks19
-\row@=\count289
-\column@=\count290
-\maxfields@=\count291
+\row@=\count293
+\column@=\count294
+\maxfields@=\count295
 \andhelp@=\toks20
 \eqnshift@=\dimen152
 \alignsep@=\dimen153
@@ -105,17 +106,17 @@ LaTeX Info: Redefining \Relbar on input line 970.
 LaTeX Info: Redefining \[ on input line 2949.
 LaTeX Info: Redefining \] on input line 2950.
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/tools\indentfirst.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/tools\indentfirst.sty
 Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
 Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
 ))
 (commands.tex
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
 Package: colortbl 2024/10/29 v1.0k Color table columns (DPC)
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
 Package: array 2025/06/08 v2.6j Tabular extension package (FMi)
 \col@sep=\dimen158
 \ar@mcellbox=\box55
@@ -125,99 +126,99 @@ Package: array 2025/06/08 v2.6j Tabular extension package (FMi)
 \backup@length=\skip55
 \ar@cellbox=\box56
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\color.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/graphics\color.sty
 Package: color 2025/01/14 v1.3e Standard LaTeX Color (DPC)
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
-Package color Info: Driver file: xetex.def on input line 149.
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\xetex.def
-File: xetex.def 2022/09/22 v5.0n Graphics/color driver for xetex
-) (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.lt
-x))
+Package color Info: Driver file: pdftex.def on input line 149.
+
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2024/04/13 v1.2c Graphics/color driver for pdftex
+)
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx))
 \everycr=\toks24
 \minrowclearance=\skip56
-\rownum=\count292
-) (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
+\rownum=\count296
+)
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
 Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/apacite\apacite.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/apacite\apacite.sty
 Package: apacite 2013/07/21 v6.03 APA citation
-\c@BibCnt=\count293
+\c@BibCnt=\count297
 \bibleftmargin=\skip57
 \bibindent=\skip58
 \bibparsep=\skip59
 \bibitemsep=\skip60
 \biblabelsep=\skip61
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty
 Package: natbib 2010/09/13 8.31b (PWD, AO)
 \bibhang=\skip62
 \bibsep=\skip63
 LaTeX Info: Redefining \cite on input line 694.
 LaTeX Info: Redefining \citeauthor on input line 712.
 LaTeX Info: Redefining \citeyear on input line 735.
-\c@NAT@ctr=\count294
+\c@NAT@ctr=\count298
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/jknappen\mathrsfs.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/jknappen\mathrsfs.sty
 Package: mathrsfs 1996/01/01 Math RSFS package v1.0 (jk)
 \symrsfs=\mathgroup6
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/base\latexsym.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/base\latexsym.sty
 Package: latexsym 1998/08/17 v2.2e Standard LaTeX package (lasy symbols)
 \symlasy=\mathgroup7
 LaTeX Font Info:    Overwriting symbol font `lasy' in version `bold'
 (Font)                  U/lasy/m/n --> U/lasy/b/n on input line 52.
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/wasysym\wasysym.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/wasysym\wasysym.sty
 Package: wasysym 2020/01/19 v2.4 Wasy-2 symbol support package
 \symwasy=\mathgroup8
 LaTeX Font Info:    Overwriting symbol font `wasy' in version `bold'
 (Font)                  U/wasy/m/n --> U/wasy/b/n on input line 93.
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
 Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
 Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
 \KV@toks@=\toks25
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
 Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
-fg
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
-Package graphics Info: Driver file: xetex.def on input line 106.
+Package graphics Info: Driver file: pdftex.def on input line 106.
 )
 \Gin@req@height=\dimen160
 \Gin@req@width=\dimen161
-)
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+) (C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
 Package: longtable 2024-12-18 v4.23 Multi-page Table package (DPC)
 \LTleft=\skip64
 \LTright=\skip65
 \LTpre=\skip66
 \LTpost=\skip67
-\LTchunksize=\count295
+\LTchunksize=\count299
 \LTcapwidth=\dimen162
 \LT@head=\box57
 \LT@firsthead=\box58
 \LT@foot=\box59
 \LT@lastfoot=\box60
 \LT@gbox=\box61
-\LT@cols=\count296
-\LT@rows=\count297
-\c@LT@tables=\count298
-\c@LT@chunks=\count299
+\LT@cols=\count300
+\LT@rows=\count301
+\c@LT@tables=\count302
+\c@LT@chunks=\count303
 \LT@p@ftn=\toks26
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \heavyrulewidth=\dimen163
 \lightrulewidth=\dimen164
@@ -229,27 +230,27 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \cmidrulesep=\dimen170
 \cmidrulekern=\dimen171
 \defaultaddspace=\dimen172
-\@cmidla=\count300
-\@cmidlb=\count301
+\@cmidla=\count304
+\@cmidlb=\count305
 \@aboverulesep=\dimen173
 \@belowrulesep=\dimen174
-\@thisruleclass=\count302
-\@lastruleclass=\count303
+\@thisruleclass=\count306
+\@lastruleclass=\count307
 \@thisrulewidth=\dimen175
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
 Package: enumitem 2025/02/06 v3.11 Customized lists
 \labelindent=\skip68
 \enit@outerparindent=\dimen176
 \enit@toks=\toks27
 \enit@inbox=\box62
-\enit@count@id=\count304
-\enitdp@description=\count305
+\enit@count@id=\count308
+\enitdp@description=\count309
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
 \caption@tempdima=\dimen177
 \captionmargin=\dimen178
@@ -261,17 +262,18 @@ Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
 \caption@hangindent=\dimen184
 Package caption Info: Standard document class detected.
 )
-\c@caption@flags=\count306
-\c@continuedfloat=\count307
+\c@caption@flags=\count310
+\c@continuedfloat=\count311
 Package caption Info: longtable package is loaded.
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty
 Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
-)) (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titletoc.st
-y
+))
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titletoc.sty
 Package: titletoc 2025/01/04 v2.17 TOC entries
 \ttl@leftsep=\dimen185
-) (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/tocloft\tocloft.sty
+)
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/tocloft\tocloft.sty
 Package: tocloft 2017/08/31 v2.3i parameterised ToC, etc., typesetting
 Package tocloft Info: The document has chapter divisions on input line 51.
 \cftparskip=\skip69
@@ -303,24 +305,26 @@ Package tocloft Info: The document has chapter divisions on input line 51.
 \cftbeforefigskip=\skip95
 \cftfigindent=\skip96
 \cftfignumwidth=\skip97
-\c@lofdepth=\count308
-\c@lotdepth=\count309
+\c@lofdepth=\count312
+\c@lotdepth=\count313
 \cftbeforelottitleskip=\skip98
 \cftafterlottitleskip=\skip99
 \cftbeforetabskip=\skip100
 \cfttabindent=\skip101
 \cfttabnumwidth=\skip102
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
-Package xcolor Info: Driver file: xetex.def on input line 274.
+Package xcolor Info: Driver file: pdftex.def on input line 274.
 LaTeX Info: Redefining \color on input line 762.
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
 Package xcolor Info: Model `RGB' extended on input line 1365.
 Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
 Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
@@ -328,94 +332,93 @@ Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
 Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
-) (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/xpatch\xpatch.sty
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+)
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/xpatch\xpatch.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
 Package: expl3 2025-09-02 L3 programming layer (loader) 
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-xet
-ex.def
-File: l3backend-xetex.def 2025-06-09 L3 backend support: XeTeX
-\g__graphics_track_int=\count310
-\g__pdfannot_backend_int=\count311
-\g__pdfannot_backend_link_int=\count312
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.
+def
+File: l3backend-pdftex.def 2025-06-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count314
 ))
 Package: xpatch 2020/03/25 v0.3a Extending etoolbox patching commands
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
-e.sty
-Package: xparse 2024-08-16 L3 Experimental document command parser
-)
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
-Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count313
-)) (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.st
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xparse.st
 y
+Package: xparse 2024-08-16 L3 Experimental document command parser
+) (C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count315
+))
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
-keys.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys
+.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
-ty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
-.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
 Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
 )
-
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
-ty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
-Package pdftexcmds Info: \pdfdraftmode not found.
-))
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package pdftexcmds Info: \pdfdraftmode found.
+)) (C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
 Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
-lestring.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitlest
+ring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
-\c@section@level=\count314
+\c@section@level=\count316
 )
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
-ty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 )
 )
 \@linkdim=\dimen186
-\Hy@linkcounter=\count315
-\Hy@pagecounter=\count316
- (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+\Hy@linkcounter=\count317
+\Hy@pagecounter=\count318
+
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
 File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
-) (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
-\Hy@SavedSpaceFactor=\count317
- (C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+\Hy@SavedSpaceFactor=\count319
+
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
 File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
 )
 Package hyperref Info: Hyper figures OFF on input line 4195.
 Package hyperref Info: Link nesting OFF on input line 4200.
@@ -424,24 +427,23 @@ Package hyperref Info: Plain pages OFF on input line 4210.
 Package hyperref Info: Backreferencing OFF on input line 4215.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4462.
-\c@Hy@tempcnt=\count318
+\c@Hy@tempcnt=\count320
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4801.
 \XeTeXLinkMargin=\dimen187
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
-.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
-\Fld@menulength=\count319
+\Fld@menulength=\count321
 \Field@Width=\dimen188
 \Fld@charsize=\dimen189
 Package hyperref Info: Hyper figures OFF on input line 6078.
@@ -451,26 +453,22 @@ Package hyperref Info: backreferencing OFF on input line 6093.
 Package hyperref Info: Link coloring OFF on input line 6098.
 Package hyperref Info: Link coloring with OCG OFF on input line 6103.
 Package hyperref Info: PDF/A mode OFF on input line 6108.
-\Hy@abspage=\count320
-\c@Item=\count321
-\c@Hfootnote=\count322
+\Hy@abspage=\count322
+\c@Item=\count323
+\c@Hfootnote=\count324
 )
-Package hyperref Info: Driver (autodetected): hxetex.
-
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hxetex.def
-File: hxetex.def 2025-07-12 v7.01o Hyperref driver for XeTeX
-\pdfm@box=\box63
-\c@Hy@AnnotLevel=\count323
-\HyField@AnnotCount=\count324
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2025-07-12 v7.01o Hyperref driver for pdfTeX
 \Fld@listcount=\count325
 \c@bookmark@seq@number=\count326
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
-echeck.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfileche
+ck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
-ounter.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecount
+er.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
@@ -487,10 +485,10 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 \cftbeforeexptitleskip=\skip108
 \cftafterexptitleskip=\skip109
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
 Package: geometry 2020/01/02 v5.9 Page Geometry
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
 \Gm@cnth=\count329
@@ -506,8 +504,8 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 \Gm@layoutvoffset=\dimen197
 \Gm@dimlist=\toks28
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
-) (basicinfo.tex) (thesis.aux (chapter1.aux) (chapter2.aux) (chapter3.aux)
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)))
+(basicinfo.tex) (thesis.aux (chapter1.aux) (chapter2.aux) (chapter3.aux)
 (bibliography.aux) (appendix.aux) (cv.aux))
 \openout1 = `thesis.aux'.
 
@@ -521,8 +519,6 @@ LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 19.
 LaTeX Font Info:    ... okay on input line 19.
 LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 19.
 LaTeX Font Info:    ... okay on input line 19.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 19.
-LaTeX Font Info:    ... okay on input line 19.
 LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 19.
 LaTeX Font Info:    ... okay on input line 19.
 LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 19.
@@ -531,9 +527,32 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 19.
 LaTeX Font Info:    ... okay on input line 19.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 19.
 LaTeX Font Info:    ... okay on input line 19.
-\c@maskedRefs=\count332
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/apacite\english.apc
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count332
+\scratchdimen=\dimen198
+\scratchbox=\box63
+\nofMPsegments=\count333
+\nofMParguments=\count334
+\everyMPshowfont=\toks29
+\MPscratchCnt=\count335
+\MPscratchDim=\dimen199
+\MPnumerator=\count336
+\makeMPintoPDFobject=\count337
+\everyMPtoPDFconversion=\toks30
+)
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.
+sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+\c@maskedRefs=\count338
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/apacite\english.apc
 File: english.apc 2013/07/21 v6.03 apacite language file
 LaTeX Info: Redefining \BPBI on input line 129.
 LaTeX Info: Redefining \BHBI on input line 130.
@@ -549,9 +568,9 @@ Package hyperref Info: Link coloring OFF on input line 19.
 
 
 *geometry* driver: auto-detecting
-*geometry* detected driver: xetex
+*geometry* detected driver: pdftex
 *geometry* verbose mode - [ preamble ] result:
-* driver: xetex
+* driver: pdftex
 * paper: <default>
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
@@ -587,45 +606,39 @@ Package hyperref Info: Link coloring OFF on input line 19.
 [1
 
 
-] (thesis.toc
+{C:/Users/J/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] (thesis.toc
 LaTeX Font Info:    Trying to load font information for U+msa on input line 2.
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
 LaTeX Font Info:    Trying to load font information for U+msb on input line 2.
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Trying to load font information for U+rsfs on input line 2.
 
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/jknappen\ursfs.fd
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/jknappen\ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
 LaTeX Font Info:    Trying to load font information for U+lasy on input line 2.
 
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd
 File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
 )
 LaTeX Font Info:    Trying to load font information for U+wasy on input line 2.
 
 
-(C:\Users\admin\AppData\Local\Programs\MiKTeX\tex/latex/wasysym\uwasy.fd
+(C:\Users\J\AppData\Local\Programs\MiKTeX\tex/latex/wasysym\uwasy.fd
 File: uwasy.fd 2020/01/19 v2.4 Wasy-2 symbol font definitions
 )
 
 [2
 
 ]
-Overfull \hbox (0.81345pt too wide) in paragraph at lines 43--43
- [][] [][]\TU/lmr/m/n/12 Materials, Descriptions, Specifications, and Cost[] []
-  
- []
-
-
 
 [3])
 \tf@toc=\write4
@@ -634,9 +647,9 @@ Overfull \hbox (0.81345pt too wide) in paragraph at lines 43--43
 
 
 [4] (thesis.lot
-Overfull \hbox (16.02301pt too wide) in paragraph at lines 10--10
- [][] [][]\TU/lmr/m/n/12 Functional Testing Form for Mobile Application (Farmer
- 
+Overfull \hbox (13.32184pt too wide) in paragraph at lines 10--10
+ [][] [][]\OT1/cmr/m/n/12 Functional Test-ing Form for Mo-bile Ap-pli-ca-tion (
+Farmer 
  []
 
 )
@@ -680,11 +693,17 @@ Chapter 1.
 [7]
 
 [8]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_IPO.pdf): PDF inclusion: 
+found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_IPO.pdf, id=469, 1247.62106pt x 454.57831pt>
 File: figures/SapSense_IPO.pdf Graphic file (type pdf)
 <use figures/SapSense_IPO.pdf>
+Package pdftex.def Info: figures/SapSense_IPO.pdf  used on input line 85.
+(pdftex.def)             Requested size: 397.48502pt x 144.82295pt.
 
 
-[9]
+[9 <./figures/SapSense_IPO.pdf>]
 
 [10])
 
@@ -709,12 +728,6 @@ Chapter 2.
 [15]
 
 [16]
-Overfull \hbox (7.683pt too wide) in paragraph at lines 43--43
-[]\TU/lmr/bx/n/12 Design and selection of solar-powered Peltier-based cooling n
-eera 
- []
-
-
 
 [17]
 
@@ -740,8 +753,16 @@ Underfull \hbox (badness 10000) in paragraph at lines 9--10
 
  []
 
+
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Waterfall.pdf): PDF inclu
+sion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_Waterfall.pdf, id=609, 435.54718pt x 252.945pt>
 File: figures/SapSense_Waterfall.pdf Graphic file (type pdf)
 <use figures/SapSense_Waterfall.pdf>
+Package pdftex.def Info: figures/SapSense_Waterfall.pdf  used on input line 22.
+
+(pdftex.def)             Requested size: 397.48502pt x 230.84802pt.
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
@@ -754,7 +775,7 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 ]
 
-[26]
+[26 <./figures/SapSense_Waterfall.pdf>]
 
 [27]
 
@@ -763,9 +784,14 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 [29]
 
 [30]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Setting.pdf): PDF inclusi
+on: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_Setting.pdf, id=642, 472.64577pt x 355.3275pt>
 File: figures/SapSense_Setting.pdf Graphic file (type pdf)
 <use figures/SapSense_Setting.pdf>
-
+Package pdftex.def Info: figures/SapSense_Setting.pdf  used on input line 119.
+(pdftex.def)             Requested size: 357.73409pt x 268.94563pt.
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
@@ -773,48 +799,89 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 [31]
 
-[32]
+[32 <./figures/SapSense_Setting.pdf>]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Setup.pdf): PDF inclusion
+: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_Setup.pdf, id=657, 613.33138pt x 352.43669pt>
 File: figures/SapSense_Setup.pdf Graphic file (type pdf)
 <use figures/SapSense_Setup.pdf>
+Package pdftex.def Info: figures/SapSense_Setup.pdf  used on input line 141.
+(pdftex.def)             Requested size: 397.48502pt x 228.40892pt.
 
 
-[33]
+[33 <./figures/SapSense_Setup.pdf>]
 
 [34]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Architecture.pdf): PDF in
+clusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_Architecture.pdf, id=671, 3571.3425pt x 1781.69632pt>
 File: figures/SapSense_Architecture.pdf Graphic file (type pdf)
 <use figures/SapSense_Architecture.pdf>
+Package pdftex.def Info: figures/SapSense_Architecture.pdf  used on input line 
+169.
+(pdftex.def)             Requested size: 397.48502pt x 198.29805pt.
 
 
-[35]
+[35 <./figures/SapSense_Architecture.pdf>]
 
 [36]
 
 [37]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Flowchart.pdf): PDF inclu
+sion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_Flowchart.pdf, id=725, 312.20638pt x 406.3983pt>
 File: figures/SapSense_Flowchart.pdf Graphic file (type pdf)
 <use figures/SapSense_Flowchart.pdf>
+Package pdftex.def Info: figures/SapSense_Flowchart.pdf  used on input line 196
+.
+(pdftex.def)             Requested size: 317.98921pt x 413.94408pt.
 
 
-[38]
-Overfull \hbox (15.11801pt too wide) in paragraph at lines 210--211
-[]\TU/lmr/m/n/12 The Context-Level Diagram provides a high-level view of how th
-e SapSense
+[38 <./figures/SapSense_Flowchart.pdf>]
+Overfull \hbox (15.09886pt too wide) in paragraph at lines 210--211
+[]\OT1/cmr/m/n/12 The Context-Level Di-a-gram pro-vides a high-level view of ho
+w the SapSense
  []
 
 
 
 [39]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DiagramFarmers.pdf): PDF 
+inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_DiagramFarmers.pdf, id=740, 437.71529pt x 116.35469pt>
 File: figures/SapSense_DiagramFarmers.pdf Graphic file (type pdf)
 <use figures/SapSense_DiagramFarmers.pdf>
+Package pdftex.def Info: figures/SapSense_DiagramFarmers.pdf  used on input lin
+e 221.
+(pdftex.def)             Requested size: 397.48502pt x 105.66632pt.
 
 
-[40]
+[40 <./figures/SapSense_DiagramFarmers.pdf>]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DiagramAdmin.pdf): PDF in
+clusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_DiagramAdmin.pdf, id=751, 434.58359pt x 145.50359pt>
 File: figures/SapSense_DiagramAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_DiagramAdmin.pdf>
+Package pdftex.def Info: figures/SapSense_DiagramAdmin.pdf  used on input line 
+239.
+(pdftex.def)             Requested size: 397.48502pt x 133.08783pt.
 
 
-[41]
+[41 <./figures/SapSense_DiagramAdmin.pdf>]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DataFlowFarmer.pdf): PDF 
+inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_DataFlowFarmer.pdf, id=762, 437.71529pt x 138.5175pt>
 File: figures/SapSense_DataFlowFarmer.pdf Graphic file (type pdf)
 <use figures/SapSense_DataFlowFarmer.pdf>
+Package pdftex.def Info: figures/SapSense_DataFlowFarmer.pdf  used on input lin
+e 260.
+(pdftex.def)             Requested size: 417.36047pt x 132.08333pt.
 
 Overfull \hbox (19.87546pt too wide) in paragraph at lines 260--262
  [][] 
@@ -822,9 +889,16 @@ Overfull \hbox (19.87546pt too wide) in paragraph at lines 260--262
 
 
 
-[42]
+[42 <./figures/SapSense_DataFlowFarmer.pdf>]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DataFlowAdmin.pdf): PDF i
+nclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_DataFlowAdmin.pdf, id=772, 437.71529pt x 130.5678pt>
 File: figures/SapSense_DataFlowAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_DataFlowAdmin.pdf>
+Package pdftex.def Info: figures/SapSense_DataFlowAdmin.pdf  used on input line
+ 276.
+(pdftex.def)             Requested size: 417.36047pt x 124.50288pt.
 
 Overfull \hbox (19.87546pt too wide) in paragraph at lines 276--278
  [][] 
@@ -832,58 +906,99 @@ Overfull \hbox (19.87546pt too wide) in paragraph at lines 276--278
 
 
 
-[43]
+[43 <./figures/SapSense_DataFlowAdmin.pdf>]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UseCaseClient.pdf): PDF i
+nclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_UseCaseClient.pdf, id=783, 406.3983pt x 312.20638pt>
 File: figures/SapSense_UseCaseClient.pdf Graphic file (type pdf)
 <use figures/SapSense_UseCaseClient.pdf>
+Package pdftex.def Info: figures/SapSense_UseCaseClient.pdf  used on input line
+ 296.
+(pdftex.def)             Requested size: 397.48502pt x 305.37419pt.
 
 
-[44]
+[44 <./figures/SapSense_UseCaseClient.pdf>]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UseCaseAdmin.pdf): PDF in
+clusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_UseCaseAdmin.pdf, id=794, 406.3983pt x 312.20638pt>
 File: figures/SapSense_UseCaseAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_UseCaseAdmin.pdf>
-
+Package pdftex.def Info: figures/SapSense_UseCaseAdmin.pdf  used on input line 
+314.
+(pdftex.def)             Requested size: 397.48502pt x 305.37419pt.
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 
 
 [45]
-Overfull \hbox (3.05801pt too wide) in paragraph at lines 323--324
-[]\TU/lmr/m/n/12 The Activity Diagram shows the sequence of actions within the 
-SapSense
+Overfull \hbox (3.37953pt too wide) in paragraph at lines 323--324
+[]\OT1/cmr/m/n/12 The Ac-tiv-ity Di-a-gram shows the se-quence of ac-tions with
+in the SapSense
  []
 
+
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_MobileActivity.pdf): PDF 
+inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_MobileActivity.pdf, id=799, 181.6386pt x 403.5075pt>
 File: figures/SapSense_MobileActivity.pdf Graphic file (type pdf)
 <use figures/SapSense_MobileActivity.pdf>
+Package pdftex.def Info: figures/SapSense_MobileActivity.pdf  used on input lin
+e 335.
+(pdftex.def)             Requested size: 218.61797pt x 485.69041pt.
 
 
-[46]
+[46 <./figures/SapSense_UseCaseAdmin.pdf>]
 
-[47]
+[47 <./figures/SapSense_MobileActivity.pdf>]
 
 [48]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_WebActivity.pdf): PDF inc
+lusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_WebActivity.pdf, id=826, 327.14218pt x 391.4625pt>
 File: figures/SapSense_WebActivity.pdf Graphic file (type pdf)
 <use figures/SapSense_WebActivity.pdf>
+Package pdftex.def Info: figures/SapSense_WebActivity.pdf  used on input line 3
+53.
+(pdftex.def)             Requested size: 278.2383pt x 332.95972pt.
 
-Overfull \hbox (7.994pt too wide) in paragraph at lines 359--361
-[]\TU/lmr/m/n/12 Figure []14[] demonstrates the administrator’s interaction wit
-h the SapSense
+Overfull \hbox (7.9531pt too wide) in paragraph at lines 359--361
+[]\OT1/cmr/m/n/12 Figure []14[] demon-strates the ad-min-is-tra-tor's in-ter-ac
+-tion with the SapSense
  []
 
 
 
-[49]
+[49 <./figures/SapSense_WebActivity.pdf>]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UIAdmin.pdf): PDF inclusi
+on: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_UIAdmin.pdf, id=842, 1408.51219pt x 708.39656pt>
 File: figures/SapSense_UIAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_UIAdmin.pdf>
+Package pdftex.def Info: figures/SapSense_UIAdmin.pdf  used on input line 374.
+(pdftex.def)             Requested size: 397.48502pt x 199.9062pt.
 
 
-[50]
+[50 <./figures/SapSense_UIAdmin.pdf>]
 
 [51]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UIFarmer.pdf): PDF inclus
+ion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_UIFarmer.pdf, id=854, 255.95625pt x 579.66562pt>
 File: figures/SapSense_UIFarmer.pdf Graphic file (type pdf)
 <use figures/SapSense_UIFarmer.pdf>
+Package pdftex.def Info: figures/SapSense_UIFarmer.pdf  used on input line 395.
+
+(pdftex.def)             Requested size: 158.99158pt x 360.07002pt.
 
 
-[52]
+[52 <./figures/SapSense_UIFarmer.pdf>]
 Overfull \hbox (13.06485pt too wide) in alignment at lines 410--418
  [] [] [] [] 
  []
@@ -904,288 +1019,273 @@ Overfull \hbox (13.06485pt too wide) in alignment at lines 426--429
  []
 
 
-Underfull \hbox (badness 2781) in paragraph at lines 433--433
-[]|\TU/lmr/m/n/12 pH range: 0–
+Underfull \hbox (badness 10000) in paragraph at lines 433--433
+[]|\OT1/cmr/m/n/12 pH range:
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 433--433
-\TU/lmr/m/n/12 14, Accuracy:
+\TS1/cmr/m/n/12 �\OT1/cmr/m/n/12 0.1pH, Op-er-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 433--433
-\TU/lmr/m/n/12 ±0.1pH, Oper-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 433--433
-\TU/lmr/m/n/12 ating voltage:
+\OT1/cmr/m/n/12 at-ing volt-age:
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 434--434
-[]|\TU/lmr/m/n/12 ₱1,500 –
+[]|\TS1/cmr/m/n/12 �\OT1/cmr/m/n/12 1,500 {
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 436--436
-[]|\TU/lmr/m/n/12 Solar Panel -
+[]|\OT1/cmr/m/n/12 Solar Panel -
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 436--436
-\TU/lmr/m/n/12 12V 150mA
+\OT1/cmr/m/n/12 12V 150mA
  []
 
 
-Underfull \hbox (badness 6220) in paragraph at lines 436--436
-\TU/lmr/m/n/12 as a power source
+Underfull \hbox (badness 6204) in paragraph at lines 436--436
+\OT1/cmr/m/n/12 as a power source
  []
 
 
-Underfull \hbox (badness 4505) in paragraph at lines 436--436
-\TU/lmr/m/n/12 for lithium battery;
+Underfull \hbox (badness 4492) in paragraph at lines 436--436
+\OT1/cmr/m/n/12 for lithium bat-tery;
  []
 
 
 Underfull \hbox (badness 2653) in paragraph at lines 436--436
-\TU/lmr/m/n/12 mounted on a con-
+\OT1/cmr/m/n/12 mounted on a con-
  []
 
 
 Underfull \hbox (badness 5105) in paragraph at lines 437--437
-[]|\TU/lmr/m/n/12 Voltage: 12V,
+[]|\OT1/cmr/m/n/12 Voltage: 12V,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 437--437
-\TU/lmr/m/n/12 Current:
+\OT1/cmr/m/n/12 Cur-rent:
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 437--437
-\TU/lmr/m/n/12 150mA, Size:
+\OT1/cmr/m/n/12 150mA, Size:
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 441--441
-\TU/lmr/m/n/12 MCU, 2.4GHz
+\OT1/cmr/m/n/12 MCU, 2.4GHz
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 441--441
-\TU/lmr/m/n/12 Wi-Fi, Blue-
+\OT1/cmr/m/n/12 Wi-Fi, Blue-
  []
 
 
-Underfull \hbox (badness 2035) in paragraph at lines 444--444
-\TU/lmr/m/n/12 nected to Microcon-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 445--445
-[]|\TU/lmr/m/n/12 Range: 2–
+Underfull \hbox (badness 2020) in paragraph at lines 444--444
+\OT1/cmr/m/n/12 nected to Mi-cro-con-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 445--445
-\TU/lmr/m/n/12 400cm, Accu-
+[]|\OT1/cmr/m/n/12 Range:
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 445--445
-\TU/lmr/m/n/12 racy: ±3mm,
+\OT1/cmr/m/n/12 2{400cm, Ac-
  []
 
 
-Underfull \hbox (badness 2922) in paragraph at lines 445--445
-\TU/lmr/m/n/12 Operating volt-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 448--448
-[]|\TU/lmr/m/n/12 Monitors inter-
+Underfull \hbox (badness 2941) in paragraph at lines 445--445
+\OT1/cmr/m/n/12 Op-er-at-ing volt-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 448--448
-\TU/lmr/m/n/12 nal tempera-
+[]|\OT1/cmr/m/n/12 Monitors in-ter-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 448--448
-\TU/lmr/m/n/12 ture/humidity,
+\OT1/cmr/m/n/12 nal tem-per-a-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 448--448
-\TU/lmr/m/n/12 connected to Mi-
+\OT1/cmr/m/n/12 ture/humidity,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 448--448
+\OT1/cmr/m/n/12 con-nected to Mi-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 449--449
-\TU/lmr/m/n/12 20–90%, Ac-
+[]|\OT1/cmr/m/n/12 Temp range:
  []
 
 
-Underfull \hbox (badness 2932) in paragraph at lines 449--449
-\TU/lmr/m/n/12 curacy: ±2°C,
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\OT1/cmr/m/n/12 ity: 20{90%,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 452--452
-[]|\TU/lmr/m/n/12 Firebase Real-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 452--452
-[]|\TU/lmr/m/n/12 Switch/router for
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+\OT1/cmr/m/n/12 Ac-cu-racy:
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 452--452
-\TU/lmr/m/n/12 secure Wi-Fi com-
+[]|\OT1/cmr/m/n/12 Firebase Re-al-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 452--452
-\TU/lmr/m/n/12 munication between
+[]|\OT1/cmr/m/n/12 Switch/router for
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 452--452
-\TU/lmr/m/n/12 Microcontroller and
+\OT1/cmr/m/n/12 se-cure Wi-Fi com-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 452--452
+\OT1/cmr/m/n/12 mu-ni-ca-tion be-tween
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 452--452
+\OT1/cmr/m/n/12 Mi-cro-con-troller and
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 453--453
-\TU/lmr/m/n/12 NoSQL, real-
+\OT1/cmr/m/n/12 NoSQL, real-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 453--453
-\TU/lmr/m/n/12 time sync,
+\OT1/cmr/m/n/12 time sync,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 453--453
-\TU/lmr/m/n/12 HTTPS-based
+\OT1/cmr/m/n/12 HTTPS-based
  []
 
 
 Underfull \hbox (badness 1014) in paragraph at lines 456--456
-\TU/lmr/m/n/12 age, dashboard, and
+\OT1/cmr/m/n/12 age, dash-board, and
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 457--457
-[]|\TU/lmr/m/n/12 1.5GHz Quad-
+[]|\OT1/cmr/m/n/12 1.5GHz Quad-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 457--457
-\TU/lmr/m/n/12 RAM, USB
+\OT1/cmr/m/n/12 RAM, USB
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 457--457
-\TU/lmr/m/n/12 3.0, Wi-Fi +
+\OT1/cmr/m/n/12 3.0, Wi-Fi +
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 458--458
-[]|\TU/lmr/m/n/12 ₱3,800 –
+[]|\TS1/cmr/m/n/12 �\OT1/cmr/m/n/12 3,800 {
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 460--460
-[]|\TU/lmr/m/n/12 Network Infras-
+[]|\OT1/cmr/m/n/12 Network In-fras-
  []
 
 
-Underfull \hbox (badness 4391) in paragraph at lines 460--460
-\TU/lmr/m/n/12 from a solar panel
+Underfull \hbox (badness 4378) in paragraph at lines 460--460
+\OT1/cmr/m/n/12 from a so-lar panel
  []
 
 
 Underfull \hbox (badness 7030) in paragraph at lines 461--461
-[]|\TU/lmr/m/n/12 Input: 6–24V
+[]|\OT1/cmr/m/n/12 Input: 6{24V
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 461--461
-\TU/lmr/m/n/12 DC, Output:
+\OT1/cmr/m/n/12 DC, Out-put:
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 461--461
-\TU/lmr/m/n/12 5V 3A regu-
+\OT1/cmr/m/n/12 5V 3A reg-u-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 461--461
-\TU/lmr/m/n/12 lated, MPPT
+\OT1/cmr/m/n/12 lated, MPPT
  []
 
 
-Underfull \hbox (badness 5302) in paragraph at lines 464--464
-\TU/lmr/m/n/12 the server; reduces
+Underfull \hbox (badness 5274) in paragraph at lines 464--464
+\OT1/cmr/m/n/12 the server; re-duces
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 465--465
-[]|\TU/lmr/m/n/12 Frequency:
+[]|\OT1/cmr/m/n/12 Frequency:
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 465--465
-\TU/lmr/m/n/12 2.4GHz, Gain:
+\OT1/cmr/m/n/12 2.4GHz, Gain:
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 468--468
-[]|\TU/lmr/m/n/12 DS3231 Real-
+[]|\OT1/cmr/m/n/12 DS3231 Real-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 468--468
-\TU/lmr/m/n/12 Time Clock
+\OT1/cmr/m/n/12 Time Clock
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 468--468
-\TU/lmr/m/n/12 (RTC) Module
+\OT1/cmr/m/n/12 (RTC) Mod-ule
  []
 
 
 Underfull \hbox (badness 4403) in paragraph at lines 468--468
-[]|\TU/lmr/m/n/12 Dedicated low-power
- []
-
-
-Underfull \hbox (badness 6625) in paragraph at lines 468--468
-\TU/lmr/m/n/12 day, hour, minute,
- []
-
-
-Underfull \hbox (badness 1077) in paragraph at lines 468--468
-\TU/lmr/m/n/12 crocontroller is pow-
+[]|\OT1/cmr/m/n/12 Dedicated low-power
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 469--469
-[]|\TU/lmr/m/n/12 Accuracy:
+[]|\OT1/cmr/m/n/12 Accuracy:
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 469--469
-\TU/lmr/m/n/12 ±2ppm, Volt-
+\TS1/cmr/m/n/12 �\OT1/cmr/m/n/12 2ppm, Volt-
  []
 
 
-Underfull \hbox (badness 3049) in paragraph at lines 469--469
-\TU/lmr/m/n/12 age: 3.3V–5V,
+Underfull \hbox (badness 3058) in paragraph at lines 469--469
+\OT1/cmr/m/n/12 age: 3.3V{5V,
  []
 
 
@@ -1194,23 +1294,29 @@ Overfull \hbox (13.06485pt too wide) in alignment at lines 429--475
  []
 
 [53] [54]
+
+pdfTeX warning: pdflatex.exe (file ./figures/SapSense_HardwareDesignLayout.pdf)
+: PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/SapSense_HardwareDesignLayout.pdf, id=870, 629.35126pt x 404.26031pt>
 File: figures/SapSense_HardwareDesignLayout.pdf Graphic file (type pdf)
 <use figures/SapSense_HardwareDesignLayout.pdf>
-
+Package pdftex.def Info: figures/SapSense_HardwareDesignLayout.pdf  used on inp
+ut line 490.
+(pdftex.def)             Requested size: 357.73409pt x 229.78925pt.
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 
 
 [55]
-Overfull \hbox (4.394pt too wide) in paragraph at lines 498--499
-[]\TU/lmr/m/n/12 The software development process followed the modified Waterfa
-ll Model
+Overfull \hbox (4.38924pt too wide) in paragraph at lines 498--499
+[]\OT1/cmr/m/n/12 The soft-ware de-vel-op-ment pro-cess fol-lowed the mod-i-fie
+d Wa-ter-fall Model
  []
 
 
 
-[56]
+[56 <./figures/SapSense_HardwareDesignLayout.pdf>]
 
 [57]
 
@@ -1228,32 +1334,32 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 [62]
 Underfull \hbox (badness 10000) in paragraph at lines 631--631
-[]|\TU/lmr/bx/n/12 Parameter
+[]|\OT1/cmr/bx/n/12 Parameter
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 631--631
-[]|\TU/lmr/bx/n/12 Acceptable
+[]|\OT1/cmr/bx/n/12 Acceptable
  []
 
 
-Underfull \hbox (badness 1983) in paragraph at lines 631--631
-[]|\TU/lmr/bx/n/12 Action if Outside
+Underfull \hbox (badness 1831) in paragraph at lines 631--631
+[]|\OT1/cmr/bx/n/12 Action if Out-side
  []
 
 
-Underfull \hbox (badness 6625) in paragraph at lines 633--633
-[]|\TU/lmr/m/n/12 Acidity of co-
+Underfull \hbox (badness 6204) in paragraph at lines 633--633
+[]|\OT1/cmr/m/n/12 Acidity of co-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 635--635
-[]|\TU/lmr/m/n/12 Temperature
+[]|\OT1/cmr/m/n/12 Temperature
  []
 
 
-Underfull \hbox (badness 1661) in paragraph at lines 635--635
-[]|\TU/lmr/m/n/12 Alert if higher, fer-
+Underfull \hbox (badness 1655) in paragraph at lines 635--635
+[]|\OT1/cmr/m/n/12 Alert if higher, fer-
  []
 
 
@@ -1295,8 +1401,11 @@ Overfull \hbox (7.37439pt too wide) in paragraph at lines 629--639
 \openout2 = `appendix.aux'.
 
  (appendix.tex
+<figures/Gantt-Chart.pdf, id=966, 794.97pt x 614.295pt>
 File: figures/Gantt-Chart.pdf Graphic file (type pdf)
 <use figures/Gantt-Chart.pdf>
+Package pdftex.def Info: figures/Gantt-Chart.pdf  used on input line 15.
+(pdftex.def)             Requested size: 397.48502pt x 307.15611pt.
 
 
 [74
@@ -1304,14 +1413,14 @@ File: figures/Gantt-Chart.pdf Graphic file (type pdf)
 
 
 
-]
-Overfull \hbox (4.00018pt too wide) in paragraph at lines 39--39
-[]|\TU/lmr/bx/n/12 No.| 
+ <./figures/Gantt-Chart.pdf>]
+Overfull \hbox (3.98375pt too wide) in paragraph at lines 39--39
+[]|\OT1/cmr/bx/n/12 No.| 
  []
 
 
-Overfull \hbox (9.34088pt too wide) in paragraph at lines 39--39
-[]|\TU/lmr/bx/n/12 Remarks| 
+Overfull \hbox (9.32646pt too wide) in paragraph at lines 39--39
+[]|\OT1/cmr/bx/n/12 Remarks| 
  []
 
 
@@ -1320,13 +1429,13 @@ Overfull \hbox (3.72203pt too wide) in alignment at lines 32--40
  []
 
 
-Overfull \hbox (4.00018pt too wide) in paragraph at lines 43--43
-[]|\TU/lmr/bx/n/12 No.| 
+Overfull \hbox (3.98375pt too wide) in paragraph at lines 43--43
+[]|\OT1/cmr/bx/n/12 No.| 
  []
 
 
-Overfull \hbox (9.34088pt too wide) in paragraph at lines 43--43
-[]|\TU/lmr/bx/n/12 Remarks| 
+Overfull \hbox (9.32646pt too wide) in paragraph at lines 43--43
+[]|\OT1/cmr/bx/n/12 Remarks| 
  []
 
 
@@ -1345,138 +1454,138 @@ Overfull \hbox (3.72203pt too wide) in alignment at lines 47--49
  []
 
 
-Underfull \hbox (badness 3428) in paragraph at lines 51--51
-[]|\TU/lmr/m/n/12 pH sensor measures
+Underfull \hbox (badness 3407) in paragraph at lines 51--51
+[]|\OT1/cmr/m/n/12 pH sen-sor mea-sures
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 51--51
-[]|\TU/lmr/m/n/12 Readings match
+[]|\OT1/cmr/m/n/12 Readings match
  []
 
 
-Underfull \hbox (badness 7814) in paragraph at lines 51--51
-\TU/lmr/m/n/12 within ±0.1 accu-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 52--52
-[]|\TU/lmr/m/n/12 pH sensor triggers
+Underfull \hbox (badness 7796) in paragraph at lines 51--51
+\OT1/cmr/m/n/12 within \TS1/cmr/m/n/12 �\OT1/cmr/m/n/12 0.1 ac-cu-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 52--52
-[]|\TU/lmr/m/n/12 System sends vi-
+[]|\OT1/cmr/m/n/12 pH sen-sor trig-gers
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 52--52
+[]|\OT1/cmr/m/n/12 System sends vi-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 53--53
-[]|\TU/lmr/m/n/12 Ultrasonic sensor
+[]|\OT1/cmr/m/n/12 Ultrasonic sen-sor
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 53--53
-[]|\TU/lmr/m/n/12 Displayed volume
+[]|\OT1/cmr/m/n/12 Displayed vol-ume
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 53--53
-\TU/lmr/m/n/12 matches manual
+\OT1/cmr/m/n/12 matches man-ual
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 53--53
-\TU/lmr/m/n/12 measuring cylinder
+\OT1/cmr/m/n/12 mea-sur-ing cylin-der
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 54--54
-[]|\TU/lmr/m/n/12 Ultrasonic sensor
+[]|\OT1/cmr/m/n/12 Ultrasonic sen-sor
  []
 
 
-Underfull \hbox (badness 5741) in paragraph at lines 54--54
-\TU/lmr/m/n/12 transmits data cor-
+Underfull \hbox (badness 5726) in paragraph at lines 54--54
+\OT1/cmr/m/n/12 trans-mits data cor-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 54--54
-\TU/lmr/m/n/12 in serial monitor
+\OT1/cmr/m/n/12 in se-rial mon-i-tor
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 55--55
-[]|\TU/lmr/m/n/12 Readings match
+[]|\OT1/cmr/m/n/12 Readings match
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 55--55
-\TU/lmr/m/n/12 thermome-
+\OT1/cmr/m/n/12 ther-mome-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 55--55
-\TU/lmr/m/n/12 ter/hygrometer
+\OT1/cmr/m/n/12 ter/hygrometer
  []
 
 
-Underfull \hbox (badness 3209) in paragraph at lines 56--56
-[]|\TU/lmr/m/n/12 ESP32 processes all
+Underfull \hbox (badness 3199) in paragraph at lines 56--56
+[]|\OT1/cmr/m/n/12 ESP32 pro-cesses all
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 56--56
-[]|\TU/lmr/m/n/12 Data packets re-
+[]|\OT1/cmr/m/n/12 Data pack-ets re-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 56--56
-\TU/lmr/m/n/12 ceived in correct
+\OT1/cmr/m/n/12 ceived in cor-rect
  []
 
 
 Underfull \hbox (badness 1635) in paragraph at lines 57--57
-\TU/lmr/m/n/12 tery maintain stable
+\OT1/cmr/m/n/12 tery main-tain sta-ble
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 57--57
-[]|\TU/lmr/m/n/12 Device operates
+[]|\OT1/cmr/m/n/12 Device op-er-ates
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 57--57
-\TU/lmr/m/n/12 continuously for
+\OT1/cmr/m/n/12 con-tin-u-ously for
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 57--57
-\TU/lmr/m/n/12 24 hours without
+\OT1/cmr/m/n/12 24 hours with-out
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 58--58
-[]|\TU/lmr/m/n/12 Device performance
+[]|\OT1/cmr/m/n/12 Device per-for-mance
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 58--58
-\TU/lmr/m/n/12 under varied field
+\OT1/cmr/m/n/12 un-der var-ied field
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 58--58
-[]|\TU/lmr/m/n/12 Accurate readings
+[]|\OT1/cmr/m/n/12 Accurate read-ings
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 58--58
-\TU/lmr/m/n/12 observed during
+\OT1/cmr/m/n/12 ob-served dur-ing
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 58--58
-\TU/lmr/m/n/12 day/night and
+\OT1/cmr/m/n/12 day/night and
  []
 
 
@@ -1485,13 +1594,13 @@ Overfull \hbox (3.72203pt too wide) in alignment at lines 49--59
  []
 
 [75]
-Overfull \hbox (4.00018pt too wide) in paragraph at lines 71--71
-[]|\TU/lmr/bx/n/12 No.| 
+Overfull \hbox (3.98375pt too wide) in paragraph at lines 71--71
+[]|\OT1/cmr/bx/n/12 No.| 
  []
 
 
-Overfull \hbox (9.34088pt too wide) in paragraph at lines 71--71
-[]|\TU/lmr/bx/n/12 Remarks| 
+Overfull \hbox (9.32646pt too wide) in paragraph at lines 71--71
+[]|\OT1/cmr/bx/n/12 Remarks| 
  []
 
 
@@ -1500,13 +1609,13 @@ Overfull \hbox (3.72203pt too wide) in alignment at lines 64--72
  []
 
 
-Overfull \hbox (4.00018pt too wide) in paragraph at lines 75--75
-[]|\TU/lmr/bx/n/12 No.| 
+Overfull \hbox (3.98375pt too wide) in paragraph at lines 75--75
+[]|\OT1/cmr/bx/n/12 No.| 
  []
 
 
-Overfull \hbox (9.34088pt too wide) in paragraph at lines 75--75
-[]|\TU/lmr/bx/n/12 Remarks| 
+Overfull \hbox (9.32646pt too wide) in paragraph at lines 75--75
+[]|\OT1/cmr/bx/n/12 Remarks| 
  []
 
 
@@ -1526,87 +1635,87 @@ Overfull \hbox (3.72203pt too wide) in alignment at lines 79--81
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 83--83
-[]|\TU/lmr/m/n/12 Farmer login with
+[]|\OT1/cmr/m/n/12 Farmer lo-gin with
  []
 
 
 Underfull \hbox (badness 3758) in paragraph at lines 84--84
-[]|\TU/lmr/m/n/12 Login attempt with
+[]|\OT1/cmr/m/n/12 Login at-tempt with
  []
 
 
 Underfull \hbox (badness 3668) in paragraph at lines 84--84
-[]|\TU/lmr/m/n/12 App displays error
+[]|\OT1/cmr/m/n/12 App dis-plays er-ror
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 84--84
-\TU/lmr/m/n/12 message and pre-
+\OT1/cmr/m/n/12 mes-sage and pre-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 85--85
-[]|\TU/lmr/m/n/12 Dashboard displays
+[]|\OT1/cmr/m/n/12 Dashboard dis-plays
  []
 
 
-Underfull \hbox (badness 3792) in paragraph at lines 85--85
-\TU/lmr/m/n/12 correct sensor read-
+Underfull \hbox (badness 3780) in paragraph at lines 85--85
+\OT1/cmr/m/n/12 cor-rect sen-sor read-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 85--85
-[]|\TU/lmr/m/n/12 pH, temperature,
+[]|\OT1/cmr/m/n/12 pH, tem-per-a-ture,
  []
 
 
 Underfull \hbox (badness 3769) in paragraph at lines 85--85
-\TU/lmr/m/n/12 and volume match
+\OT1/cmr/m/n/12 and vol-ume match
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 86--86
-[]|\TU/lmr/m/n/12 Alert appears
+[]|\OT1/cmr/m/n/12 Alert ap-pears
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 86--86
-\TU/lmr/m/n/12 promptly with
+\OT1/cmr/m/n/12 promptly with
  []
 
 
-Underfull \hbox (badness 5893) in paragraph at lines 87--87
-[]|\TU/lmr/m/n/12 Container full alert
+Underfull \hbox (badness 5878) in paragraph at lines 87--87
+[]|\OT1/cmr/m/n/12 Container full alert
  []
 
 
-Underfull \hbox (badness 6927) in paragraph at lines 87--87
-\TU/lmr/m/n/12 actual field condi-
+Underfull \hbox (badness 6910) in paragraph at lines 87--87
+\OT1/cmr/m/n/12 ac-tual field con-di-
  []
 
 
-Underfull \hbox (badness 1400) in paragraph at lines 89--89
-[]|\TU/lmr/m/n/12 User completes key
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 90--90
-[]|\TU/lmr/m/n/12 Consistent per-
+Underfull \hbox (badness 1389) in paragraph at lines 89--89
+[]|\OT1/cmr/m/n/12 User com-pletes key
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 90--90
-\TU/lmr/m/n/12 formance across
+[]|\OT1/cmr/m/n/12 Consistent per-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--90
+\OT1/cmr/m/n/12 for-mance across
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 91--91
-[]|\TU/lmr/m/n/12 Data automatically
+[]|\OT1/cmr/m/n/12 Data au-to-mat-i-cally
  []
 
 
-Underfull \hbox (badness 1253) in paragraph at lines 91--91
-\TU/lmr/m/n/12 syncs after internet
+Underfull \hbox (badness 1248) in paragraph at lines 91--91
+\OT1/cmr/m/n/12 syncs af-ter in-ter-net
  []
 
 
@@ -1615,13 +1724,13 @@ Overfull \hbox (3.72203pt too wide) in alignment at lines 81--92
  []
 
 
-Overfull \hbox (4.00018pt too wide) in paragraph at lines 104--104
-[]|\TU/lmr/bx/n/12 No.| 
+Overfull \hbox (3.98375pt too wide) in paragraph at lines 104--104
+[]|\OT1/cmr/bx/n/12 No.| 
  []
 
 
-Overfull \hbox (9.34088pt too wide) in paragraph at lines 104--104
-[]|\TU/lmr/bx/n/12 Remarks| 
+Overfull \hbox (9.32646pt too wide) in paragraph at lines 104--104
+[]|\OT1/cmr/bx/n/12 Remarks| 
  []
 
 
@@ -1630,13 +1739,13 @@ Overfull \hbox (3.72203pt too wide) in alignment at lines 97--105
  []
 
 
-Overfull \hbox (4.00018pt too wide) in paragraph at lines 108--108
-[]|\TU/lmr/bx/n/12 No.| 
+Overfull \hbox (3.98375pt too wide) in paragraph at lines 108--108
+[]|\OT1/cmr/bx/n/12 No.| 
  []
 
 
-Overfull \hbox (9.34088pt too wide) in paragraph at lines 108--108
-[]|\TU/lmr/bx/n/12 Remarks| 
+Overfull \hbox (9.32646pt too wide) in paragraph at lines 108--108
+[]|\OT1/cmr/bx/n/12 Remarks| 
  []
 
 
@@ -1656,112 +1765,112 @@ Overfull \hbox (3.72203pt too wide) in alignment at lines 112--114
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 116--116
-[]|\TU/lmr/m/n/12 Admin login with
+[]|\OT1/cmr/m/n/12 Admin lo-gin with
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 116--116
-[]|\TU/lmr/m/n/12 Admin successfully
+[]|\OT1/cmr/m/n/12 Admin suc-cess-fully
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 118--118
-[]|\TU/lmr/m/n/12 Dashboard displays
+[]|\OT1/cmr/m/n/12 Dashboard dis-plays
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 118--118
-\TU/lmr/m/n/12 real-time readings
+\OT1/cmr/m/n/12 real-time read-ings
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 118--118
-\TU/lmr/m/n/12 (pH, temperature,
+\OT1/cmr/m/n/12 (pH, tem-per-a-ture,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 118--118
-[]|\TU/lmr/m/n/12 Values match ac-
+[]|\OT1/cmr/m/n/12 Values match ac-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 118--118
-\TU/lmr/m/n/12 within 5-second
+\OT1/cmr/m/n/12 within 5-second
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 119--119
-[]|\TU/lmr/m/n/12 Report output
+[]|\OT1/cmr/m/n/12 Report out-put
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 119--119
-\TU/lmr/m/n/12 matches raw
+\OT1/cmr/m/n/12 matches raw
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 120--120
-[]|\TU/lmr/m/n/12 Notification alert
+[]|\OT1/cmr/m/n/12 Notification alert
  []
 
 
 Underfull \hbox (badness 4621) in paragraph at lines 120--120
-[]|\TU/lmr/m/n/12 Alert displayed on
+[]|\OT1/cmr/m/n/12 Alert dis-played on
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 120--120
-\TU/lmr/m/n/12 dashboard with
+\OT1/cmr/m/n/12 dash-board with
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 121--121
-[]|\TU/lmr/m/n/12 Notification alert
+[]|\OT1/cmr/m/n/12 Notification alert
  []
 
 
-Underfull \hbox (badness 5460) in paragraph at lines 121--121
-\TU/lmr/m/n/12 when sap container
+Underfull \hbox (badness 5446) in paragraph at lines 121--121
+\OT1/cmr/m/n/12 when sap con-tainer
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 122--122
-[]|\TU/lmr/m/n/12 Data visualization
+[]|\OT1/cmr/m/n/12 Data vi-su-al-iza-tion
  []
 
 
-Underfull \hbox (badness 2856) in paragraph at lines 122--122
-[]|\TU/lmr/m/n/12 Graphs refresh dy-
+Underfull \hbox (badness 2837) in paragraph at lines 122--122
+[]|\OT1/cmr/m/n/12 Graphs re-fresh dy-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 123--123
-[]|\TU/lmr/m/n/12 Cross-browser com-
+[]|\OT1/cmr/m/n/12 Cross-browser com-
  []
 
 
-Underfull \hbox (badness 4967) in paragraph at lines 123--123
-[]|\TU/lmr/m/n/12 Site functions cor-
+Underfull \hbox (badness 4940) in paragraph at lines 123--123
+[]|\OT1/cmr/m/n/12 Site func-tions cor-
  []
 
 
-Underfull \hbox (badness 5741) in paragraph at lines 123--123
-\TU/lmr/m/n/12 rectly on Chrome,
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 124--124
-[]|\TU/lmr/m/n/12 System synchroniza-
+Underfull \hbox (badness 5726) in paragraph at lines 123--123
+\OT1/cmr/m/n/12 rectly on Chrome,
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 124--124
-\TU/lmr/m/n/12 tion after network
+[]|\OT1/cmr/m/n/12 System syn-chro-niza-
  []
 
 
 Underfull \hbox (badness 10000) in paragraph at lines 124--124
-[]|\TU/lmr/m/n/12 Data automatically
+\OT1/cmr/m/n/12 tion af-ter net-work
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 124--124
+[]|\OT1/cmr/m/n/12 Data au-to-mat-i-cally
  []
 
 
@@ -1774,11 +1883,14 @@ Overfull \hbox (3.72203pt too wide) in alignment at lines 114--125
 [76]
 
 [77]
+<figures/sus-form.pdf, id=993, 794.97pt x 614.295pt>
 File: figures/sus-form.pdf Graphic file (type pdf)
 <use figures/sus-form.pdf>
+Package pdftex.def Info: figures/sus-form.pdf  used on input line 141.
+(pdftex.def)             Requested size: 397.48502pt x 307.15611pt.
 
 
-[78])
+[78 <./figures/sus-form.pdf>])
 \openout2 = `cv.aux'.
 
  (cv.tex
@@ -1787,9 +1899,13 @@ File: figures/sus-form.pdf Graphic file (type pdf)
 
 
 
-])
+]
 
-[80] (thesis.aux (chapter1.aux) (chapter2.aux) (chapter3.aux) (bibliography.aux
+[80]
+
+[81])
+
+[82] (thesis.aux (chapter1.aux) (chapter2.aux) (chapter3.aux) (bibliography.aux
 ) (appendix.aux) (cv.aux))
  ***********
 LaTeX2e <2025-06-01> patch level 1
@@ -1803,12 +1919,26 @@ Package rerunfilecheck Info: File `thesis.out' has not changed.
 ### simple group (level 1) entered at line 3 ({)
 ### bottom level 
 Here is how much of TeX's memory you used:
- 14527 strings out of 403245
- 227287 string characters out of 5460760
- 684629 words of memory out of 5000000
- 42712 multiletter control sequences out of 15000+600000
- 633355 words of font info for 75 fonts, out of 8000000 for 9000
- 1348 hyphenation exceptions out of 8191
- 77i,12n,82p,1463b,678s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 15173 strings out of 468130
+ 242829 string characters out of 5432569
+ 690615 words of memory out of 5000000
+ 43318 multiletter control sequences out of 15000+600000
+ 634792 words of font info for 73 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 80i,12n,82p,1463b,795s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\J\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/d
+pi600\tcbx1200.pk> <C:\Users\J\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec
+/dpi600\tcrm1200.pk><C:/Users/J/AppData/Local/Programs/MiKTeX/fonts/type1/publi
+c/amsfonts/cm/cmbx12.pfb><C:/Users/J/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/amsfonts/cm/cmmi12.pfb><C:/Users/J/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/amsfonts/cm/cmr12.pfb><C:/Users/J/AppData/Local/Programs/MiKTeX/fon
+ts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/J/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/J/AppData/Local/Programs/Mi
+KTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/J/AppData/Local/Progra
+ms/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt12.pfb>
+Output written on thesis.pdf (88 pages, 5171279 bytes).
+PDF statistics:
+ 1112 PDF objects out of 1200 (max. 8388607)
+ 197 named destinations out of 1000 (max. 500000)
+ 616 words of extra memory for PDF output out of 10000 (max. 10000000)
 
-Output written on thesis.pdf (86 pages).
