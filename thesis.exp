@@ -1,1 +1,11 @@
-{\bfseries No.\hfill \hfill Equation\hspace {3in} Page No.\vspace \bigskipamount \par }
+{\bfseries No.\hfill Equation\hspace {3in} Page No.\vspace \bigskipamount \par }
+\contentsline {myequations}{\numberline {1}Total current during wake operation}{59}{equation.3.1}%
+\contentsline {myequations}{\numberline {2}Total daily wake duration}{59}{equation.3.2}%
+\contentsline {myequations}{\numberline {3}Energy consumption during sleep mode}{59}{equation.3.3}%
+\contentsline {myequations}{\numberline {4}Total daily energy on the 3.3V rail}{60}{equation.3.4}%
+\contentsline {myequations}{\numberline {5}Required battery energy considering regulator inefficiency}{60}{equation.3.5}%
+\contentsline {myequations}{\numberline {6}Daily battery drain}{60}{equation.3.6}%
+\contentsline {myequations}{\numberline {7}Three-day battery capacity requirement}{60}{equation.3.7}%
+\contentsline {myequations}{\numberline {8}Minimum required battery capacity with DoD and design margin}{60}{equation.3.8}%
+\contentsline {myequations}{\numberline {9}Daily energy required from the solar panel}{61}{equation.3.9}%
+\contentsline {myequations}{\numberline {10}Solar panel power requirement based on peak sun hours}{61}{equation.3.10}%
