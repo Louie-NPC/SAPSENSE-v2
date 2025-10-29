@@ -6,63 +6,63 @@
 \contentsline {chapter}{LIST OF EQUATIONS}{vii}{chapter*.4}%
 \contentsline {chapter}{\numberline {1}INTRODUCTION}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Background of the Study}{1}{section.1.1}%
-\contentsline {section}{\numberline {1.2}Statement of the Problem}{4}{section.1.2}%
+\contentsline {section}{\numberline {1.2}Statement of the Problem}{5}{section.1.2}%
 \contentsline {section}{\numberline {1.3}Objectives of the Study}{6}{section.1.3}%
 \contentsline {section}{\numberline {1.4}Significance of the Study}{7}{section.1.4}%
 \contentsline {section}{\numberline {1.5}Scope and Limitations}{8}{section.1.5}%
 \contentsline {section}{\numberline {1.6}Conceptual Framework}{9}{section.1.6}%
-\contentsline {section}{\numberline {1.7}Definition of Terms}{10}{section.1.7}%
-\contentsline {chapter}{\numberline {2}REVIEW OF RELATED LITERATURE}{12}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Fermentation kinetics of coconut palm sap}{12}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Determining key factors affecting coconut sap quality after harvesting}{13}{section.2.2}%
-\contentsline {section}{\numberline {2.3}Standardized Methods of Coconut Sap Processing}{14}{section.2.3}%
-\contentsline {section}{\numberline {2.4}Coconut (Cocos nucifera L.) sap as a potential source of sugar: Antioxidant and nutritional properties }{14}{section.2.4}%
-\contentsline {section}{\numberline {2.5}Influence of variety and season in the inflorescence sap production in Cocos nucifera L.}{15}{section.2.5}%
-\contentsline {section}{\numberline {2.6}The Philippine coconut industry: Status, policies and strategic directions for development}{16}{section.2.6}%
-\contentsline {section}{\numberline {2.7}Design and selection of solar-powered Peltier-based cooling neera}{17}{section.2.7}%
-\contentsline {section}{\numberline {2.8}Internet of Things in agriculture, recent advances and future challenges}{18}{section.2.8}%
-\contentsline {section}{\numberline {2.9}Wireless Sensor Network System Design using Raspberry Pi and Arduino for Environmental Monitoring Applications}{19}{section.2.9}%
-\contentsline {section}{\numberline {2.10}Synthesis}{20}{section.2.10}%
-\contentsline {chapter}{\numberline {3}METHODOLOGY}{25}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Research Design and Procedure}{25}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Requirement Analysis}{26}{section.3.2}%
-\contentsline {subsection}{\numberline {3.2.1}Requirements Gathering}{28}{subsection.3.2.1}%
-\contentsline {subsection}{\numberline {3.2.2}User Definition}{29}{subsection.3.2.2}%
-\contentsline {subsection}{\numberline {3.2.3}System Requirements}{29}{subsection.3.2.3}%
-\contentsline {section}{\numberline {3.3}Research Setting and Setup}{31}{section.3.3}%
-\contentsline {subsection}{\numberline {3.3.1}Research Setting}{31}{subsection.3.3.1}%
-\contentsline {subsection}{\numberline {3.3.2}Research Setup}{32}{subsection.3.3.2}%
-\contentsline {section}{\numberline {3.4}System Design}{34}{section.3.4}%
-\contentsline {subsection}{\numberline {3.4.1}System Architecture}{35}{subsection.3.4.1}%
-\contentsline {subsection}{\numberline {3.4.2}Flowchart}{37}{subsection.3.4.2}%
-\contentsline {subsection}{\numberline {3.4.3}Context-Level Diagram}{39}{subsection.3.4.3}%
-\contentsline {subsection}{\numberline {3.4.4}Data Flow Diagram}{42}{subsection.3.4.4}%
-\contentsline {subsection}{\numberline {3.4.5}Use Case Diagram}{44}{subsection.3.4.5}%
-\contentsline {subsection}{\numberline {3.4.6}Activity Diagram}{46}{subsection.3.4.6}%
-\contentsline {subsection}{\numberline {3.4.7}User Interface Design}{50}{subsection.3.4.7}%
-\contentsline {section}{\numberline {3.5}Hardware Design}{53}{section.3.5}%
-\contentsline {subsection}{\numberline {3.5.1}Materials, Descriptions, Specifications, and Cost}{53}{subsection.3.5.1}%
-\contentsline {subsection}{\numberline {3.5.2}Hardware Design Layout}{55}{subsection.3.5.2}%
-\contentsline {section}{\numberline {3.6}Software Development}{56}{section.3.6}%
-\contentsline {section}{\numberline {3.7}Data Analysis and Reporting}{58}{section.3.7}%
-\contentsline {section}{\numberline {3.8}Power Requirement Estimation}{58}{section.3.8}%
-\contentsline {subsection}{\numberline {3.8.1}System Components and Assumptions}{58}{subsection.3.8.1}%
-\contentsline {subsection}{\numberline {3.8.2}Energy Consumption and Battery Sizing}{59}{subsection.3.8.2}%
-\contentsline {subsection}{\numberline {3.8.3}Solar Panel Sizing}{61}{subsection.3.8.3}%
-\contentsline {subsection}{\numberline {3.8.4}Imapact of Sap Interval}{62}{subsection.3.8.4}%
-\contentsline {section}{\numberline {3.9}Data Collection and Processing}{62}{section.3.9}%
-\contentsline {section}{\numberline {3.10}Implementation}{63}{section.3.10}%
-\contentsline {subsection}{\numberline {3.10.1}Sap Detection}{63}{subsection.3.10.1}%
-\contentsline {section}{\numberline {3.11}Testing and Evaluation}{64}{section.3.11}%
-\contentsline {subsection}{\numberline {3.11.1}System Testing}{65}{subsection.3.11.1}%
-\contentsline {subsection}{\numberline {3.11.2}Functional Testing of the SapSense Device }{66}{subsection.3.11.2}%
-\contentsline {subsection}{\numberline {3.11.3}Functional Testing of the Web Application}{67}{subsection.3.11.3}%
-\contentsline {subsection}{\numberline {3.11.4}Functional Testing of the Mobile Application}{68}{subsection.3.11.4}%
-\contentsline {subsection}{\numberline {3.11.5}Evaluation}{69}{subsection.3.11.5}%
-\contentsline {chapter}{REFERENCES}{72}{subsection.3.11.5}%
-\contentsline {chapter}{APPENDICES}{74}{chapter*.27}%
-\contentsline {section}{APPENDIX A}{74}{section*.28}%
-\contentsline {section}{APPENDIX B}{75}{section*.30}%
-\contentsline {section}{APPENDIX C}{78}{section*.31}%
-\contentsline {chapter}{CURRICULUM VITAE}{79}{figure.caption.32}%
+\contentsline {section}{\numberline {1.7}Definition of Terms}{11}{section.1.7}%
+\contentsline {chapter}{\numberline {2}REVIEW OF RELATED LITERATURE}{13}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Fermentation kinetics of coconut palm sap}{13}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Determining key factors affecting coconut sap quality after harvesting}{14}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Standardized Methods of Coconut Sap Processing}{15}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Coconut (Cocos nucifera L.) sap as a potential source of sugar: Antioxidant and nutritional properties }{15}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Influence of variety and season in the inflorescence sap production in Cocos nucifera L.}{16}{section.2.5}%
+\contentsline {section}{\numberline {2.6}The Philippine coconut industry: Status, policies and strategic directions for development}{17}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Design and selection of solar-powered Peltier-based cooling neera}{18}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Internet of Things in agriculture, recent advances and future challenges}{19}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Wireless Sensor Network System Design using Raspberry Pi and Arduino for Environmental Monitoring Applications}{20}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Synthesis}{21}{section.2.10}%
+\contentsline {chapter}{\numberline {3}METHODOLOGY}{26}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Research Design and Procedure}{26}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Requirement Analysis}{27}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Requirements Gathering}{29}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}User Definition}{30}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}System Requirements}{30}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}Research Setting and Setup}{32}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Research Setting}{32}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Research Setup}{33}{subsection.3.3.2}%
+\contentsline {section}{\numberline {3.4}System Design}{35}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}System Architecture}{36}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Flowchart}{38}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Context-Level Diagram}{40}{subsection.3.4.3}%
+\contentsline {subsection}{\numberline {3.4.4}Data Flow Diagram}{43}{subsection.3.4.4}%
+\contentsline {subsection}{\numberline {3.4.5}Use Case Diagram}{45}{subsection.3.4.5}%
+\contentsline {subsection}{\numberline {3.4.6}Activity Diagram}{47}{subsection.3.4.6}%
+\contentsline {subsection}{\numberline {3.4.7}User Interface Design}{51}{subsection.3.4.7}%
+\contentsline {section}{\numberline {3.5}Hardware Design}{54}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Materials, Descriptions, Specifications, and Cost}{54}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Hardware Design Layout}{56}{subsection.3.5.2}%
+\contentsline {section}{\numberline {3.6}Software Development}{57}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Data Analysis and Reporting}{59}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Power Requirement Estimation}{59}{section.3.8}%
+\contentsline {subsection}{\numberline {3.8.1}System Components and Assumptions}{59}{subsection.3.8.1}%
+\contentsline {subsection}{\numberline {3.8.2}Energy Consumption and Battery Sizing}{60}{subsection.3.8.2}%
+\contentsline {subsection}{\numberline {3.8.3}Solar Panel Sizing}{62}{subsection.3.8.3}%
+\contentsline {subsection}{\numberline {3.8.4}Imapact of Sap Interval}{63}{subsection.3.8.4}%
+\contentsline {section}{\numberline {3.9}Data Collection and Processing}{63}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Implementation}{64}{section.3.10}%
+\contentsline {subsection}{\numberline {3.10.1}Sap Detection}{64}{subsection.3.10.1}%
+\contentsline {section}{\numberline {3.11}Testing and Evaluation}{65}{section.3.11}%
+\contentsline {subsection}{\numberline {3.11.1}System Testing}{66}{subsection.3.11.1}%
+\contentsline {subsection}{\numberline {3.11.2}Functional Testing of the SapSense Device }{67}{subsection.3.11.2}%
+\contentsline {subsection}{\numberline {3.11.3}Functional Testing of the Web Application}{68}{subsection.3.11.3}%
+\contentsline {subsection}{\numberline {3.11.4}Functional Testing of the Mobile Application}{69}{subsection.3.11.4}%
+\contentsline {subsection}{\numberline {3.11.5}Evaluation}{70}{subsection.3.11.5}%
+\contentsline {chapter}{REFERENCES}{73}{subsection.3.11.5}%
+\contentsline {chapter}{APPENDICES}{75}{chapter*.27}%
+\contentsline {section}{APPENDIX A}{75}{section*.28}%
+\contentsline {section}{APPENDIX B}{76}{section*.30}%
+\contentsline {section}{APPENDIX C}{79}{section*.31}%
+\contentsline {chapter}{CURRICULUM VITAE}{80}{figure.caption.32}%
 \contentsfinish 

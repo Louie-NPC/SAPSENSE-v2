@@ -1,22 +1,22 @@
 {\bfseries No.\hfill Figure\hspace {3in} Page No.\vspace \bigskipamount \par }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {1}{\ignorespaces IPO of SapSense coconut sap monitoring system.}}{9}{figure.caption.6}%
+\contentsline {figure}{\numberline {1}{\ignorespaces IPO of SapSense coconut sap monitoring system.}}{10}{figure.caption.6}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {2}{\ignorespaces Modified Waterfall Model}}{26}{figure.caption.7}%
-\contentsline {figure}{\numberline {3}{\ignorespaces SapSense Research Setting.}}{32}{figure.caption.9}%
-\contentsline {figure}{\numberline {4}{\ignorespaces SapSense setup process.}}{33}{figure.caption.10}%
-\contentsline {figure}{\numberline {5}{\ignorespaces SapSense system architecture.}}{35}{figure.caption.11}%
-\contentsline {figure}{\numberline {6}{\ignorespaces Process flow of Manual Process.}}{38}{figure.caption.12}%
-\contentsline {figure}{\numberline {7}{\ignorespaces Context-Level Diagram for Coconut Farmers.}}{40}{figure.caption.13}%
-\contentsline {figure}{\numberline {8}{\ignorespaces Context-Level Diagram for Admin.}}{41}{figure.caption.14}%
-\contentsline {figure}{\numberline {9}{\ignorespaces Coconut Farmer/Tapper Data Flow Diagram.}}{42}{figure.caption.15}%
-\contentsline {figure}{\numberline {10}{\ignorespaces Administrator Data Flow Diagram.}}{43}{figure.caption.16}%
-\contentsline {figure}{\numberline {11}{\ignorespaces Client-side Use Case Diagram.}}{44}{figure.caption.17}%
-\contentsline {figure}{\numberline {12}{\ignorespaces Administrator-side Use Case Diagram.}}{46}{figure.caption.18}%
-\contentsline {figure}{\numberline {13}{\ignorespaces Activity Diagram of Mobile App Notifier.}}{47}{figure.caption.19}%
-\contentsline {figure}{\numberline {14}{\ignorespaces Activity Diagram of Web-App Dashboard.}}{49}{figure.caption.20}%
-\contentsline {figure}{\numberline {15}{\ignorespaces User Interface Design for Administrator.}}{50}{figure.caption.21}%
-\contentsline {figure}{\numberline {16}{\ignorespaces User Interface Design for Farmers using application.}}{52}{figure.caption.22}%
-\contentsline {figure}{\numberline {17}{\ignorespaces Hardware Design Layout of the SapSense System.}}{56}{figure.caption.23}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Modified Waterfall Model}}{27}{figure.caption.7}%
+\contentsline {figure}{\numberline {3}{\ignorespaces SapSense Research Setting.}}{33}{figure.caption.9}%
+\contentsline {figure}{\numberline {4}{\ignorespaces SapSense setup process.}}{34}{figure.caption.10}%
+\contentsline {figure}{\numberline {5}{\ignorespaces SapSense system architecture.}}{36}{figure.caption.11}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Process flow of Manual Process.}}{39}{figure.caption.12}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Context-Level Diagram for Coconut Farmers.}}{41}{figure.caption.13}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Context-Level Diagram for Admin.}}{42}{figure.caption.14}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Coconut Farmer/Tapper Data Flow Diagram.}}{43}{figure.caption.15}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Administrator Data Flow Diagram.}}{44}{figure.caption.16}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Client-side Use Case Diagram.}}{45}{figure.caption.17}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Administrator-side Use Case Diagram.}}{47}{figure.caption.18}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Activity Diagram of Mobile App Notifier.}}{48}{figure.caption.19}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Activity Diagram of Web-App Dashboard.}}{50}{figure.caption.20}%
+\contentsline {figure}{\numberline {15}{\ignorespaces User Interface Design for Administrator.}}{51}{figure.caption.21}%
+\contentsline {figure}{\numberline {16}{\ignorespaces User Interface Design for Farmers using application.}}{53}{figure.caption.22}%
+\contentsline {figure}{\numberline {17}{\ignorespaces Hardware Design Layout of the SapSense System.}}{57}{figure.caption.23}%
 \contentsfinish 
