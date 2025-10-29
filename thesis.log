@@ -1,18 +1,16 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.24)  29 OCT 2025 11:24
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.3)  29 OCT 2025 12:09
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**./thesis.tex
-(thesis.tex
+**./thesis.TEX
+(thesis.TEX
 LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2025-09-02>
 (maththesis.cls
 Document Class: maththesis 
-
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/base\report.cls
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/base\report.cls
 Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
-
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/base\size12.clo
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/base\size12.clo
 File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 )
 \c@part=\count275
@@ -28,12 +26,12 @@ File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 \belowcaptionskip=\skip50
 \bibindent=\dimen148
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssym
-b.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.st
+y
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfon
-ts.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.s
+ty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 \@emptytoks=\toks17
 \symAMSa=\mathgroup4
@@ -42,30 +40,23 @@ LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
 LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
 ))
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath
-.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
 Package: amsmath 2025/06/16 v2.17y AMS math features
 \@mathmargin=\skip51
-
 For additional information on amsmath, use the `?' option.
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext
-.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
 Package: amstext 2024/11/17 v2.01 AMS text
-
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.
-sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks18
 \ex@=\dimen149
 ))
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.
-sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
 \pmbraise@=\dimen150
-)
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.
-sty
+) (C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.st
+y
 Package: amsopn 2022/04/08 v2.04 operator names
 )
 \inf@bad=\count284
@@ -116,18 +107,16 @@ LaTeX Info: Redefining \Relbar on input line 970.
 LaTeX Info: Redefining \[ on input line 2949.
 LaTeX Info: Redefining \] on input line 2950.
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/tools\indentfir
-st.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/tools\indentfirst.s
+ty
 Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
-)
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+) (C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
 Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
 )) (commands.tex
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colort
-bl.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.s
+ty
 Package: colortbl 2024/10/29 v1.0k Color table columns (DPC)
-
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+ (C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
 Package: array 2025/06/08 v2.6j Tabular extension package (FMi)
 \col@sep=\dimen158
 \ar@mcellbox=\box55
@@ -136,33 +125,30 @@ Package: array 2025/06/08 v2.6j Tabular extension package (FMi)
 \extratabsurround=\skip54
 \backup@length=\skip55
 \ar@cellbox=\box56
-)
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics\color.
-sty
+) (C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/graphics\color.st
+y
 Package: color 2025/01/14 v1.3e Standard LaTeX Color (DPC)
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\co
-lor.cfg
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.
+cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package color Info: Driver file: pdftex.def on input line 149.
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pd
-ftex.def
-File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex
+.def
+File: pdftex.def 2024/04/13 v1.2c Graphics/color driver for pdftex
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathco
-lor.ltx))
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.
+ltx))
 \everycr=\toks24
 \minrowclearance=\skip56
 \rownum=\count296
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.s
-ty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
 Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/apacite\apacite
-.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/apacite\apacite.sty
 Package: apacite 2013/07/21 v6.03 APA citation
 \c@BibCnt=\count297
 \bibleftmargin=\skip57
@@ -170,9 +156,7 @@ Package: apacite 2013/07/21 v6.03 APA citation
 \bibparsep=\skip59
 \bibitemsep=\skip60
 \biblabelsep=\skip61
-)
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.s
-ty
+) (C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty
 Package: natbib 2010/09/13 8.31b (PWD, AO)
 \bibhang=\skip62
 \bibsep=\skip63
@@ -181,44 +165,40 @@ LaTeX Info: Redefining \citeauthor on input line 712.
 LaTeX Info: Redefining \citeyear on input line 735.
 \c@NAT@ctr=\count298
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/jknappen\mathrs
-fs.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/jknappen\mathrsfs.s
+ty
 Package: mathrsfs 1996/01/01 Math RSFS package v1.0 (jk)
 \symrsfs=\mathgroup6
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/base\latexsym.s
-ty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/base\latexsym.sty
 Package: latexsym 1998/08/17 v2.2e Standard LaTeX package (lasy symbols)
 \symlasy=\mathgroup7
 LaTeX Font Info:    Overwriting symbol font `lasy' in version `bold'
 (Font)                  U/lasy/m/n --> U/lasy/b/n on input line 52.
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/wasysym\wasysym
-.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/wasysym\wasysym.sty
 Package: wasysym 2020/01/19 v2.4 Wasy-2 symbol support package
 \symwasy=\mathgroup8
 LaTeX Font Info:    Overwriting symbol font `wasy' in version `bold'
 (Font)                  U/wasy/m/n --> U/wasy/b/n on input line 93.
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphi
-cx.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.s
+ty
 Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval
-.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
 Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
 \KV@toks@=\toks25
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphi
-cs.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.s
+ty
 Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.s
-ty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\gr
-aphics.cfg
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphi
+cs.cfg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: pdftex.def on input line 106.
@@ -226,8 +206,7 @@ Package graphics Info: Driver file: pdftex.def on input line 106.
 \Gin@req@height=\dimen160
 \Gin@req@width=\dimen161
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable
-.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
 Package: longtable 2024-12-18 v4.23 Multi-page Table package (DPC)
 \LTleft=\skip64
 \LTright=\skip65
@@ -246,8 +225,8 @@ Package: longtable 2024-12-18 v4.23 Multi-page Table package (DPC)
 \c@LT@chunks=\count303
 \LT@p@ftn=\toks26
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\bookta
-bs.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.s
+ty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \heavyrulewidth=\dimen163
 \lightrulewidth=\dimen164
@@ -267,8 +246,8 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \@lastruleclass=\count307
 \@thisrulewidth=\dimen175
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumit
-em.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.s
+ty
 Package: enumitem 2025/02/06 v3.11 Customized lists
 \labelindent=\skip68
 \enit@outerparindent=\dimen176
@@ -277,12 +256,11 @@ Package: enumitem 2025/02/06 v3.11 Customized lists
 \enit@count@id=\count308
 \enitdp@description=\count309
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption
-.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption
-3.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.st
+y
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
 \caption@tempdima=\dimen177
 \captionmargin=\dimen178
@@ -298,17 +276,16 @@ Package caption Info: Standard document class detected.
 \c@continuedfloat=\count311
 Package caption Info: longtable package is loaded.
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcapti
-on.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.s
+ty
 Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 ))
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlet
-oc.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titletoc.s
+ty
 Package: titletoc 2025/01/04 v2.17 TOC entries
 \ttl@leftsep=\dimen185
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/tocloft\tocloft
-.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/tocloft\tocloft.sty
 Package: tocloft 2017/08/31 v2.3i parameterised ToC, etc., typesetting
 Package tocloft Info: The document has chapter divisions on input line 51.
 \cftparskip=\skip69
@@ -347,20 +324,18 @@ Package tocloft Info: The document has chapter divisions on input line 51.
 \cftbeforetabskip=\skip100
 \cfttabindent=\skip101
 \cfttabnumwidth=\skip102
-)
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.s
-ty
+) (C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\co
-lor.cfg
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.
+cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: pdftex.def on input line 274.
 LaTeX Info: Redefining \color on input line 762.
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathco
-lor.ltx)
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.
+ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
 Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
 Package xcolor Info: Model `RGB' extended on input line 1365.
@@ -371,89 +346,85 @@ Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/xpatch\xpatch.s
-ty
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.
-sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/xpatch\xpatch.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
 Package: expl3 2025-09-02 L3 programming layer (loader) 
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3bac
-kend-pdftex.def
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend
+-pdftex.def
 File: l3backend-pdftex.def 2025-06-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count314
 ))
 Package: xpatch 2020/03/25 v0.3a Extending etoolbox patching commands
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xpar
-se\xparse.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\x
+parse.sty
 Package: xparse 2024-08-16 L3 Experimental document command parser
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolb
-ox.sty
-Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.s
+ty
+Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count315
 ))
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperr
-ef.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.s
+ty
 Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.s
-ty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvset
-keys.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys
+.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\
-kvdefinekeys.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvde
+finekeys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdf
-escape.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfesca
+pe.sty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcm
-ds.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.s
+ty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pd
-ftexcmds.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftex
+cmds.sty
 Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
 )
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\inf
-warerr.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infware
+rr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode found.
 ))
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor
-.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\namere
-f.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.st
+y
 Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcou
-nt.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.s
+ty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestrin
-g\gettitlestring.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\ge
+ttitlestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvopt
-ions.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions
+.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
 \c@section@level=\count316
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\str
-ingenc.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringe
+nc.sty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 )
 )
@@ -461,20 +432,18 @@ Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 \Hy@linkcounter=\count317
 \Hy@pagecounter=\count318
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc
-.def
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
 File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intca
-lc.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.s
+ty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
 \Hy@SavedSpaceFactor=\count319
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.
-def
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
 File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
@@ -487,20 +456,18 @@ Package hyperref Info: Backreferencing OFF on input line 4215.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4462.
 \c@Hy@tempcnt=\count320
-
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4801.
 \XeTeXLinkMargin=\dimen187
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset
-.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bi
-gintcalc.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigint
+calc.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
@@ -520,18 +487,18 @@ Package hyperref Info: PDF/A mode OFF on input line 6108.
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdfte
-x.def
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.de
+f
 File: hpdftex.def 2025-07-12 v7.01o Hyperref driver for pdfTeX
 \Fld@listcount=\count325
 \c@bookmark@seq@number=\count326
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\
-rerunfilecheck.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\reru
+nfilecheck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter
-\uniquecounter.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uni
+quecounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
@@ -548,12 +515,11 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 \cftbeforeexptitleskip=\skip108
 \cftafterexptitleskip=\skip109
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geomet
-ry.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.s
+ty
 Package: geometry 2020/01/02 v5.9 Page Geometry
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.
-sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
 \Gm@cnth=\count329
@@ -569,9 +535,9 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 \Gm@layoutvoffset=\dimen197
 \Gm@dimlist=\toks28
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geomet
-ry.cfg))) (basicinfo.tex) (thesis.aux (chapter1.aux) (chapter2.aux)
-(chapter3.aux) (bibliography.aux) (appendix.aux) (cv.aux))
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.c
+fg))) (basicinfo.tex) (thesis.aux (chapter1.aux) (chapter2.aux) (chapter3.aux)
+(bibliography.aux) (appendix.aux) (cv.aux))
 \openout1 = `thesis.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 19.
@@ -593,8 +559,8 @@ LaTeX Font Info:    ... okay on input line 19.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 19.
 LaTeX Font Info:    ... okay on input line 19.
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\sup
-p-pdf.mkii
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pd
+f.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count332
 \scratchdimen=\dimen198
@@ -608,20 +574,19 @@ p-pdf.mkii
 \makeMPintoPDFobject=\count337
 \everyMPtoPDFconversion=\toks30
 )
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\ep
-stopdf-base.sty
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstop
+df-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 85.
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstop
-df-sys.cfg
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-s
+ys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
 \c@maskedRefs=\count338
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/apacite\english
-.apc
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/apacite\english.apc
 File: english.apc 2013/07/21 v6.03 apacite language file
 LaTeX Info: Redefining \BPBI on input line 129.
 LaTeX Info: Redefining \BHBI on input line 130.
@@ -674,38 +639,34 @@ Package hyperref Info: Link coloring OFF on input line 19.
 [1
 
 
-{C:/Users/Administrator/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+{C:/Users/Louie Jay/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
 (thesis.toc
 LaTeX Font Info:    Trying to load font information for U+msa on input line 2.
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.f
-d
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
 LaTeX Font Info:    Trying to load font information for U+msb on input line 2.
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.f
-d
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Trying to load font information for U+rsfs on input line 2.
 
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/jknappen\ursfs.
-fd
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/jknappen\ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
 LaTeX Font Info:    Trying to load font information for U+lasy on input line 2.
 
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd
 File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
 )
 LaTeX Font Info:    Trying to load font information for U+wasy on input line 2.
 
 
-(C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/wasysym\uwasy.f
-d
+(C:\Users\Louie Jay\AppData\Local\Programs\MiKTeX\tex/latex/wasysym\uwasy.fd
 File: uwasy.fd 2020/01/19 v2.4 Wasy-2 symbol font definitions
 )
 
@@ -777,8 +738,8 @@ Chapter 1.
 
 [9]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_IPO.pdf): PDF inclusion: 
-found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_IPO.pdf): PDF inclus
+ion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_IPO.pdf, id=504, 1247.62106pt x 454.57831pt>
 File: figures/SapSense_IPO.pdf Graphic file (type pdf)
 <use figures/SapSense_IPO.pdf>
@@ -838,8 +799,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 9--10
 
 
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Waterfall.pdf): PDF inclu
-sion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_Waterfall.pdf): PDF 
+inclusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_Waterfall.pdf, id=646, 435.54718pt x 252.945pt>
 File: figures/SapSense_Waterfall.pdf Graphic file (type pdf)
 <use figures/SapSense_Waterfall.pdf>
@@ -868,8 +829,8 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 [31]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Setting.pdf): PDF inclusi
-on: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_Setting.pdf): PDF in
+clusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_Setting.pdf, id=679, 472.64577pt x 355.3275pt>
 File: figures/SapSense_Setting.pdf Graphic file (type pdf)
 <use figures/SapSense_Setting.pdf>
@@ -884,8 +845,8 @@ LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 [33 <./figures/SapSense_Setting.pdf>]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Setup.pdf): PDF inclusion
-: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_Setup.pdf): PDF incl
+usion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_Setup.pdf, id=693, 613.33138pt x 352.43669pt>
 File: figures/SapSense_Setup.pdf Graphic file (type pdf)
 <use figures/SapSense_Setup.pdf>
@@ -897,8 +858,8 @@ Package pdftex.def Info: figures/SapSense_Setup.pdf  used on input line 141.
 
 [35]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Architecture.pdf): PDF in
-clusion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_Architecture.pdf): P
+DF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_Architecture.pdf, id=707, 3571.3425pt x 1781.69632pt>
 File: figures/SapSense_Architecture.pdf Graphic file (type pdf)
 <use figures/SapSense_Architecture.pdf>
@@ -913,8 +874,8 @@ Package pdftex.def Info: figures/SapSense_Architecture.pdf  used on input line
 
 [38]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_Flowchart.pdf): PDF inclu
-sion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_Flowchart.pdf): PDF 
+inclusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_Flowchart.pdf, id=761, 1048.87856pt x 966.4908pt>
 File: figures/SapSense_Flowchart.pdf Graphic file (type pdf)
 <use figures/SapSense_Flowchart.pdf>
@@ -933,8 +894,8 @@ w the SapSense
 
 [40]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DiagramFarmers.pdf): PDF 
-inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_DiagramFarmers.pdf):
+ PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_DiagramFarmers.pdf, id=781, 437.71529pt x 116.35469pt>
 File: figures/SapSense_DiagramFarmers.pdf Graphic file (type pdf)
 <use figures/SapSense_DiagramFarmers.pdf>
@@ -945,8 +906,8 @@ e 221.
 
 [41 <./figures/SapSense_DiagramFarmers.pdf>]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DiagramAdmin.pdf): PDF in
-clusion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_DiagramAdmin.pdf): P
+DF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_DiagramAdmin.pdf, id=792, 434.58359pt x 145.50359pt>
 File: figures/SapSense_DiagramAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_DiagramAdmin.pdf>
@@ -957,8 +918,8 @@ Package pdftex.def Info: figures/SapSense_DiagramAdmin.pdf  used on input line
 
 [42 <./figures/SapSense_DiagramAdmin.pdf>]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DataFlowFarmer.pdf): PDF 
-inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_DataFlowFarmer.pdf):
+ PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_DataFlowFarmer.pdf, id=804, 437.71529pt x 138.5175pt>
 File: figures/SapSense_DataFlowFarmer.pdf Graphic file (type pdf)
 <use figures/SapSense_DataFlowFarmer.pdf>
@@ -974,8 +935,8 @@ Overfull \hbox (19.87546pt too wide) in paragraph at lines 260--262
 
 [43 <./figures/SapSense_DataFlowFarmer.pdf>]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_DataFlowAdmin.pdf): PDF i
-nclusion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_DataFlowAdmin.pdf): 
+PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_DataFlowAdmin.pdf, id=814, 437.71529pt x 130.5678pt>
 File: figures/SapSense_DataFlowAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_DataFlowAdmin.pdf>
@@ -991,8 +952,8 @@ Overfull \hbox (19.87546pt too wide) in paragraph at lines 276--278
 
 [44 <./figures/SapSense_DataFlowAdmin.pdf>]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UseCaseClient.pdf): PDF i
-nclusion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_UseCaseClient.pdf): 
+PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_UseCaseClient.pdf, id=824, 406.3983pt x 312.20638pt>
 File: figures/SapSense_UseCaseClient.pdf Graphic file (type pdf)
 <use figures/SapSense_UseCaseClient.pdf>
@@ -1003,8 +964,8 @@ Package pdftex.def Info: figures/SapSense_UseCaseClient.pdf  used on input line
 
 [45 <./figures/SapSense_UseCaseClient.pdf>]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UseCaseAdmin.pdf): PDF in
-clusion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_UseCaseAdmin.pdf): P
+DF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_UseCaseAdmin.pdf, id=835, 406.3983pt x 312.20638pt>
 File: figures/SapSense_UseCaseAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_UseCaseAdmin.pdf>
@@ -1024,8 +985,8 @@ in the SapSense
 
 
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_MobileActivity.pdf): PDF 
-inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_MobileActivity.pdf):
+ PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_MobileActivity.pdf, id=840, 181.6386pt x 403.5075pt>
 File: figures/SapSense_MobileActivity.pdf Graphic file (type pdf)
 <use figures/SapSense_MobileActivity.pdf>
@@ -1040,8 +1001,8 @@ e 335.
 
 [49]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_WebActivity.pdf): PDF inc
-lusion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_WebActivity.pdf): PD
+F inclusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_WebActivity.pdf, id=868, 327.14218pt x 391.4625pt>
 File: figures/SapSense_WebActivity.pdf Graphic file (type pdf)
 <use figures/SapSense_WebActivity.pdf>
@@ -1058,8 +1019,8 @@ Overfull \hbox (7.9531pt too wide) in paragraph at lines 359--361
 
 [50 <./figures/SapSense_WebActivity.pdf>]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UIAdmin.pdf): PDF inclusi
-on: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_UIAdmin.pdf): PDF in
+clusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_UIAdmin.pdf, id=883, 1408.51219pt x 708.39656pt>
 File: figures/SapSense_UIAdmin.pdf Graphic file (type pdf)
 <use figures/SapSense_UIAdmin.pdf>
@@ -1071,8 +1032,8 @@ Package pdftex.def Info: figures/SapSense_UIAdmin.pdf  used on input line 374.
 
 [52]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_UIFarmer.pdf): PDF inclus
-ion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_UIFarmer.pdf): PDF i
+nclusion: found PDF version <1.7>, but at most version <1.5> allowed
 <figures/SapSense_UIFarmer.pdf, id=895, 255.95625pt x 579.66562pt>
 File: figures/SapSense_UIFarmer.pdf Graphic file (type pdf)
 <use figures/SapSense_UIFarmer.pdf>
@@ -1378,8 +1339,9 @@ Overfull \hbox (13.06485pt too wide) in alignment at lines 429--475
 
 [54] [55]
 
-pdfTeX warning: pdflatex.exe (file ./figures/SapSense_HardwareDesignLayout.pdf)
-: PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+pdfTeX warning: miktex-pdftex.exe (file ./figures/SapSense_HardwareDesignLayout
+.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowe
+d
 <figures/SapSense_HardwareDesignLayout.pdf, id=912, 629.35126pt x 404.26031pt>
 File: figures/SapSense_HardwareDesignLayout.pdf Graphic file (type pdf)
 <use figures/SapSense_HardwareDesignLayout.pdf>
@@ -1989,44 +1951,63 @@ Package pdftex.def Info: figures/sus-form.pdf  used on input line 141.
 
 [81]
 
-[82])
+[82
 
-[83] (thesis.aux (chapter1.aux) (chapter2.aux) (chapter3.aux) (bibliography.aux
+]
+
+[83]
+
+[84
+
+]
+
+[85]
+
+[86
+
+]
+
+[87]
+
+[88
+
+])
+
+[89] (thesis.aux (chapter1.aux) (chapter2.aux) (chapter3.aux) (bibliography.aux
 ) (appendix.aux) (cv.aux))
  ***********
 LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `thesis.out' has not changed.
-(rerunfilecheck)             Checksum: 77AA178F3C61509A0A444D9BA6C15740;13452.
+(rerunfilecheck)             Checksum: DF714F9C529D888A6AF640A2746A8C9E;13447.
  )
 (\end occurred inside a group at level 1)
 
 ### simple group (level 1) entered at line 3 ({)
 ### bottom level 
 Here is how much of TeX's memory you used:
- 15196 strings out of 468081
- 245681 string characters out of 5421916
- 690601 words of memory out of 5000000
- 43374 multiletter control sequences out of 15000+600000
- 635688 words of font info for 73 fonts, out of 8000000 for 9000
+ 15199 strings out of 468130
+ 244540 string characters out of 5428661
+ 690540 words of memory out of 5000000
+ 43321 multiletter control sequences out of 15000+600000
+ 634792 words of font info for 73 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  80i,12n,82p,1463b,795s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\Administrator\AppData\Local\MiKTeX\fonts/pk/ljfour/j
-knappen/ec/dpi600\tcbx1200.pk> <C:\Users\Administrator\AppData\Local\MiKTeX\fon
-ts/pk/ljfour/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/Administrator/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/Administ
-rator/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><
-C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfont
-s/cm/cmr12.pfb><C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/type
-1/public/amsfonts/cm/cmr8.pfb><C:/Users/Administrator/AppData/Local/Programs/Mi
-KTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Administrator/AppData/
-Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb><C:/Users/Admin
-istrator/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt12.pf
-b>
-Output written on thesis.pdf (90 pages, 5254741 bytes).
+ <C:\Users\Louie Jay\AppData\Local\MiKTeX\fonts/pk/ljfour/jknap
+pen/ec/dpi600\tcbx1200.pk> <C:\Users\Louie Jay\AppData\Local\MiKTeX\fonts/pk/lj
+four/jknappen/ec/dpi600\tcrm1200.pk><C:/Users/Louie Jay/AppData/Local/Programs/
+MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/Louie Jay/AppData/Lo
+cal/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/Louie J
+ay/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/U
+sers/Louie Jay/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr
+8.pfb><C:/Users/Louie Jay/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsf
+onts/cm/cmsy10.pfb><C:/Users/Louie Jay/AppData/Local/Programs/MiKTeX/fonts/type
+1/public/amsfonts/cm/cmti12.pfb><C:/Users/Louie Jay/AppData/Local/Programs/MiKT
+eX/fonts/type1/public/amsfonts/cm/cmtt12.pfb>
+Output written on thesis.pdf (96 pages, 5259239 bytes).
 PDF statistics:
- 1155 PDF objects out of 1200 (max. 8388607)
- 210 named destinations out of 1000 (max. 500000)
+ 1181 PDF objects out of 1200 (max. 8388607)
+ 216 named destinations out of 1000 (max. 500000)
  624 words of extra memory for PDF output out of 10000 (max. 10000000)
 

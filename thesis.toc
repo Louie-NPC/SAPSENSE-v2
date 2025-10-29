@@ -49,7 +49,7 @@
 \contentsline {subsection}{\numberline {3.8.1}System Components and Assumptions}{59}{subsection.3.8.1}%
 \contentsline {subsection}{\numberline {3.8.2}Energy Consumption and Battery Sizing}{60}{subsection.3.8.2}%
 \contentsline {subsection}{\numberline {3.8.3}Solar Panel Sizing}{62}{subsection.3.8.3}%
-\contentsline {subsection}{\numberline {3.8.4}Imapact of Sap Interval}{63}{subsection.3.8.4}%
+\contentsline {subsection}{\numberline {3.8.4}Impact of Sap Interval}{63}{subsection.3.8.4}%
 \contentsline {section}{\numberline {3.9}Data Collection and Processing}{63}{section.3.9}%
 \contentsline {section}{\numberline {3.10}Implementation}{64}{section.3.10}%
 \contentsline {subsection}{\numberline {3.10.1}Sap Detection}{64}{subsection.3.10.1}%
