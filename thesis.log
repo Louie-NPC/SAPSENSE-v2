@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.3)  29 OCT 2025 12:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.10.3)  29 OCT 2025 12:41
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1979,6 +1979,10 @@ Package pdftex.def Info: figures/sus-form.pdf  used on input line 141.
 LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2020/03/25>
  ***********
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
 Package rerunfilecheck Info: File `thesis.out' has not changed.
 (rerunfilecheck)             Checksum: DF714F9C529D888A6AF640A2746A8C9E;13447.
  )
@@ -2005,7 +2009,7 @@ sers/Louie Jay/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr
 onts/cm/cmsy10.pfb><C:/Users/Louie Jay/AppData/Local/Programs/MiKTeX/fonts/type
 1/public/amsfonts/cm/cmti12.pfb><C:/Users/Louie Jay/AppData/Local/Programs/MiKT
 eX/fonts/type1/public/amsfonts/cm/cmtt12.pfb>
-Output written on thesis.pdf (96 pages, 5259239 bytes).
+Output written on thesis.pdf (96 pages, 5259237 bytes).
 PDF statistics:
  1181 PDF objects out of 1200 (max. 8388607)
  216 named destinations out of 1000 (max. 500000)
